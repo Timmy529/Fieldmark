@@ -1,0 +1,1445 @@
+sp:Dendrocygna autumnalis	bbwduc	6893	Black-bellied whistling duck
+sp:Dendrocygna bicolor	fuwduc	6899	Fulvous whistling duck
+genus:Dendrocygna	whistl1		Whistling duck
+sp:Anser canagicus	empgoo	558425	Emperor goose
+sp:Anser caerulescens	snogoo	558426	Snow goose
+sp:Anser rossii	rosgoo	558427	Ross's goose
+sp:Anser anser	gragoo	7018	Greylag goose
+sp:Anser albifrons	gwfgoo	7019	Greater white-fronted goose
+sp:Anser erythropus	lwfgoo	7013	Lesser white-fronted goose
+sp:Anser fabalis	taibeg1	7009	Taiga bean goose
+sp:Anser serrirostris	tunbeg1	144423	Tundra bean goose
+sp:Anser brachyrhynchus	pifgoo	7007	Pink-footed goose
+genus:Anser	anser1		
+sp:Branta bernicla	brant	7087	Brant (goose)
+sp:Branta leucopsis	bargoo	7101	Barnacle goose
+sp:Branta hutchinsii	cacgoo1	59220	Cackling goose
+sp:Branta canadensis	cangoo	7089	Canada goose
+genus:Branta	branta1		Branta
+sp:Branta sandvicensis	hawgoo	7104	Nene (bird)
+sp:Cygnus olor	mutswa	6921	Mute swan
+sp:Cygnus buccinator	truswa	6915	Trumpeter swan
+sp:Cygnus columbianus	tunswa	6917	Tundra swan
+sp:Cygnus cygnus	whoswa	6916	Whooper swan
+genus:Cygnus	swan1		
+sp:Alopochen aegyptiaca	egygoo	72486	Egyptian goose
+sp:Tadorna tadorna	comshe	7067	Common shelduck
+sp:Cairina moschata	musduc	7120	Muscovy duck
+sp:Aix sponsa	wooduc	7107	Wood duck
+sp:Sibirionetta formosa	baitea	558428	Baikal teal
+sp:Spatula querquedula	gargan	558429	Garganey
+sp:Spatula discors	buwtea	558433	Blue-winged teal
+sp:Spatula cyanoptera	cintea	558434	Cinnamon teal
+sp:Spatula clypeata	norsho	558438	Northern shoveler
+genus:Spatula			
+sp:Mareca strepera	gadwal	558439	Gadwall
+sp:Mareca falcata	falduc	558440	Falcated duck
+sp:Mareca penelope	eurwig	558441	Eurasian wigeon
+sp:Mareca americana	amewig	485176	American wigeon
+genus:Mareca			Mareca
+sp:Anas laysanensis	layduc	6923	Laysan duck
+sp:Anas wyvilliana	hawduc	6956	Hawaiian duck
+sp:Anas zonorhyncha	spbduc	72504	Eastern spot-billed duck
+sp:Anas platyrhynchos	mallar3	6930	Mallard
+sp:Anas diazi	mexduc	827372	Mexican duck
+sp:Anas rubripes	ambduc	6924	American black duck
+sp:Anas fulvigula	motduc	6948	Mottled duck
+sp:Anas bahamensis	whcpin	6951	White-cheeked pintail
+sp:Anas acuta	norpin	6933	Northern pintail
+sp:Anas crecca	gnwtea	6937	Eurasian teal
+genus:Anas	anas1		Anas
+sp:Aythya valisineria	canvas	7057	Canvasback
+sp:Aythya americana	redhea	7056	Redhead (bird)
+sp:Aythya ferina	compoc	7045	Common pochard
+sp:Aythya collaris	rinduc	7044	Ring-necked duck
+sp:Aythya fuligula	tufduc	7046	Tufted duck
+sp:Aythya marila	gresca	7047	Greater scaup
+sp:Aythya affinis	lessca	7054	Lesser scaup
+genus:Aythya	aythya1		Aythya
+sp:Polysticta stelleri	steeid	7164	Steller's eider
+sp:Camptorhynchus labradorius	labduc		Labrador duck
+sp:Somateria fischeri	speeid	7029	Spectacled eider
+sp:Somateria spectabilis	kineid	7030	King eider
+sp:Somateria mollissima	comeid	7024	Common eider
+genus:Somateria			Eider
+sp:Histrionicus histrionicus	harduc	7111	Harlequin duck
+sp:Melanitta perspicillata	sursco	7036	Surf scoter
+sp:Melanitta deglandi	whwsco2	144222	White-winged scoter
+sp:Melanitta stejnegeri	whwsco1	144233	Stejneger's scoter
+sp:Melanitta nigra	blksco1	144221	Common scoter
+sp:Melanitta americana	blksco2	144220	Black scoter
+genus:Melanitta	scoter		Scoter
+sp:Clangula hyemalis	lotduc	7170	Long-tailed duck
+sp:Bucephala albeola	buffle	6993	Bufflehead
+sp:Bucephala clangula	comgol	6990	Common goldeneye
+sp:Bucephala islandica	bargol	6994	Barrow's goldeneye
+genus:Bucephala			
+sp:Mergellus albellus	smew	7192	Smew
+sp:Lophodytes cucullatus	hoomer	7109	Hooded merganser
+sp:Mergus merganser	commer	7004	Common merganser
+sp:Mergus serrator	rebmer	6996	Red-breasted merganser
+genus:Mergus			Mergus
+sp:Nomonyx dominicus	masduc	7172	Masked duck
+sp:Oxyura jamaicensis	rudduc	850859	Ruddy duck
+group:goose	goose1		
+group:duck	waterf1		
+group:dabbling-duck	dabduc1		
+group:teal	teal		
+group:scaup	scaup		
+group:goldeneye	y00004		
+group:diving-duck			
+group:merganser	mergan1		
+sp:Ortalis vetula	placha	2090	Plain chachalaca
+sp:Oreortyx pictus	mouqua	1399	Mountain quail
+sp:Colinus virginianus	norbob	1280	Northern bobwhite
+sp:Callipepla squamata	scaqua	1419	Scaled quail
+sp:Callipepla californica	calqua	1409	California quail
+sp:Callipepla gambelii	gamqua	1406	Gambel's quail
+genus:Callipepla			Callipepla
+sp:Cyrtonyx montezumae	monqua	1392	Montezuma quail
+sp:Meleagris gallopavo	wiltur	906	Wild turkey
+sp:Bonasa umbellus	rufgro	890	Ruffed grouse
+sp:Canachites canadensis	sprgro	1289698	Spruce grouse
+sp:Lagopus lagopus	wilpta	931	Willow ptarmigan
+sp:Lagopus muta	rocpta1	949	Rock ptarmigan
+sp:Lagopus leucura	whtpta1	974	White-tailed ptarmigan
+genus:Lagopus	ptarmi1		Lagopus
+sp:Centrocercus urophasianus	saggro	1264	Greater sage-grouse
+sp:Centrocercus minimus	gusgro	1265	Gunnison sage-grouse
+genus:Centrocercus			Centrocercus
+sp:Dendragapus obscurus	dusgro	1241	Dusky grouse
+sp:Dendragapus fuliginosus	soogro1	72797	Sooty grouse
+genus:Dendragapus			Dendragapus
+sp:Tympanuchus phasianellus	shtgro	1070	Sharp-tailed grouse
+sp:Tympanuchus cupido	grpchi	1066	Greater prairie-chicken
+sp:Tympanuchus pallidicinctus	lepchi	1078	Lesser prairie-chicken
+genus:Tympanuchus			Tympanuchus
+sp:Perdix perdix	grypar	831	Grey partridge
+sp:Phasianus colchicus	rinphe1	981	Common pheasant
+sp:Lophura leucomelanos	kalphe	1081	Kalij pheasant
+sp:Pavo cristatus	compea	1204	Indian peafowl
+sp:Ortygornis pondicerianus	gryfra	1289691	Grey francolin
+sp:Francolinus francolinus	blkfra	649	Black francolin
+sp:Gallus gallus	redjun	882	Red junglefowl
+sp:Tetraogallus himalayensis	himsno	578	Himalayan snowcock
+sp:Alectoris chukar	chukar	846	Chukar partridge
+sp:Pternistis erckelii	ercfra	495939	Erckel's spurfowl
+sp:Phoenicopterus ruber	grefla2	4257	American flamingo
+sp:Tachybaptus dominicus	leagre	4239	Least grebe
+sp:Podilymbus podiceps	pibgre	4246	Pied-billed grebe
+sp:Podiceps auritus	horgre	4209	Horned grebe
+sp:Podiceps grisegena	rengre	4224	Red-necked grebe
+sp:Podiceps nigricollis	eargre	4205	Black-necked grebe
+genus:Podiceps	podice1		Podiceps
+sp:Aechmophorus occidentalis	wesgre	4235	Western grebe
+sp:Aechmophorus clarkii	clagre	4234	Clark's grebe
+genus:Aechmophorus	y00012		Aechmophorus
+group:grebe	grebe1		
+sp:Pterocles exustus	chbsan	117083	Chestnut-bellied sandgrouse
+sp:Columbina inca	incdov	3544	Inca dove
+sp:Columbina passerina	cogdov	3545	Common ground dove
+sp:Columbina talpacoti	rugdov	3580	Ruddy ground dove
+genus:Columbina	y00320		
+sp:Geotrygon montana	ruqdov	3503	Ruddy quail-dove
+sp:Geotrygon chrysia	kwqdov	3499	Key West quail-dove
+genus:Geotrygon			Geotrygon
+sp:Leptotila verreauxi	whtdov	3280	White-tipped dove
+sp:Zenaida asiatica	whwdov	3460	White-winged dove
+sp:Zenaida aurita	zendov	3465	Zenaida dove
+sp:Zenaida macroura	moudov	3454	Mourning dove
+genus:Zenaida			
+sp:Ectopistes migratorius	paspig		Passenger pigeon
+sp:Patagioenas fasciata	batpig1	3108	Band-tailed pigeon
+sp:Patagioenas squamosa	scnpig1	3080	Scaly-naped pigeon
+sp:Patagioenas leucocephala	whcpig2	3093	White-crowned pigeon
+sp:Patagioenas flavirostris	rebpig1	3117	Red-billed pigeon
+genus:Patagioenas	patagi1		Patagioenas
+sp:Spilopelia chinensis	spodov	1455918	Spotted dove
+sp:Streptopelia orientalis	ortdov	2927	Oriental turtle dove
+sp:Streptopelia turtur	eutdov	2938	European turtle dove
+sp:Streptopelia decaocto	eucdov	2969	Eurasian collared dove
+genus:Streptopelia	strept1		Streptopelia
+sp:Streptopelia roseogrisea	afcdov1	2966	African collared dove
+sp:Columba palumbus	cowpig1	3048	Common wood pigeon
+sp:Columba livia	rocpig	3017	Rock dove
+genus:Columba	columb1		Columba
+sp:Geopelia striata	zebdov	3607	Zebra dove
+group:pigeon-dove	dove1		
+sp:Crotophaga ani	smbani	1971	Smooth-billed ani
+sp:Crotophaga sulcirostris	grbani	1972	Groove-billed ani
+genus:Crotophaga			Ani (bird)
+sp:Geococcyx californianus	greroa	1986	Greater roadrunner
+sp:Cuculus canorus	comcuc	1907	Common cuckoo
+sp:Cuculus optatus	oricuc2	1927	Oriental cuckoo
+genus:Cuculus	cuculu1		Cuculus
+sp:Coccyzus melacoryphus	dabcuc1	1966	Dark-billed cuckoo
+sp:Coccyzus americanus	yebcuc	1965	Yellow-billed cuckoo
+sp:Coccyzus minor	mancuc	1964	Mangrove cuckoo
+sp:Coccyzus erythropthalmus	bkbcuc	1960	Black-billed cuckoo
+genus:Coccyzus	coccyz1		Coccyzus
+sp:Chordeiles acutipennis	lesnig	19587	Lesser nighthawk
+sp:Chordeiles minor	comnig	19577	Common nighthawk
+sp:Chordeiles gundlachii	antnig	19602	Antillean nighthawk
+genus:Chordeiles	nighth1		Chordeiles
+sp:Nyctidromus albicollis	compau	19627	Pauraque
+sp:Phalaenoptilus nuttallii	compoo	19609	Common poorwill
+sp:Antrostomus carolinensis	chwwid	199833	Chuck-will's-widow
+sp:Antrostomus ridgwayi	bucnig	199835	Buff-collared nightjar
+sp:Antrostomus vociferus	easwpw1	199837	Eastern whip-poor-will
+sp:Antrostomus arizonae	souwpw1	199831	Mexican whip-poor-will
+genus:Antrostomus	antros1		Antrostomus
+sp:Caprimulgus jotaka	grynig1	367509	Grey nightjar
+group:nightjar	nightj1		
+sp:Cypseloides niger	blkswi	6667	American black swift
+sp:Streptoprocne zonaris	whcswi	6597	White-collared swift
+sp:Chaetura pelagica	chiswi	6571	Chimney swift
+sp:Chaetura vauxi	vauswi	6557	Vaux's swift
+genus:Chaetura	chaetu		Chaetura
+sp:Hirundapus caudacutus	whtnee	6852	White-throated needletail
+sp:Aerodramus bartschi	marswi	144625	Mariana swiftlet
+sp:Apus apus	comswi	6638	Common swift
+sp:Apus pacificus	fotswi	202491	Pacific swift
+genus:Apus	apus2		Apus
+sp:Aeronautes saxatalis	whtswi	6553	White-throated swift
+sp:Tachornis phoenicobia	anpswi	6864	Antillean palm swift
+group:swift	swift1		
+sp:Colibri thalassinus	grnvie1	508366	Mexican violetear
+sp:Anthracothorax prevostii	gnbman	5798	Green-breasted mango
+sp:Eugenes fulgens	maghum1	559084	Rivoli's hummingbird
+sp:Heliomaster constantii	plcsta	5873	Plain-capped starthroat
+sp:Lampornis amethystinus	amthum1	5821	Amethyst-throated mountaingem
+sp:Lampornis clemenciae	buthum	5827	Blue-throated mountaingem
+genus:Lampornis			Mountaingem
+sp:Calothorax lucifer	luchum	6371	Lucifer sheartail
+sp:Archilochus colubris	rthhum	6432	Ruby-throated hummingbird
+sp:Archilochus alexandri	bkchum	6433	Black-chinned hummingbird
+genus:Archilochus			
+sp:Nesophlox evelynae	bahwoo	979880	Bahama woodstar
+sp:Calypte anna	annhum	6317	Anna's hummingbird
+sp:Calypte costae	coshum	6316	Costa's hummingbird
+genus:Calypte			Calypte
+sp:Selasphorus calliope	calhum	199914	Calliope hummingbird
+sp:Selasphorus rufus	rufhum	6363	Rufous hummingbird
+sp:Selasphorus sasin	allhum	6359	Allen's hummingbird
+sp:Selasphorus platycercus	brthum	6369	Broad-tailed hummingbird
+sp:Selasphorus heloisa	bumhum	1289684	Bumblebee hummingbird
+genus:Selasphorus	selasp		Selasphorus
+sp:Cynanthus latirostris	brbhum	6141	Broad-billed hummingbird
+sp:Basilinna leucotis	whehum	1289674	White-eared hummingbird
+sp:Basilinna xantusii	xanhum	1289673	Xantus's hummingbird
+genus:Basilinna			
+sp:Ramosomyia violiceps	vichum	1506026	Violet-crowned hummingbird
+sp:Saucerottia beryllina	berhum	1289657	Berylline hummingbird
+sp:Amazilia rutila	cinhum1	5758	Cinnamon hummingbird
+sp:Amazilia yucatanensis	bubhum	5672	Buff-bellied hummingbird
+genus:Amazilia			Amazilia
+group:hummingbird	hummin		
+sp:Heliornis fulica	sungre1	68	Sungrebe
+sp:Aramus guarauna	limpki	7	Limpkin
+sp:Antigone canadensis	sancra	508048	Sandhill crane
+sp:Grus grus	comcra	41	Common crane
+sp:Grus monacha	hoocra1	26	Hooded crane
+sp:Grus americana	whocra	34	Whooping crane
+genus:Grus			
+sp:Pardirallus maculatus	sporai	300	Spotted rail
+sp:Mustelirallus erythrops	pabcra	508909	Paint-billed crake
+sp:Aramides axillaris	rnwrai1	457	Rufous-necked wood rail
+sp:Rallus obsoletus	ridrai1	367475	Ridgway's rail
+sp:Rallus elegans	kinrai4	367715	King rail
+sp:Rallus crepitans	clarai11	367477	Clapper rail
+sp:Rallus limicola	virrai	243	Virginia rail
+genus:Rallus	rallus1		Rallus
+sp:Crex crex	corcra	443	Corn crake
+sp:Porzana carolina	sora	162	Sora (bird)
+sp:Gallinula galeata	comgal1	144479	Common gallinule
+sp:Gallinula chloropus	commoo3	201282	Common moorhen
+genus:Gallinula			Moorhen
+sp:Fulica atra	eurcoo	482	Eurasian coot
+sp:Fulica alai	hawcoo	478	Hawaiian coot
+sp:Fulica americana	y00475	473	American coot
+genus:Fulica	coot1		
+sp:Porphyrio martinica	purgal2	519	American purple gallinule
+sp:Porphyrio poliocephalus	purswa3	474332	Grey-headed swamphen
+genus:Porphyrio			Swamphen
+sp:Coturnicops noveboracensis	yelrai	542	Yellow rail
+sp:Laterallus jamaicensis	blkrai	316	Black rail
+sp:Zapornia palmeri	layrai		Laysan rail
+sp:Zapornia sandwichensis	hawrai		Hawaiian rail
+group:rail	rail1		
+sp:Hesperoburhinus bistriatus	dstkne	1505518	Double-striped thick-knee
+sp:Himantopus himantopus	bkwsti	4835	Black-winged stilt
+sp:Himantopus mexicanus	bknsti	4836	Black-necked stilt
+genus:Himantopus			Stilt
+sp:Recurvirostra americana	ameavo	4885	American avocet
+sp:Haematopus ostralegus	euroys1	4843	Eurasian oystercatcher
+sp:Haematopus palliatus	ameoys	4840	American oystercatcher
+sp:Haematopus bachmani	blkoys	4838	Black oystercatcher
+genus:Haematopus	oyster1		Oystercatcher
+sp:Pluvialis squatarola	bkbplo	4892	Grey plover
+sp:Pluvialis apricaria	eugplo	4889	European golden plover
+sp:Pluvialis dominica	amgplo	4893	American golden plover
+sp:Pluvialis fulva	pagplo	4896	Pacific golden plover
+genus:Pluvialis	y00494		Pluvialis
+sp:Eudromias morinellus	eurdot	4788	Eurasian dotterel
+sp:Charadrius vociferus	killde	4793	Killdeer
+sp:Charadrius hiaticula	corplo	4801	Common ringed plover
+sp:Charadrius semipalmatus	semplo	4817	Semipalmated plover
+sp:Charadrius melodus	pipplo	4798	Piping plover
+genus:Charadrius			Charadrius
+sp:Thinornis dubius	lirplo	1580336	Little ringed plover
+sp:Vanellus vanellus	norlap	4857	Northern lapwing
+sp:Vanellus chilensis	soulap1	4867	Southern lapwing
+genus:Vanellus	lapwin1		Vanellus
+sp:Anarhynchus mongolus	lessap2	1505781	Siberian sand plover
+sp:Anarhynchus leschenaultii	grsplo	1505629	Greater sand plover
+sp:Anarhynchus wilsonia	wilplo	1505633	Wilson's plover
+sp:Anarhynchus collaris	colplo1	1505645	Collared plover
+sp:Anarhynchus montanus	mouplo	1505648	Mountain plover
+sp:Anarhynchus nivosus	snoplo5	1505663	Snowy plover
+sp:Anarhynchus alexandrinus	kenplo1	1505620	Kentish plover
+genus:Anarhynchus	anarhy1		Anarhynchus
+group:plover	plover2		
+sp:Jacana spinosa	norjac	4578	Northern jacana
+sp:Bartramia longicauda	uplsan	3962	Upland sandpiper
+sp:Numenius tahitiensis	brtcur	3909	Bristle-thighed curlew
+sp:Numenius hudsonicus	whimbr3	1188213	Hudsonian whimbrel
+sp:Numenius phaeopus	whimbr5	3901	Eurasian whimbrel
+sp:Numenius minutus	litcur	3900	Little curlew
+sp:Numenius borealis	eskcur		Eskimo curlew
+sp:Numenius americanus	lobcur	3906	Long-billed curlew
+sp:Numenius madagascariensis	faecur	3898	Far Eastern curlew
+sp:Numenius tenuirostris	slbcur	3899	Slender-billed curlew
+sp:Numenius arquata	eurcur	3896	Eurasian curlew
+genus:Numenius	curlew1		
+sp:Limosa lapponica	batgod	3951	Bar-tailed godwit
+sp:Limosa limosa	bktgod	3947	Black-tailed godwit
+sp:Limosa haemastica	hudgod	3950	Hudsonian godwit
+sp:Limosa fedoa	margod	3954	Marbled godwit
+genus:Limosa	godwit1		Godwit
+sp:Arenaria interpres	rudtur	3938	Ruddy turnstone
+sp:Arenaria melanocephala	blktur	3941	Black turnstone
+genus:Arenaria			
+sp:Calidris tenuirostris	grekno	3852	Great knot
+sp:Calidris canutus	redkno	3845	Red knot
+sp:Calidris virgata	surfbi	339592	Surfbird
+sp:Calidris pugnax	ruff	339593	Ruff (bird)
+sp:Calidris falcinellus	brbsan	339594	Broad-billed sandpiper
+sp:Calidris acuminata	shtsan	3844	Sharp-tailed sandpiper
+sp:Calidris himantopus	stisan	3850	Stilt sandpiper
+sp:Calidris ferruginea	cursan	3863	Curlew sandpiper
+sp:Calidris temminckii	temsti	3837	Temminck's stint
+sp:Calidris subminuta	lotsti	3848	Long-toed stint
+sp:Calidris pygmaea	spbsan1	979640	Spoon-billed sandpiper
+sp:Calidris ruficollis	rensti	3854	Red-necked stint
+sp:Calidris alba	sander	3849	Sanderling
+sp:Calidris alpina	dunlin	3857	Dunlin
+sp:Calidris ptilocnemis	rocsan	3839	Rock sandpiper
+sp:Calidris maritima	pursan	3856	Purple sandpiper
+sp:Calidris bairdii	baisan	3851	Baird's sandpiper
+sp:Calidris minuta	litsti	3838	Little stint
+sp:Calidris minutilla	leasan	3864	Least sandpiper
+sp:Calidris fuscicollis	whrsan	3866	White-rumped sandpiper
+sp:Calidris subruficollis	bubsan	339596	Buff-breasted sandpiper
+sp:Calidris melanotos	pecsan	3865	Pectoral sandpiper
+sp:Calidris pusilla	semsan	3862	Semipalmated sandpiper
+sp:Calidris mauri	wessan	3855	Western sandpiper
+genus:Calidris	calidr1		Calidris
+sp:Limnodromus griseus	shbdow	3869	Short-billed dowitcher
+sp:Limnodromus scolopaceus	lobdow	3873	Long-billed dowitcher
+genus:Limnodromus			Dowitcher
+sp:Lymnocryptes minimus	jacsni	3911	Jack snipe
+sp:Scolopax rusticola	eurwoo	3931	Eurasian woodcock
+sp:Scolopax minor	amewoo	3936	American woodcock
+genus:Scolopax			Woodcock
+sp:Gallinago solitaria	solsni1	3925	Solitary snipe
+sp:Gallinago stenura	pitsni	3921	Pin-tailed snipe
+sp:Gallinago gallinago	comsni	318836	Common snipe
+sp:Gallinago delicata	wilsni1	144496	Wilson's snipe
+genus:Gallinago	snipe2		Gallinago
+sp:Xenus cinereus	tersan	3969	Terek sandpiper
+sp:Actitis hypoleucos	comsan	3978	Common sandpiper
+sp:Actitis macularius	sposan	72458	Spotted sandpiper
+genus:Actitis			Actitis
+sp:Tringa ochropus	grnsan	3885	Green sandpiper
+sp:Tringa solitaria	solsan	3875	Solitary sandpiper
+sp:Tringa brevipes	gyttat1	144489	Grey-tailed tattler
+sp:Tringa incana	wantat1	144490	Wandering tattler
+sp:Tringa flavipes	lesyel	3893	Lesser yellowlegs
+sp:Tringa semipalmata	willet1	144491	Willet
+sp:Tringa erythropus	spored	3882	Spotted redshank
+sp:Tringa nebularia	comgre	3878	Common greenshank
+sp:Tringa melanoleuca	greyel	3892	Greater yellowlegs
+sp:Tringa totanus	comred1	3879	Common redshank
+sp:Tringa glareola	woosan	3888	Wood sandpiper
+sp:Tringa stagnatilis	marsan	3881	Marsh sandpiper
+genus:Tringa	tringa1		Tringa
+sp:Phalaropus tricolor	wilpha	144497	Wilson's phalarope
+sp:Phalaropus lobatus	renpha	3959	Red-necked phalarope
+sp:Phalaropus fulicarius	redpha1	73203	Red phalarope
+genus:Phalaropus	phalar		Phalarope
+group:peep	calidr		
+group:yellowlegs			
+group:small-shorebird			
+group:shorebird	shoreb1		
+sp:Glareola maldivarum	oripra	4601	Oriental pratincole
+sp:Stercorarius skua	gresku1	144297	Great skua
+sp:Stercorarius maccormicki	sopsku1	144296	South polar skua
+sp:Stercorarius pomarinus	pomjae	4491	Pomarine jaeger
+sp:Stercorarius parasiticus	parjae	4489	Parasitic jaeger
+sp:Stercorarius longicaudus	lotjae	4481	Long-tailed jaeger
+genus:Stercorarius	y00615		Skua
+group:jaeger	jaeger		
+sp:Alle alle	doveki	4524	Little auk
+sp:Uria aalge	commur	4519	Common murre
+sp:Uria lomvia	thbmur	4516	Thick-billed murre
+genus:Uria			Uria
+sp:Alca torda	razorb	4501	Razorbill
+sp:Pinguinus impennis	greauk		Great auk
+sp:Cepphus grylle	blkgui	4418	Black guillemot
+sp:Cepphus columba	piggui	4415	Pigeon guillemot
+genus:Cepphus			Cepphus
+sp:Brachyramphus perdix	lobmur	4530	Long-billed murrelet
+sp:Brachyramphus marmoratus	marmur	4531	Marbled murrelet
+sp:Brachyramphus brevirostris	kitmur	4533	Kittlitz's murrelet
+genus:Brachyramphus			Brachyramphus
+sp:Synthliboramphus scrippsi	xanmur2	199915	Scripps's murrelet
+sp:Synthliboramphus hypoleucus	xanmur1	201284	Guadalupe murrelet
+sp:Synthliboramphus craveri	cramur	4562	Craveri's murrelet
+sp:Synthliboramphus antiquus	ancmur	4561	Ancient murrelet
+genus:Synthliboramphus			Synthliboramphus
+sp:Ptychoramphus aleuticus	casauk	4547	Cassin's auklet
+sp:Aethia psittacula	parauk	4543	Parakeet auklet
+sp:Aethia pusilla	leaauk	4544	Least auklet
+sp:Aethia pygmaea	whiauk	4545	Whiskered auklet
+sp:Aethia cristatella	creauk	4542	Crested auklet
+genus:Aethia			Aethia
+sp:Cerorhinca monocerata	rhiauk	4553	Rhinoceros auklet
+sp:Fratercula arctica	atlpuf	4504	Atlantic puffin
+sp:Fratercula corniculata	horpuf	4508	Horned puffin
+sp:Fratercula cirrhata	tufpuf	4509	Tufted puffin
+genus:Fratercula	puffin1		Puffin
+group:alcid	alcid		
+sp:Anous stolidus	brnnod	4535	Brown noddy
+sp:Anous minutus	blknod	4537	Black noddy
+sp:Anous ceruleus	bugnod	558450	Blue noddy
+genus:Anous			Anous
+sp:Gygis candida	whiter4	1649784	Blue-billed white tern
+sp:Gygis microrhyncha	whiter5	101875	Little white tern
+genus:Gygis	whiter		White tern
+sp:Onychoprion fuscatus	sooter1	144525	Sooty tern
+sp:Onychoprion lunatus	gybter1	144526	Spectacled tern
+sp:Onychoprion anaethetus	briter1	144527	Bridled tern
+sp:Onychoprion aleuticus	aleter1	144528	Aleutian tern
+genus:Onychoprion	onycho1		Onychoprion
+sp:Sternula albifrons	litter1	144529	Little tern
+sp:Sternula antillarum	leater1	144530	Least tern
+genus:Sternula	sternu1		Sternula
+sp:Phaetusa simplex	labter1	4569	Large-billed tern
+sp:Gelochelidon nilotica	gubter2	144536	Gull-billed tern
+sp:Hydroprogne caspia	caster1	144537	Caspian tern
+sp:Larosterna inca	incter1	4551	Inca tern
+sp:Chlidonias niger	blkter	4512	Black tern
+sp:Chlidonias leucopterus	whwter	4514	White-winged tern
+sp:Chlidonias hybrida	whiter2	62148	Whiskered tern
+genus:Chlidonias	chlido1		Marsh tern
+sp:Sterna dougallii	roster	4436	Roseate tern
+sp:Sterna hirundo	comter	4450	Common tern
+sp:Sterna paradisaea	arcter	4449	Arctic tern
+sp:Sterna forsteri	forter	4457	Forster's tern
+genus:Sterna	sterna		Sterna
+sp:Thalasseus maximus	royter1	144539	Royal tern
+sp:Thalasseus bergii	grcter1	144540	Greater crested tern
+sp:Thalasseus sandvicensis	santer1	144541	Sandwich tern
+sp:Thalasseus elegans	eleter1	144542	Elegant tern
+genus:Thalasseus	thalas1		Thalasseus
+sp:Rynchops niger	blkski	4496	Black skimmer
+sp:Creagrus furcatus	swtgul1	4564	Swallow-tailed gull
+sp:Rissa tridactyla	bklkit	4494	Black-legged kittiwake
+sp:Rissa brevirostris	relkit	4493	Red-legged kittiwake
+genus:Rissa			
+sp:Pagophila eburnea	ivogul	4555	Ivory gull
+sp:Xema sabini	sabgul	4571	Sabine's gull
+sp:Chroicocephalus philadelphia	bongul	144502	Bonaparte's gull
+sp:Chroicocephalus cirrocephalus	grhgul	144508	Grey-headed gull
+sp:Chroicocephalus ridibundus	bkhgul	144510	Black-headed gull
+genus:Chroicocephalus	chroic1		Chroicocephalus
+sp:Hydrocoloeus minutus	litgul	144512	Little gull
+sp:Rhodostethia rosea	rosgul	4557	Ross's gull
+sp:Leucophaeus modestus	grygul	144513	Grey gull
+sp:Leucophaeus atricilla	laugul	144514	Laughing gull
+sp:Leucophaeus pipixcan	fragul	144515	Franklin's gull
+genus:Leucophaeus			Leucophaeus
+sp:Ichthyaetus ichthyaetus	gbhgul2	144521	Pallas's gull
+sp:Larus belcheri	belgul	4371	Belcher's gull
+sp:Larus crassirostris	bktgul	4370	Black-tailed gull
+sp:Larus heermanni	heegul	4353	Heermann's gull
+sp:Larus canus	mewgul	4356	Common gull
+sp:Larus brachyrhynchus	mewgul2	1286964	Short-billed gull
+sp:Larus delawarensis	ribgul	4364	Ring-billed gull
+sp:Larus occidentalis	wesgul	4345	Western gull
+sp:Larus livens	yefgul	4354	Yellow-footed gull
+sp:Larus californicus	calgul	4385	California gull
+sp:Larus argentatus	euhgul1	204533	European herring gull
+sp:Larus vegae	veggul1	324718	Vega gull
+sp:Larus smithsonianus	amhgul1	1578489	American herring gull
+sp:Larus michahellis	yelgul1	59202	Yellow-legged gull
+sp:Larus glaucoides	y00478	4361	Iceland gull
+sp:Larus fuscus	lbbgul	4381	Lesser black-backed gull
+sp:Larus schistisagus	slbgul	4366	Slaty-backed gull
+sp:Larus glaucescens	glwgul	4399	Glaucous-winged gull
+sp:Larus hyperboreus	glagul	4349	Glaucous gull
+sp:Larus marinus	gbbgul	4368	Great black-backed gull
+sp:Larus dominicanus	kelgul	4388	Kelp gull
+genus:Larus	larus1		Larus
+group:gull	larus		
+group:large-gull			
+group:tern	tern1		
+sp:Phaethon lepturus	whttro	4314	White-tailed tropicbird
+sp:Phaethon aethereus	rebtro	4317	Red-billed tropicbird
+sp:Phaethon rubricauda	rettro	4320	Red-tailed tropicbird
+genus:Phaethon	tropic1		
+sp:Gavia stellata	retloo	4627	Red-throated loon
+sp:Gavia arctica	arcloo	4623	Black-throated loon
+sp:Gavia pacifica	pacloo	4621	Pacific loon
+sp:Gavia immer	comloo	4626	Common loon
+sp:Gavia adamsii	yebloo	4622	Yellow-billed loon
+genus:Gavia	loon		
+sp:Thalassarche chlororhynchos	yenalb2	1506786	Atlantic yellow-nosed albatross
+sp:Thalassarche cauta	whcalb1	4088	Shy albatross
+sp:Thalassarche eremita	shyalb2	73480	Chatham albatross
+sp:Thalassarche salvini	salalb1	73481	Salvin's albatross
+sp:Thalassarche melanophris	bkbalb	144433	Black-browed albatross
+genus:Thalassarche	smaalb1		Mollymawk
+sp:Phoebetria palpebrata	limalb1	4191	Light-mantled albatross
+sp:Diomedea exulans	wanalb1	4117	Snowy albatross
+sp:Phoebastria immutabilis	layalb	4144	Laysan albatross
+sp:Phoebastria nigripes	bkfalb	4141	Black-footed albatross
+sp:Phoebastria irrorata	wavalb	4143	Waved albatross
+sp:Phoebastria albatrus	shtalb	4142	Short-tailed albatross
+genus:Phoebastria			North Pacific albatross
+sp:Oceanites oceanicus	wispet	4146	Wilson's storm petrel
+sp:Pelagodroma marina	wfspet	4153	White-faced storm petrel
+sp:Fregetta tropica	bbspet1	4172	Black-bellied storm petrel
+sp:Hydrobates pelagicus	bripet	4170	European storm petrel
+sp:Hydrobates furcatus	ftspet	1289624	Fork-tailed storm petrel
+sp:Hydrobates hornbyi	rispet1	1289623	Ringed storm petrel
+sp:Hydrobates monorhis	swspet	1289619	Swinhoe's storm petrel
+sp:Hydrobates leucorhous	lcspet	1289622	Leach's storm petrel
+sp:Hydrobates socorroensis	leastp5	1289621	Townsend's storm petrel
+sp:Hydrobates cheimomnestes	leastp2	1289620	Ainley's storm petrel
+sp:Hydrobates homochroa	asspet	1289618	Ashy storm petrel
+sp:Hydrobates castro	barpet	1289617	Band-rumped storm petrel
+sp:Hydrobates tethys	wrspet	1289614	
+sp:Hydrobates melania	bkspet	1289613	Black storm petrel
+sp:Hydrobates tristrami	trspet	1289610	Tristram's storm petrel
+sp:Hydrobates microsoma	lsspet	1289609	Least storm petrel
+genus:Hydrobates	oceano1		Northern storm petrel
+group:storm-petrel	stopet		
+sp:Macronectes halli	norgip1	4197	Northern giant petrel
+sp:Fulmarus glacialis	norful	4180	Northern fulmar
+sp:Pterodroma gouldi	grwpet2	509032	Grey-faced petrel
+sp:Pterodroma solandri	solpet1	4032	Providence petrel
+sp:Pterodroma neglecta	kerpet	4046	Kermadec petrel
+sp:Pterodroma arminjoniana	tripet1	485628	Trindade petrel
+sp:Pterodroma heraldica	herpet2	485629	Herald petrel
+sp:Pterodroma ultima	murpet	4048	Murphy's petrel
+sp:Pterodroma inexpectata	motpet	4037	Mottled petrel
+sp:Pterodroma cahow	berpet	4036	Bermuda petrel
+sp:Pterodroma hasitata	bkcpet	4029	Black-capped petrel
+sp:Pterodroma externa	jufpet	4038	Juan Fernández petrel
+sp:Pterodroma sandwichensis	hawpet1	4061	Hawaiian petrel
+sp:Pterodroma cervicalis	whnpet	4045	White-necked petrel
+sp:Pterodroma hypoleuca	bonpet	4044	Bonin petrel
+sp:Pterodroma nigripennis	bkwpet	4054	Black-winged petrel
+sp:Pterodroma deserta	feapet2	342043	Desertas petrel
+sp:Pterodroma madeira	madpet	4058	Zino's petrel
+sp:Pterodroma cookii	coopet	4027	Cook's petrel
+sp:Pterodroma longirostris	stepet	4062	Stejneger's petrel
+genus:Pterodroma	pterod		Gadfly petrel
+sp:Pseudobulweria rostrata	tahpet1	73303	Tahiti petrel
+sp:Bulweria bulwerii	bulpet	4134	Bulwer's petrel
+sp:Bulweria fallax	joupet	4132	Jouanin's petrel
+genus:Bulweria	bulwer1		Bulweria
+sp:Procellaria aequinoctialis	whcpet1	4136	White-chinned petrel
+sp:Procellaria parkinsoni	parpet1	4137	Black petrel
+genus:Procellaria	procel1		Procellaria
+sp:Calonectris leucomelas	strshe	4189	Streaked shearwater
+sp:Calonectris diomedea	scoshe1	509656	Scopoli's shearwater
+sp:Calonectris borealis	corshe1	320711	Cory's shearwater
+sp:Calonectris edwardsii	cavshe1	72593	Cape Verde shearwater
+genus:Calonectris			Calonectris
+sp:Ardenna pacifica	wetshe	475125	Wedge-tailed shearwater
+sp:Ardenna bulleri	bulshe	475121	Buller's shearwater
+sp:Ardenna tenuirostris	shtshe	475116	Short-tailed shearwater
+sp:Ardenna grisea	sooshe	502899	Sooty shearwater
+sp:Ardenna gravis	greshe	475120	Great shearwater
+sp:Ardenna creatopus	pifshe	475115	Pink-footed shearwater
+sp:Ardenna carneipes	flfshe	475119	Flesh-footed shearwater
+genus:Ardenna			Ardenna
+sp:Puffinus nativitatis	chrshe	4101	Christmas shearwater
+sp:Puffinus puffinus	manshe	4093	Manx shearwater
+sp:Puffinus newelli	towshe2	111266	Newell's shearwater
+sp:Puffinus bryani	bryshe1	201029	Bryan's shearwater
+sp:Puffinus opisthomelas	bkvshe	4105	Black-vented shearwater
+sp:Puffinus lherminieri	audshe	201450	Sargasso shearwater
+sp:Puffinus baroli	litshe1	144441	Barolo shearwater
+genus:Puffinus	bawshe1		Puffinus
+group:shearwater	shearw		
+sp:Jabiru mycteria	jabiru	4773	Jabiru
+sp:Mycteria americana	woosto	4742	Wood stork
+sp:Fregata ariel	lesfri	4634	Lesser frigatebird
+sp:Fregata magnificens	magfri	4631	Magnificent frigatebird
+sp:Fregata minor	grefri	4636	Great frigatebird
+genus:Fregata	frigat		Frigatebird
+sp:Sula dactylatra	masboo	3788	Masked booby
+sp:Sula granti	nazboo1	56768	Nazca booby
+sp:Sula nebouxii	bfoboo	3786	Blue-footed booby
+sp:Sula leucogaster	brnboo	3797	Brown booby
+sp:Sula brewsteri	cocboo1	1578501	Cocos booby
+sp:Sula sula	refboo	3793	Red-footed booby
+genus:Sula	booby1		
+sp:Morus bassanus	norgan	3802	Northern gannet
+sp:Anhinga anhinga	anhing	5063	Anhinga
+sp:Urile penicillatus	bracor	1289607	Brandt's cormorant
+sp:Urile urile	refcor	1289606	Red-faced cormorant
+sp:Urile pelagicus	pelcor	1289605	Pelagic cormorant
+genus:Urile			Urile
+sp:Phalacrocorax carbo	grecor	4270	Great cormorant
+sp:Nannopterum auritum	doccor	1454382	Double-crested cormorant
+sp:Nannopterum brasilianum	neocor	1289601	Neotropic cormorant
+genus:Nannopterum			Nannopterum
+group:cormorant	cormor1		
+sp:Eudocimus albus	whiibi	3751	American white ibis
+sp:Eudocimus ruber	scaibi	3750	Scarlet ibis
+genus:Eudocimus			Eudocimus
+sp:Plegadis falcinellus	gloibi	3756	Glossy ibis
+sp:Plegadis chihi	whfibi	3759	White-faced ibis
+genus:Plegadis			Plegadis
+sp:Platalea ajaja	rosspo1	62529	Roseate spoonbill
+sp:Pelecanus erythrorhynchos	amwpel	4334	American white pelican
+sp:Pelecanus occidentalis	brnpel	4328	Brown pelican
+genus:Pelecanus	pelica1		Pelican
+sp:Tigrisoma mexicanum	btther1	5049	Bare-throated tiger heron
+sp:Botaurus exilis	leabit	1578960	Least bittern
+sp:Botaurus lentiginosus	amebit	5034	American bittern
+sp:Botaurus sinensis	yelbit	1583066	Yellow bittern
+genus:Botaurus			Botaurus
+sp:Egretta caerulea	libher	4937	Little blue heron
+sp:Egretta tricolor	triher	4938	Tricolored heron
+sp:Egretta rufescens	redegr	4948	Reddish egret
+sp:Egretta eulophotes	chiegr	4949	Chinese egret
+sp:Egretta thula	snoegr	4940	Snowy egret
+sp:Egretta garzetta	litegr	4943	Little egret
+sp:Egretta gularis	werher	4935	Western reef heron
+genus:Egretta	egrett1		Egretta
+sp:Nycticorax nycticorax	bcnher	4981	Black-crowned night heron
+sp:Nyctanassa violacea	ycnher	4999	Yellow-crowned night heron
+sp:Butorides virescens	grnher	5020	Green heron
+sp:Ardeola bacchus	chpher1	4990	Chinese pond heron
+sp:Ardea alba	greegr	144455	Great egret
+sp:Ardea intermedia	integr1	558445	Medium egret
+sp:Ardea ibis	categr1	411086	Western cattle egret
+sp:Ardea coromanda	categr2	1585373	Eastern cattle egret
+sp:Ardea cinerea	graher1	4954	Grey heron
+sp:Ardea herodias	grbher3	4956	Great blue heron
+genus:Ardea	ardea1		
+group:heron	heron1		
+sp:Gymnogyps californianus	calcon	4778	California condor
+sp:Coragyps atratus	blkvul	4765	Black vulture
+sp:Cathartes aura	turvul	4756	Turkey vulture
+group:vulture	vultur1		
+sp:Pandion haliaetus	osprey	116999	Osprey
+sp:Elanus leucurus	whtkit	5277	White-tailed kite
+sp:Chondrohierax uncinatus	hobkit	5329	Hook-billed kite
+sp:Pernis ptilorhynchus	orihob2	144458	Crested honey buzzard
+sp:Elanoides forficatus	swtkit	5301	Swallow-tailed kite
+sp:Aquila chrysaetos	goleag	5074	Golden eagle
+sp:Harpagus bidentatus	dotkit1	5280	Double-toothed kite
+sp:Tachyspiza soloensis	grfhaw1	1582890	Chinese sparrowhawk
+sp:Accipiter striatus	shshaw	5097	Sharp-shinned hawk
+sp:Accipiter nisus	eurspa1	5106	Eurasian sparrowhawk
+genus:Accipiter			Accipiter
+sp:Astur cooperii	coohaw	1579017	Cooper's hawk
+sp:Astur atricapillus	norgos	1579016	American goshawk
+genus:Astur			
+sp:Circus cyaneus	norhar1	559064	Hen harrier
+sp:Circus hudsonius	norhar2	558446	Northern harrier
+sp:Circus aeruginosus	wemhar1	5173	Western marsh harrier
+genus:Circus	harrie1		
+sp:Milvus migrans	blakit1	5268	Black kite
+sp:Haliaeetus leucocephalus	baleag	5305	Bald eagle
+sp:Haliaeetus albicilla	whteag	5309	White-tailed eagle
+sp:Haliaeetus pelagicus	stseag	5304	Steller's sea eagle
+genus:Haliaeetus			Haliaeetus
+sp:Ictinia mississippiensis	miskit	5416	Mississippi kite
+sp:Geranospiza caerulescens	crahaw	5411	Crane hawk
+sp:Rostrhamus sociabilis	snakit	5349	Snail kite
+sp:Buteogallus anthracinus	comblh1	5233	Common black hawk
+sp:Buteogallus urubitinga	grbhaw1	5238	Great black hawk
+genus:Buteogallus	buteog1		Buteogallus
+sp:Rupornis magnirostris	roahaw	201041	Roadside hawk
+sp:Parabuteo unicinctus	hrshaw	5355	Harris's hawk
+sp:Geranoaetus albicaudatus	whthaw	201043	White-tailed hawk
+sp:Buteo plagiatus	gryhaw2	199913	Gray hawk
+sp:Buteo lineatus	reshaw	5206	Red-shouldered hawk
+sp:Buteo platypterus	brwhaw	5227	Broad-winged hawk
+sp:Buteo solitarius	hawhaw	5185	Hawaiian hawk
+sp:Buteo brachyurus	shthaw	5186	Short-tailed hawk
+sp:Buteo swainsoni	swahaw	5196	Swainson's hawk
+sp:Buteo albonotatus	zothaw	5180	Zone-tailed hawk
+sp:Buteo jamaicensis	rethaw	5212	Red-tailed hawk
+sp:Buteo lagopus	rolhaw	5200	Rough-legged buzzard
+sp:Buteo regalis	ferhaw	5181	Ferruginous hawk
+sp:Buteo rufinus	lolbuz1	5192	Long-legged buzzard
+genus:Buteo	buteo		Buteo
+group:accipiter			
+group:eagle	eagle1		
+group:hawk	hawk		
+group:raptor	diurap1		
+sp:Tyto furcata	brnowl	1578502	American barn owl
+sp:Otus sunia	orsowl	20234	Oriental scops owl
+sp:Psiloscops flammeolus	flaowl	339605	Flammulated owl
+sp:Megascops trichopsis	whsowl1	19798	Whiskered screech owl
+sp:Megascops kennicottii	wesowl1	19743	Western screech owl
+sp:Megascops asio	easowl1	19765	Eastern screech owl
+genus:Megascops	screec1		Screech owl
+sp:Bubo virginianus	grhowl	20044	Great horned owl
+sp:Bubo scandiacus	snoowl1	144594	Snowy owl
+genus:Bubo	bubo1		
+sp:Surnia ulula	nohowl	20372	Northern hawk-owl
+sp:Glaucidium gnoma	nopowl	19812	Northern pygmy owl
+sp:Glaucidium brasilianum	fepowl	19822	Ferruginous pygmy owl
+genus:Glaucidium	glauci1		
+sp:Micrathene whitneyi	elfowl	20379	Elf owl
+sp:Athene cunicularia	burowl	19975	Burrowing owl
+sp:Strix occidentalis	spoowl	19959	Spotted owl
+sp:Strix varia	brdowl	19893	Barred owl
+sp:Strix virgata	motowl	72674	Mottled owl
+sp:Strix nebulosa	grgowl	19890	Great grey owl
+genus:Strix	strix1		
+sp:Asio otus	loeowl	20307	Long-eared owl
+sp:Asio stygius	styowl1	20331	Stygian owl
+sp:Asio flammeus	sheowl	20315	Short-eared owl
+genus:Asio	asio1		Asio
+sp:Aegolius funereus	borowl	20359	Boreal owl
+sp:Aegolius acadicus	nswowl	20356	Northern saw-whet owl
+genus:Aegolius			Aegolius
+sp:Ninox japonica	norboo1	144603	Northern boobook
+group:owl	owl1		
+sp:Trogon elegans	eletro2	20781	Elegant trogon
+sp:Euptilotis neoxenus	earque	20861	Eared quetzal
+sp:Upupa epops	hoopoe	20969	Eurasian hoopoe
+sp:Megaceryle torquata	rinkin1	2552	Ringed kingfisher
+sp:Megaceryle alcyon	belkin1	2548	Belted kingfisher
+genus:Megaceryle			Megaceryle
+sp:Chloroceryle amazona	amakin1	2679	Amazon kingfisher
+sp:Chloroceryle americana	grnkin	2669	Green kingfisher
+genus:Chloroceryle	chloro3		American green kingfisher
+sp:Jynx torquilla	eurwry	18448	Eurasian wryneck
+sp:Melanerpes lewis	lewwoo	18160	Lewis's woodpecker
+sp:Melanerpes erythrocephalus	rehwoo	18204	Red-headed woodpecker
+sp:Melanerpes formicivorus	acowoo	18209	Acorn woodpecker
+sp:Melanerpes uropygialis	gilwoo	18161	Gila woodpecker
+sp:Melanerpes aurifrons	gofwoo	18167	Golden-fronted woodpecker
+sp:Melanerpes carolinus	rebwoo	18205	Red-bellied woodpecker
+genus:Melanerpes	melane1		Melanerpes
+sp:Sphyrapicus thyroideus	wilsap	18460	Williamson's sapsucker
+sp:Sphyrapicus varius	yebsap	18463	Yellow-bellied sapsucker
+sp:Sphyrapicus nuchalis	rensap	18467	Red-naped sapsucker
+sp:Sphyrapicus ruber	rebsap	18464	Red-breasted sapsucker
+genus:Sphyrapicus	sapsuc		Sapsucker
+sp:Picoides dorsalis	attwoo1	17638	American three-toed woodpecker
+sp:Picoides arcticus	bkbwoo	17694	Black-backed woodpecker
+genus:Picoides			Picoides
+sp:Dendrocopos major	grswoo	17871	Great spotted woodpecker
+sp:Dryobates pubescens	dowwoo	792988	Downy woodpecker
+sp:Dryobates nuttallii	nutwoo	792987	Nuttall's woodpecker
+sp:Dryobates scalaris	labwoo	792986	Ladder-backed woodpecker
+sp:Dryobates borealis	recwoo	1651486	Red-cockaded woodpecker
+sp:Dryobates villosus	haiwoo	1651487	Hairy woodpecker
+sp:Dryobates albolarvatus	whhwoo	1651488	
+sp:Dryobates arizonae	ariwoo	1651498	
+genus:Dryobates			Dryobates
+sp:Colaptes auratus	norfli	18236	Northern flicker
+sp:Colaptes chrysoides	gilfli	18256	Gilded flicker
+genus:Colaptes	colapt1		Colaptes
+sp:Dryocopus pileatus	pilwoo	17855	Pileated woodpecker
+sp:Campephilus principalis	ivbwoo	18288	Ivory-billed woodpecker
+group:woodpecker	woodpe1		
+sp:Micrastur semitorquatus	coffal1	4698	Collared forest falcon
+sp:Caracara plancus	y00678	4715	Crested caracara
+sp:Milvago chimachima	yehcar1	1432779	Yellow-headed caracara
+sp:Falco tinnunculus	eurkes	472766	Common kestrel
+sp:Falco sparverius	amekes	4665	American kestrel
+sp:Falco vespertinus	reffal1	4641	Red-footed falcon
+sp:Falco columbarius	merlin	4672	Merlin (bird)
+sp:Falco subbuteo	eurhob	4643	Eurasian hobby
+sp:Falco femoralis	aplfal	4645	Aplomado falcon
+sp:Falco rufigularis	batfal1	4664	Bat falcon
+sp:Falco rusticolus	gyrfal	4657	Gyrfalcon
+sp:Falco peregrinus	perfal	4647	Peregrine falcon
+sp:Falco mexicanus	prafal	4644	Prairie falcon
+genus:Falco	falcon		
+group:large-falcon	larfal		
+group:falcon	falcon		
+sp:Melopsittacus undulatus	budger	19339	Budgerigar
+sp:Myiopsitta monachus	monpar	19349	Monk parakeet
+sp:Conuropsis carolinensis	carpar		Carolina parakeet
+sp:Aratinga nenday	bkhpar	367562	Nanday parakeet
+sp:Psittacara holochlorus	grnpar	979922	Green parakeet
+sp:Psittacara mitratus	mitpar	367571	Mitred parakeet
+sp:Psittacara erythrogenys	rempar	367572	Red-masked parakeet
+genus:Psittacara	psitta2		Psittacara
+sp:Rhynchopsitta pachyrhyncha	thbpar	19318	Thick-billed parrot
+sp:Brotogeris versicolurus	whwpar	19210	White-winged parakeet
+sp:Brotogeris chiriri	yecpar	19215	Yellow-chevroned parakeet
+genus:Brotogeris	brotog1		Brotogeris
+sp:Amazona viridigenalis	recpar	18976	Red-crowned amazon
+sp:Amazona finschi	licpar	18993	Lilac-crowned amazon
+genus:Amazona	amazon		Amazon parrot
+sp:Amazona oratrix	yehpar	18998	Yellow-headed amazon
+group:parrot			
+sp:Psittacula krameri	rorpar	18911	Rose-ringed parakeet
+sp:Agapornis roseicollis	peflov	19079	Rosy-faced lovebird
+sp:Tityra semifasciata	mastit1	8834	Masked tityra
+sp:Pachyramphus major	grcbec1	8695	Grey-collared becard
+sp:Pachyramphus aglaiae	rotbec	8671	Rose-throated becard
+genus:Pachyramphus	becard1		Becard
+sp:Camptostoma imberbe	nobtyr	16968	Northern beardless tyrannulet
+sp:Myiopagis viridicata	greela	16892	Greenish elaenia
+sp:Elaenia parvirostris	smbela1	16733	Small-billed elaenia
+sp:Elaenia albiceps	whcela1	16686	White-crested elaenia
+genus:Elaenia	elaeni1		Elaenia
+sp:Myiarchus tuberculifer	ducfly	15990	Dusky-capped flycatcher
+sp:Myiarchus cinerascens	astfly	16010	Ash-throated flycatcher
+sp:Myiarchus nuttingi	nutfly1	16035	Nutting's flycatcher
+sp:Myiarchus crinitus	grcfly	16028	Great crested flycatcher
+sp:Myiarchus tyrannulus	bncfly	16016	Brown-crested flycatcher
+sp:Myiarchus sagrae	lasfly	16025	La Sagra's flycatcher
+genus:Myiarchus	myiarc		Myiarchus
+sp:Pitangus sulphuratus	grekis	16956	Great kiskadee
+sp:Myiozetetes similis	socfly1	16842	Social flycatcher
+sp:Myiodynastes luteiventris	subfly	16071	Sulphur-bellied flycatcher
+sp:Legatus leucophaius	pirfly1	17312	Piratic flycatcher
+sp:Empidonomus varius	varfly	17060	Variegated flycatcher
+sp:Empidonomus aurantioatrocristatus	croslf1		Crowned slaty flycatcher
+genus:Empidonomus			Empidonomus
+sp:Tyrannus melancholicus	trokin	16787	Tropical kingbird
+sp:Tyrannus couchii	coukin	16770	Couch's kingbird
+sp:Tyrannus vociferans	caskin	16779	Cassin's kingbird
+sp:Tyrannus crassirostris	thbkin	16784	Thick-billed kingbird
+sp:Tyrannus verticalis	weskin	16791	Western kingbird
+sp:Tyrannus tyrannus	easkin	16782	Eastern kingbird
+sp:Tyrannus dominicensis	grykin	16798	Gray kingbird
+sp:Tyrannus caudifasciatus	logkin	16771	Loggerhead kingbird
+sp:Tyrannus forficatus	sctfly	16783	Scissor-tailed flycatcher
+sp:Tyrannus savana	fotfly	16793	Fork-tailed flycatcher
+genus:Tyrannus	tyrann1		Kingbird
+sp:Mitrephanes phaeocercus	tuffly	16326	Northern tufted flycatcher
+sp:Contopus cooperi	olsfly	16110	Olive-sided flycatcher
+sp:Contopus pertinax	grepew	16106	Greater pewee
+sp:Contopus sordidulus	wewpew	16079	Western wood pewee
+sp:Contopus virens	eawpew	16100	Eastern wood pewee
+sp:Contopus caribaeus	cubpew1	16085	Cuban pewee
+genus:Contopus	pewee1		Pewee
+sp:Empidonax flaviventris	yebfly	16603	Yellow-bellied flycatcher
+sp:Empidonax virescens	acafly	16638	Acadian flycatcher
+sp:Empidonax alnorum	aldfly	16620	Alder flycatcher
+sp:Empidonax traillii	wilfly	16611	Willow flycatcher
+sp:Empidonax minimus	leafly	16602	Least flycatcher
+sp:Empidonax hammondii	hamfly	16624	Hammond's flycatcher
+sp:Empidonax wrightii	gryfly	16622	American gray flycatcher
+sp:Empidonax oberholseri	dusfly	16621	American dusky flycatcher
+sp:Empidonax affinis	pinfly1	16632	Pine flycatcher
+sp:Empidonax difficilis	wesfly	16598	Western flycatcher
+sp:Empidonax fulvifrons	bubfly	16604	Buff-breasted flycatcher
+genus:Empidonax	empido		Empidonax
+sp:Sayornis nigricans	blkpho	17013	Black phoebe
+sp:Sayornis phoebe	easpho	17008	Eastern phoebe
+sp:Sayornis saya	saypho	17009	Say's phoebe
+genus:Sayornis	phoebe1		Sayornis
+sp:Pyrocephalus rubinus	verfly	16447	Scarlet flycatcher
+group:flycatcher	flycat1		
+sp:Vireo atricapilla	bkcvir1	73557	Black-capped vireo
+sp:Vireo griseus	whevir	17408	White-eyed vireo
+sp:Vireo crassirostris	thbvir	980033	Thick-billed vireo
+sp:Vireo gundlachii	cubvir1	17390	Cuban vireo
+sp:Vireo bellii	belvir	17356	Bell's vireo
+sp:Vireo vicinior	gryvir	17363	Gray vireo
+sp:Vireo huttoni	hutvir	17375	Hutton's vireo
+sp:Vireo flavifrons	yetvir	17365	Yellow-throated vireo
+sp:Vireo cassinii	casvir	17382	Cassin's vireo
+sp:Vireo solitarius	buhvir	17402	Blue-headed vireo
+sp:Vireo plumbeus	plsvir	17362	Plumbeous vireo
+sp:Vireo philadelphicus	phivir	17364	Philadelphia vireo
+sp:Vireo swainsoni	wewvir2	1652206	Warbling vireo
+sp:Vireo gilvus	eawvir1	17394	Warbling vireo
+sp:Vireo olivaceus	reevir1	891704	Red-eyed vireo
+sp:Vireo flavoviridis	yegvir	17367	Yellow-green vireo
+sp:Vireo altiloquus	bkwvir	17399	Black-whiskered vireo
+sp:Vireo magister	yucvir	17383	Yucatan vireo
+genus:Vireo	vireo1		Vireo
+sp:Chasiempis sclateri	elepai5	72657	Kauaʻi ʻelepaio
+sp:Chasiempis ibidis	elepai4	72656	Oʻahu ʻelepaio
+sp:Chasiempis sandwichensis	elepai	8645	Hawaiʻi ʻelepaio
+sp:Lanius cristatus	brnshr	12021	Brown shrike
+sp:Lanius collurio	rebshr1	12038	Red-backed shrike
+sp:Lanius ludovicianus	logshr	12024	Loggerhead shrike
+sp:Lanius borealis	norshr4	558512	Northern shrike
+genus:Lanius			Lanius
+sp:Perisoreus canadensis	gryjay	8335	Canada jay
+sp:Cyanocorax morio	brnjay	1584194	Brown jay
+sp:Cyanocorax yncas	grnjay	8474	Inca jay
+genus:Cyanocorax	cyanoc1		Cyanocorax
+sp:Gymnorhinus cyanocephalus	pinjay	8618	Pinyon jay
+sp:Cyanocitta stelleri	stejay	8234	Steller's jay
+sp:Cyanocitta cristata	blujay	8229	Blue jay
+genus:Cyanocitta			Cyanocitta
+sp:Aphelocoma coerulescens	flsjay	7829	Florida scrub jay
+sp:Aphelocoma insularis	issjay	7845	Island scrub jay
+sp:Aphelocoma californica	cowscj1	506118	California scrub jay
+sp:Aphelocoma woodhouseii	wooscj2	506117	Woodhouse's scrub jay
+sp:Aphelocoma wollweberi	mexjay4	144207	Mexican jay
+genus:Aphelocoma	scrjay		Aphelocoma
+sp:Nucifraga columbiana	clanut	8520	Clark's nutcracker
+sp:Pica hudsonia	bkbmag1	143853	Black-billed magpie
+sp:Pica nuttalli	yebmag	8319	Yellow-billed magpie
+genus:Pica	pica1		
+sp:Coloeus monedula	eurjac	336399	Western jackdaw
+sp:Corvus brachyrhynchos	amecro	8021	American crow
+sp:Corvus imparatus	tamcro	8020	Tamaulipas crow
+sp:Corvus ossifragus	fiscro	8001	Fish crow
+sp:Corvus hawaiiensis	hawcro	8015	Hawaiian crow
+sp:Corvus cryptoleucus	chirav	8003	Chihuahuan raven
+sp:Corvus corax	comrav	8010	Common raven
+genus:Corvus	y00639		Corvus
+sp:Auriparus flaviceps	verdin	7603	Verdin
+sp:Poecile carolinensis	carchi	144814	Carolina chickadee
+sp:Poecile atricapillus	bkcchi	144815	Black-capped chickadee
+sp:Poecile gambeli	mouchi	144816	Mountain chickadee
+sp:Poecile sclateri	mexchi	144817	Mexican chickadee
+sp:Poecile rufescens	chbchi	144820	Chestnut-backed chickadee
+sp:Poecile hudsonicus	borchi2	144821	Boreal chickadee
+sp:Poecile cinctus	gyhchi	144822	Grey-headed chickadee
+genus:Poecile	chicka1		Poecile
+sp:Baeolophus wollweberi	britit	13630	Bridled titmouse
+sp:Baeolophus inornatus	oaktit	13633	Oak titmouse
+sp:Baeolophus ridgwayi	juntit1	13634	Juniper titmouse
+sp:Baeolophus bicolor	tuftit	13632	Tufted titmouse
+sp:Baeolophus atricristatus	blctit4	13631	Black-crested titmouse
+genus:Baeolophus			Baeolophus
+sp:Alauda arvensis	skylar	7347	Eurasian skylark
+sp:Eremophila alpestris	horlar	7294	Horned lark
+sp:Arundinax aedon	thbwar1	793194	Thick-billed warbler
+sp:Hippolais icterina	ictwar1	116918	Icterine warbler
+sp:Acrocephalus familiaris	miller	116756	Millerbird
+sp:Acrocephalus schoenobaenus	sedwar1	116804	Sedge warbler
+sp:Acrocephalus dumetorum	blrwar1	116797	Blyth's reed warbler
+genus:Acrocephalus	acroce1		
+sp:Helopsaltes certhiola	pagwar1	1289501	Pallas's grasshopper warbler
+sp:Helopsaltes ochotensis	migwar	1289500	Middendorff's grasshopper warbler
+genus:Helopsaltes	helops1		Helopsaltes
+sp:Locustella lanceolata	lanwar	116939	Lanceolated warbler
+sp:Locustella fluviatilis	eurwar2	116938	River warbler
+genus:Locustella	locust6		Locustella
+sp:Riparia riparia	banswa	11941	Sand martin
+sp:Tachycineta bicolor	treswa	11935	Tree swallow
+sp:Tachycineta cyaneoviridis	bahswa	11927	Bahama swallow
+sp:Tachycineta thalassina	vigswa	11931	Violet-green swallow
+sp:Tachycineta albilinea	manswa1	11930	Mangrove swallow
+genus:Tachycineta	tachyc1		Tachycineta
+sp:Pygochelidon cyanoleuca	bawswa1	68826	Blue-and-white swallow
+sp:Stelgidopteryx serripennis	nrwswa	11970	Northern rough-winged swallow
+sp:Progne tapera	brcmar1	11870	Brown-chested martin
+sp:Progne subis	purmar	11867	Purple martin
+sp:Progne elegans	soumar	11866	Southern martin
+sp:Progne chalybea	gybmar	11872	Grey-breasted martin
+sp:Progne cryptoleuca	cubmar	11864	Cuban martin
+genus:Progne	martin1		Progne
+sp:Hirundo rustica	barswa	11901	Barn swallow
+sp:Delichon lagopodum	comhom2	1506929	Siberian house martin
+sp:Petrochelidon pyrrhonota	cliswa	11858	Cliff swallow
+sp:Petrochelidon fulva	cavswa	11855	Cave swallow
+genus:Petrochelidon	petroc1		Petrochelidon
+group:swallow	swallo		
+sp:Psaltriparus minimus	bushti	7266	American bushtit
+sp:Horornis diphone	jabwar	980065	Japanese bush warbler
+sp:Phylloscopus trochilus	wlwwar	117055	Willow warbler
+sp:Phylloscopus collybita	comchi1	117016	Common chiffchaff
+sp:Phylloscopus sibilatrix	woowar	117048	Wood warbler
+sp:Phylloscopus fuscatus	duswar	117022	Dusky warbler
+sp:Phylloscopus proregulus	palwar5	117041	Pallas's leaf warbler
+sp:Phylloscopus inornatus	yebwar3	117028	Yellow-browed warbler
+sp:Phylloscopus borealis	arcwar1	117008	Arctic warbler
+sp:Phylloscopus examinandus	arcwar2	367656	Kamchatka leaf warbler
+genus:Phylloscopus	phyllo1		Leaf warbler
+sp:Pycnonotus cafer	revbul	14593	Red-vented bulbul
+sp:Pycnonotus jocosus	rewbul	14591	Red-whiskered bulbul
+sp:Curruca curruca	leswhi4	1289484	Lesser whitethroat
+sp:Chamaea fasciata	wrenti	15256	Wrentit
+sp:Zosterops japonicus	warwhe1	980262	Warbling white-eye
+sp:Pterorhinus pectoralis	gnlthr	1289399	Greater necklaced laughingthrush
+sp:Garrulax canorus	melthr	15156	Chinese hwamei
+sp:Leiothrix lutea	reblei	15560	Red-billed leiothrix
+sp:Corthylio calendula	ruckin	1289388	Ruby-crowned kinglet
+sp:Regulus satrapa	gockin	117100	Golden-crowned kinglet
+sp:Bombycilla garrulus	bohwax	7429	Bohemian waxwing
+sp:Bombycilla cedrorum	cedwax	7428	Cedar waxwing
+genus:Bombycilla			Waxwing
+sp:Ptiliogonys cinereus	grsfly1	367678	Grey silky-flycatcher
+sp:Phainopepla nitens	phaino	117002	Phainopepla
+sp:Moho braccatus	kauoo		Kauaʻi ʻōʻō
+sp:Moho apicalis	oahoo		Oʻahu ʻōʻō
+sp:Moho bishopi	bisoo		Bishop's ʻōʻō
+sp:Moho nobilis	hawoo		Hawaiʻi ʻōʻō
+sp:Chaetoptila angustipluma	kioea		Kioea
+sp:Sitta canadensis	rebnut	14823	Red-breasted nuthatch
+sp:Sitta carolinensis	whbnut	14801	White-breasted nuthatch
+sp:Sitta pygmaea	pygnut	14816	Pygmy nuthatch
+sp:Sitta pusilla	bnhnut	14825	Brown-headed nuthatch
+genus:Sitta	nuthat1		
+sp:Certhia americana	brncre	7458	Brown creeper
+sp:Polioptila caerulea	buggna	7493	Blue-gray gnatcatcher
+sp:Polioptila melanura	bktgna	7498	Black-tailed gnatcatcher
+sp:Polioptila californica	calgna	7497	California gnatcatcher
+sp:Polioptila nigriceps	bkcgna	7491	Black-capped gnatcatcher
+genus:Polioptila	gnatca1		Polioptila
+sp:Salpinctes obsoletus	rocwre	7486	Rock wren
+sp:Catherpes mexicanus	canwre	7464	Canyon wren
+sp:Thryophilus sinaloa	sinwre1	144868	Sinaloa wren
+sp:Campylorhynchus brunneicapillus	cacwre	7470	Cactus wren
+sp:Thryomanes bewickii	bewwre	7576	Bewick's wren
+sp:Thryothorus ludovicianus	carwre	7513	Carolina wren
+sp:Troglodytes aedon	houwre	7562	Northern house wren
+sp:Troglodytes pacificus	pacwre1	144882	Pacific wren
+sp:Troglodytes hiemalis	winwre3	144883	Winter wren
+genus:Troglodytes			
+sp:Cistothorus stellaris	sedwre1	1286843	Sedge wren
+sp:Cistothorus palustris	marwre	7601	Marsh wren
+genus:Cistothorus			Cistothorus
+group:wren	wren1		
+sp:Melanotis caerulescens	blumoc	15035	Blue mockingbird
+sp:Dumetella carolinensis	grycat	14995	Gray catbird
+sp:Toxostoma curvirostre	cubthr	14912	Curve-billed thrasher
+sp:Toxostoma rufum	brnthr	14898	Brown thrasher
+sp:Toxostoma longirostre	lobthr	14895	Long-billed thrasher
+sp:Toxostoma bendirei	benthr	14891	Bendire's thrasher
+sp:Toxostoma redivivum	calthr	14906	California thrasher
+sp:Toxostoma lecontei	lecthr	14892	LeConte's thrasher
+sp:Toxostoma crissale	crithr	14890	Crissal thrasher
+genus:Toxostoma	toxost1		Toxostoma
+sp:Oreoscoptes montanus	sagthr	15045	Sage thrasher
+sp:Mimus gundlachii	bahmoc	14880	Bahama mockingbird
+sp:Mimus polyglottos	normoc	14886	Northern mockingbird
+genus:Mimus	mimus1		Mimus
+sp:Sturnus vulgaris	eursta	14850	Common starling
+sp:Acridotheres tristis	commyn	204454	Common myna
+sp:Acridotheres cristatellus	cremyn	14872	Crested myna
+sp:Cinclus mexicanus	amedip	7643	American dipper
+sp:Sialia sialis	easblu	12942	Eastern bluebird
+sp:Sialia mexicana	wesblu	12937	Western bluebird
+sp:Sialia currucoides	moublu	12936	Mountain bluebird
+genus:Sialia	bluebi		
+sp:Myadestes townsendi	towsol	12951	Townsend's solitaire
+sp:Myadestes occidentalis	brbsol1	12949	Brown-backed solitaire
+genus:Myadestes			Myadestes
+sp:Myadestes myadestinus	kamao		Kāmaʻo
+sp:Myadestes woahensis	amaui		ʻĀmaui
+sp:Myadestes lanaiensis	olomao		Olomaʻo
+sp:Myadestes obscurus	omao	12961	ʻŌmaʻo
+sp:Myadestes palmeri	puaioh	12957	Puaiohi
+sp:Catharus aurantiirostris	obnthr1	12900	Orange-billed nightingale-thrush
+sp:Catharus mexicanus	bhnthr1	12889	Black-headed nightingale-thrush
+sp:Catharus fuscescens	veery	12901	Veery
+sp:Catharus minimus	gycthr	12883	Gray-cheeked thrush
+sp:Catharus bicknelli	bicthr	12899	Bicknell's thrush
+sp:Catharus ustulatus	swathr	12878	Swainson's thrush
+sp:Catharus guttatus	herthr	12890	Hermit thrush
+genus:Catharus	cathus		Catharus
+sp:Hylocichla mustelina	woothr	13270	Wood thrush
+sp:Turdus viscivorus	misthr1	12735	Mistle thrush
+sp:Turdus merula	eurbla	12716	Common blackbird
+sp:Turdus obscurus	eyethr	12776	Eyebrowed thrush
+sp:Turdus eunomus	dusthr2	145087	Dusky thrush
+sp:Turdus naumanni	dusthr1	203818	Naumann's thrush
+sp:Turdus pilaris	fieldf	12707	Fieldfare
+sp:Turdus iliacus	redwin	12749	Redwing
+sp:Turdus philomelos	sonthr1	12748	Song thrush
+sp:Turdus grayi	clcrob	12720	Clay-colored thrush
+sp:Turdus assimilis	whtrob1	12711	White-throated thrush
+sp:Turdus rufopalliatus	rubrob	12714	Rufous-backed thrush
+sp:Turdus migratorius	amerob	12727	American robin
+sp:Turdus plumbeus	relthr1	12718	Western red-legged thrush
+genus:Turdus	turdus1		Turdus
+sp:Ixoreus naevius	varthr	145088	Varied thrush
+sp:Ridgwayia pinicola	aztthr	145089	Aztec thrush
+group:thrush	thrush1		
+sp:Muscicapa griseisticta	gysfly1	12988	Grey-streaked flycatcher
+sp:Muscicapa dauurica	asbfly	512431	Asian brown flycatcher
+sp:Muscicapa striata	spofly1	12971	Spotted flycatcher
+sp:Muscicapa sibirica	dasfly	12987	Dark-sided flycatcher
+genus:Muscicapa	muscic1		Muscicapa
+sp:Copsychus malabaricus	whrsha	204490	White-rumped shama
+sp:Erithacus rubecula	eurrob1	13094	European robin
+sp:Larvivora cyane	sibrob	145060	Siberian blue robin
+sp:Larvivora sibilans	rutrob1	145055	Rufous-tailed robin
+genus:Larvivora			Larvivora
+sp:Luscinia svecica	blueth	13071	Bluethroat
+sp:Calliope calliope	sibrub	145064	Siberian rubythroat
+sp:Tarsiger cyanurus	refblu1	210941	Red-flanked bluetail
+sp:Ficedula narcissina	narfly2	13128	Narcissus flycatcher
+sp:Ficedula mugimaki	mugfly	13127	Mugimaki flycatcher
+sp:Ficedula albicilla	taifly1	68519	Taiga flycatcher
+genus:Ficedula	ficedu1		Ficedula
+sp:Phoenicurus phoenicurus	comred2	12992	Common redstart
+sp:Monticola saxatilis	rtrthr1	13140	Common rock thrush
+sp:Monticola solitarius	burthr	13141	Blue rock thrush
+genus:Monticola	rockth1		Rock thrush
+sp:Saxicola maurus	sibsto1	201193	Siberian stonechat
+sp:Oenanthe oenanthe	norwhe	12822	Northern wheatear
+sp:Oenanthe pleschanka	piewhe1	12830	Pied wheatear
+genus:Oenanthe	wheate1		
+sp:Peucedramus taeniatus	oliwar	9312	Olive warbler
+sp:Euodice cantans	afrsil1	145351	African silverbill
+sp:Padda oryzivora	javspa	72992	Java sparrow
+sp:Lonchura punctulata	nutman	13893	Scaly-breasted munia
+sp:Lonchura malacca	trimun	979790	Tricoloured munia
+genus:Lonchura	lonchu1		Lonchura
+sp:Lonchura atricapilla	chemun	72989	Chestnut munia
+sp:Amandava amandava	redava	13959	Red avadavat
+sp:Glaucestrilda caerulescens	lavwax	1289375	Lavender waxbill
+sp:Estrilda astrild	comwax	13770	Common waxbill
+sp:Prunella montanella	sibacc	13983	Siberian accentor
+sp:Passer domesticus	houspa	13858	House sparrow
+sp:Passer montanus	eutspa	13851	Eurasian tree sparrow
+genus:Passer	passer2		Passer
+sp:Motacilla tschutschensis	eaywag	145207	Eastern yellow wagtail
+sp:Motacilla citreola	citwag	13687	Citrine wagtail
+sp:Motacilla cinerea	grywag	13688	Grey wagtail
+sp:Motacilla alba	whiwag	13695	White wagtail
+genus:Motacilla	wagtai1		Wagtail
+sp:Anthus trivialis	trepip	13711	Tree pipit
+sp:Anthus hodgsoni	olbpip	13724	Olive-backed pipit
+sp:Anthus gustavi	pecpip	13727	Pechora pipit
+sp:Anthus cervinus	retpip	13721	Red-throated pipit
+sp:Anthus japonicus	sibpip1	1580267	Siberian pipit
+sp:Anthus rubescens	amepip	13732	American pipit
+sp:Anthus spragueii	sprpip	13710	Sprague's pipit
+genus:Anthus	pipit1		Pipit
+sp:Fringilla coelebs	comcha	10070	Eurasian chaffinch
+sp:Fringilla montifringilla	brambl	10069	Brambling
+genus:Fringilla			Fringilla
+sp:Coccothraustes vespertinus	evegro	1650411	Evening grosbeak
+sp:Coccothraustes coccothraustes	hawfin	9801	Hawfinch
+genus:Coccothraustes			Hawfinch
+sp:Carpodacus erythrinus	comros	9639	
+sp:Carpodacus roseus	palros2	9640	Pallas's rosefinch
+genus:Carpodacus	carpod		Rosefinch
+sp:Melamprosops phaeosoma	poouli		Poʻouli
+sp:Oreomystis bairdi	akikik	10655	ʻAkikiki
+sp:Paroreomyza maculata	oahala		Oʻahu ʻalauahio
+sp:Paroreomyza flammea	kakawa		Kākāwahie
+sp:Paroreomyza montana	mauala	10604	Maui ʻalauahio
+sp:Loxioides bailleui	palila	10284	Palila
+sp:Telespiza cantans	layfin	9829	Laysan finch
+sp:Telespiza ultima	nihfin	9828	Nīhoa finch
+sp:Chloridops kona	kongro		Kona grosbeak
+sp:Rhodacanthis flaviceps	lekfin		Lesser koa finch
+sp:Rhodacanthis palmeri	grkfin		Greater koa finch
+sp:Ciridops anna	ulahaw		ʻUla-ʻai-hāwane
+sp:Palmeria dolei	crehon	10657	ʻAkohekohe
+sp:Himatione fraithii	apapan2		Laysan honeycreeper
+sp:Himatione sanguinea	apapan	10684	ʻApapane
+sp:Drepanis coccinea	iiwi	512251	ʻIʻiwi
+sp:Drepanis pacifica	hawmam1		Hawaii mamo
+sp:Drepanis funerea	blkmam		Black mamo
+sp:Psittirostra psittacea	ou		ʻŌʻū
+sp:Dysmorodrepanis munroi	lanhoo		Lānaʻi hookbill
+sp:Pseudonestor xanthophrys	maupar	9824	Maui parrotbill
+sp:Hemignathus hanapepe	nukupu2		Kauaʻi nukupuʻu
+sp:Hemignathus lucidus	nukupu3		Oʻahu nukupuʻu
+sp:Hemignathus affinis	nukupu1		Maui nukupuʻu
+sp:Hemignathus wilsoni	akiapo	512283	ʻAkiapōlāʻau
+sp:Akialoa obscura	lesaki		Lesser ʻakialoa
+sp:Akialoa stejnegeri	greaki4		Kauaʻi ʻakialoa
+sp:Akialoa ellisiana	greaki2		Oʻahu ʻakialoa
+sp:Akialoa lanaiensis	greaki3		Maui Nui ʻakialoa
+sp:Magumma parva	aniani	145329	ʻAnianiau
+sp:Chlorodrepanis virens	hawama	512278	Hawaiʻi ʻamakihi
+sp:Chlorodrepanis flava	oahama	512279	Oʻahu ʻamakihi
+sp:Chlorodrepanis stejnegeri	kauama	512280	Kauaʻi ʻamakihi
+sp:Viridonia sagittirostris	greama		Greater ʻamakihi
+sp:Loxops mana	hawcre	339894	Hawaiʻi creeper
+sp:Loxops caeruleirostris	akekee	10405	Akekeʻe
+sp:Loxops wolstenholmei	akepa2		Oʻahu ʻākepa
+sp:Loxops ochraceus	akepa3		Maui ʻākepa
+sp:Loxops coccineus	akepa1	512256	Hawaiʻi ʻākepa
+sp:Pinicola enucleator	pingro	9771	Pine grosbeak
+sp:Pyrrhula pyrrhula	eurbul	9462	Eurasian bullfinch
+sp:Leucosticte arctoa	asrfin1	9614	Asian rosy finch
+sp:Leucosticte tephrocotis	gcrfin	9617	Gray-crowned rosy finch
+sp:Leucosticte atrata	bkrfin	9611	Black rosy finch
+sp:Leucosticte australis	bcrfin	9612	Brown-capped rosy finch
+genus:Leucosticte	rosfin		Mountain finch
+sp:Haemorhous mexicanus	houfin	199840	House finch
+sp:Haemorhous purpureus	purfin	199841	Purple finch
+sp:Haemorhous cassinii	casfin	199839	Cassin's finch
+genus:Haemorhous	haemor1		American rosefinch
+sp:Chloris sinica	origre	145361	Oriental greenfinch
+sp:Crithagra mozambica	yefcan	558601	Yellow-fronted canary
+sp:Acanthis flammea	redpol1	145300	Redpoll
+sp:Loxia curvirostra	redcro	10411	Red crossbill
+sp:Loxia sinesciuris	redcro9	558637	Cassia crossbill
+sp:Loxia leucoptera	whwcro	10423	Two-barred crossbill
+genus:Loxia	crossb		Crossbill
+sp:Carduelis carduelis	eurgol	9398	European goldfinch
+sp:Spinus spinus	eursis	145303	Eurasian siskin
+sp:Spinus pinus	pinsis	145304	Pine siskin
+sp:Spinus psaltria	lesgol	145308	Lesser goldfinch
+sp:Spinus lawrencei	lawgol	145309	Lawrence's goldfinch
+sp:Spinus tristis	amegfi	145310	American goldfinch
+genus:Spinus	spinus1		
+sp:Serinus canaria	comcan	9246	Atlantic canary
+group:finch	finch1		
+sp:Calcarius lapponicus	laplon	116840	Lapland longspur
+sp:Calcarius ornatus	chclon	117153	Chestnut-collared longspur
+sp:Calcarius pictus	smilon	116841	Smith's longspur
+genus:Calcarius			Longspur
+sp:Rhynchophanes mccownii	mcclon	117223	Thick-billed longspur
+sp:Plectrophenax nivalis	snobun	117059	Snow bunting
+sp:Plectrophenax hyperboreus	mckbun	117176	McKay's bunting
+genus:Plectrophenax			Plectrophenax
+sp:Emberiza leucocephalos	pinbun	9210	Pine bunting
+sp:Emberiza chrysophrys	yebbun1	9187	Yellow-browed bunting
+sp:Emberiza pusilla	litbun	9197	Little bunting
+sp:Emberiza rustica	rusbun	9188	Rustic bunting
+sp:Emberiza elegans	yetbun1	9207	Yellow-throated bunting
+sp:Emberiza aureola	yebbun	9212	Yellow-breasted bunting
+sp:Emberiza variabilis	grybun	9199	Grey bunting
+sp:Emberiza pallasi	palbun	9191	Pallas's reed bunting
+sp:Emberiza schoeniclus	reebun	9201	Common reed bunting
+genus:Emberiza	emberi1		Emberiza
+sp:Peucaea carpalis	ruwspa	73174	Rufous-winged sparrow
+sp:Peucaea botterii	botspa	73173	Botteri's sparrow
+sp:Peucaea cassinii	casspa	73175	Cassin's sparrow
+sp:Peucaea aestivalis	bacspa	73172	Bachman's sparrow
+genus:Peucaea	peucae1		Peucaea
+sp:Ammodramus savannarum	graspa	10139	Grasshopper sparrow
+sp:Arremonops rufivirgatus	olispa	10173	Olive sparrow
+sp:Amphispizopsis quinquestriata	fisspa	1289367	Five-striped sparrow
+sp:Amphispiza bilineata	bktspa	9943	Black-throated sparrow
+sp:Chondestes grammacus	larspa	10479	Lark sparrow
+sp:Calamospiza melanocorys	larbun	10585	Lark bunting
+sp:Spizella passerina	chispa	9135	Chipping sparrow
+sp:Spizella pallida	clcspa	9148	Clay-colored sparrow
+sp:Spizella atrogularis	bkcspa	9139	Black-chinned sparrow
+sp:Spizella pusilla	fiespa	9152	Field sparrow
+sp:Spizella breweri	brespa	9144	Brewer's sparrow
+sp:Spizella wortheni	worspa	9133	Worthen's sparrow
+genus:Spizella	spizel1		Spizella
+sp:Passerella iliaca	foxspa	9156	Fox sparrow
+sp:Spizelloides arborea	amtspa	474210	American tree sparrow
+sp:Junco hyemalis	daejun	10094	Dark-eyed junco
+sp:Junco phaeonotus	yeejun	564898	Yellow-eyed junco
+genus:Junco			Junco
+sp:Zonotrichia leucophrys	whcspa	9176	White-crowned sparrow
+sp:Zonotrichia atricapilla	gocspa	9185	Golden-crowned sparrow
+sp:Zonotrichia querula	harspa	9182	Harris's sparrow
+sp:Zonotrichia albicollis	whtspa	9184	White-throated sparrow
+genus:Zonotrichia	zonotr1		Zonotrichia
+sp:Artemisiospiza belli	belspa2	344926	Bell's sparrow
+sp:Artemisiospiza nevadensis	sagspa1	338752	Sagebrush sparrow
+genus:Artemisiospiza			Artemisiospiza
+sp:Pooecetes gramineus	vesspa	10168	Vesper sparrow
+sp:Ammospiza leconteii	lecspa	437602	LeConte's sparrow
+sp:Ammospiza maritima	seaspa	793292	Seaside sparrow
+sp:Ammospiza nelsoni	nstspa	793286	Nelson's sparrow
+sp:Ammospiza caudacuta	sstspa	793289	Saltmarsh sparrow
+genus:Ammospiza	ammosp1		Ammospiza
+sp:Centronyx bairdii	baispa	793284	Baird's sparrow
+sp:Centronyx henslowii	henspa	793285	Henslow's sparrow
+genus:Centronyx			Centronyx
+sp:Passerculus sandwichensis	savspa	9981	Savannah sparrow
+sp:Melospiza melodia	sonspa	9100	Song sparrow
+sp:Melospiza lincolnii	linspa	9092	Lincoln's sparrow
+sp:Melospiza georgiana	swaspa	9096	Swamp sparrow
+genus:Melospiza			Melospiza
+sp:Melozone fusca	cantow	145289	Canyon towhee
+sp:Melozone aberti	abetow	73041	Abert's towhee
+sp:Melozone crissalis	caltow	73044	California towhee
+genus:Melozone			Melozone
+sp:Aimophila ruficeps	rucspa	9958	Rufous-crowned sparrow
+sp:Pipilo chlorurus	gnttow	9419	Green-tailed towhee
+sp:Pipilo maculatus	spotow	9420	Spotted towhee
+sp:Pipilo erythrophthalmus	eastow	9424	Eastern towhee
+genus:Pipilo			Pipilo
+group:sparrow	sparro1		
+sp:Spindalis zena	wesspi	10731	Western spindalis
+sp:Icteria virens	yebcha	10243	Yellow-breasted chat
+sp:Xanthocephalus xanthocephalus	yehbla	10470	Yellow-headed blackbird
+sp:Dolichonyx oryzivorus	boboli	10487	Bobolink
+sp:Sturnella lilianae	lilmea2	1456513	Chihuahuan meadowlark
+sp:Sturnella magna	easmea	9528	Eastern meadowlark
+sp:Sturnella neglecta	wesmea	9535	Western meadowlark
+genus:Sturnella	stumea1		Sturnella
+sp:Icterus wagleri	bkvori	9317	Black-vented oriole
+sp:Icterus spurius	orcori	9325	Orchard oriole
+sp:Icterus cucullatus	hooori	9319	Hooded oriole
+sp:Icterus pustulatus	stbori	9336	Streak-backed oriole
+sp:Icterus bullockii	bulori	9357	Bullock's oriole
+sp:Icterus pectoralis	spbori	9333	Spot-breasted oriole
+sp:Icterus gularis	altori	9339	Altamira oriole
+sp:Icterus graduacauda	audori	9328	Audubon's oriole
+sp:Icterus galbula	balori	9346	Baltimore oriole
+sp:Icterus abeillei	blbori1	9342	Black-backed oriole
+sp:Icterus parisorum	scoori	9318	Scott's oriole
+genus:Icterus	oriole		
+sp:Agelaius phoeniceus	rewbla	9744	Red-winged blackbird
+sp:Agelaius tricolor	tribla	9743	Tricolored blackbird
+sp:Agelaius humeralis	tasbla	9765	Tawny-shouldered blackbird
+genus:Agelaius			Agelaius
+sp:Molothrus bonariensis	shicow	10371	Shiny cowbird
+sp:Molothrus aeneus	brocow	10369	Bronzed cowbird
+sp:Molothrus ater	bnhcow	10373	Brown-headed cowbird
+genus:Molothrus			Cowbird
+sp:Euphagus carolinus	rusbla	10322	Rusty blackbird
+sp:Euphagus cyanocephalus	brebla	10325	Brewer's blackbird
+genus:Euphagus			Euphagus
+sp:Quiscalus quiscula	comgra	9602	Common grackle
+sp:Quiscalus major	botgra	9601	Boat-tailed grackle
+sp:Quiscalus mexicanus	grtgra	9607	Great-tailed grackle
+genus:Quiscalus	grackl		Quiscalus
+group:blackbird	blackb		
+sp:Seiurus aurocapilla	ovenbi1	62550	Ovenbird
+sp:Helmitheros vermivorum	woewar1	72912	Worm-eating warbler
+sp:Parkesia motacilla	louwat	73148	Louisiana waterthrush
+sp:Parkesia noveboracensis	norwat	73149	Northern waterthrush
+genus:Parkesia			Waterthrush
+sp:Vermivora bachmanii	bacwar		Bachman's warbler
+sp:Vermivora chrysoptera	gowwar	9807	Golden-winged warbler
+sp:Vermivora cyanoptera	buwwar	73553	Blue-winged warbler
+genus:Vermivora			Vermivora
+sp:Mniotilta varia	bawwar	10286	Black-and-white warbler
+sp:Protonotaria citrea	prowar	10729	Prothonotary warbler
+sp:Limnothlypis swainsonii	swawar	10442	Swainson's warbler
+sp:Oreothlypis superciliosa	crcwar	145215	Crescent-chested warbler
+sp:Leiothlypis peregrina	tenwar	979756	Tennessee warbler
+sp:Leiothlypis celata	orcwar	979757	Orange-crowned warbler
+sp:Leiothlypis crissalis	colwar	979754	Colima warbler
+sp:Leiothlypis luciae	lucwar	979755	Lucy's warbler
+sp:Leiothlypis ruficapilla	naswar	979753	Nashville warbler
+sp:Leiothlypis virginiae	virwar	979752	Virginia's warbler
+genus:Leiothlypis	vermiv1		Leiothlypis
+sp:Oporornis agilis	conwar	10431	Connecticut warbler
+sp:Geothlypis poliocephala	gycyel	9715	Grey-crowned yellowthroat
+sp:Geothlypis tolmiei	macwar	145223	MacGillivray's warbler
+sp:Geothlypis philadelphia	mouwar	145224	Mourning warbler
+sp:Geothlypis formosa	kenwar	145225	Kentucky warbler
+sp:Geothlypis trichas	comyel	9721	Common yellowthroat
+genus:Geothlypis			Yellowthroat
+sp:Setophaga citrina	hoowar	145229	Hooded warbler
+sp:Setophaga ruticilla	amered	10247	American redstart
+sp:Setophaga kirtlandii	kirwar	145230	Kirtland's warbler
+sp:Setophaga tigrina	camwar	145231	Cape May warbler
+sp:Setophaga cerulea	cerwar	145232	Cerulean warbler
+sp:Setophaga americana	norpar	145233	Northern parula
+sp:Setophaga pitiayumi	tropar	145234	Tropical parula
+sp:Setophaga magnolia	magwar	145235	Magnolia warbler
+sp:Setophaga castanea	babwar	145236	Bay-breasted warbler
+sp:Setophaga fusca	bkbwar	145237	Blackburnian warbler
+sp:Setophaga aestiva	yelwar1	1188207	American yellow warbler
+sp:Setophaga petechia	manwar1	145238	Mangrove warbler
+sp:Setophaga pensylvanica	chswar	145239	Chestnut-sided warbler
+sp:Setophaga striata	bkpwar	145240	Blackpoll warbler
+sp:Setophaga caerulescens	btbwar	199916	Black-throated blue warbler
+sp:Setophaga palmarum	palwar	145242	Palm warbler
+sp:Setophaga pinus	pinwar	145244	Pine warbler
+sp:Setophaga coronata	yerwar	145245	Yellow-rumped warbler
+sp:Setophaga dominica	yetwar	145246	Yellow-throated warbler
+sp:Setophaga discolor	prawar	145249	Prairie warbler
+sp:Setophaga graciae	grawar	145253	Grace's warbler
+sp:Setophaga nigrescens	btywar	145254	Black-throated gray warbler
+sp:Setophaga townsendi	towwar	145255	Townsend's warbler
+sp:Setophaga occidentalis	herwar	145256	Hermit warbler
+sp:Setophaga chrysoparia	gchwar	145257	Golden-cheeked warbler
+sp:Setophaga virens	btnwar	145258	Black-throated green warbler
+genus:Setophaga	dendro3		Setophaga
+sp:Basileuterus lachrymosus (Euthlypis lachrymosa)	fatwar	10446	
+sp:Basileuterus rufifrons	rucwar	10045	Rufous-capped warbler
+sp:Basileuterus culicivorus	gcrwar	10023	Golden-crowned warbler
+genus:Basileuterus	basile1		Basileuterus
+sp:Cardellina canadensis	canwar	145275	Canada warbler
+sp:Cardellina pusilla	wlswar	145276	Wilson's warbler
+sp:Cardellina rubrifrons	refwar	10118	Red-faced warbler
+genus:Cardellina			Cardellina
+sp:Myioborus pictus	paired	9458	Painted redstart
+sp:Myioborus miniatus	sltred	9457	Slate-throated whitestart
+genus:Myioborus	myiobo1		Whitestart
+group:warbler	warble		
+sp:Piranga flava	heptan	9924	Red tanager
+sp:Piranga rubra	sumtan	9915	Summer tanager
+sp:Piranga olivacea	scatan	9921	Scarlet tanager
+sp:Piranga ludoviciana	westan	9919	Western tanager
+sp:Piranga bidentata	flctan	9922	Flame-colored tanager
+genus:Piranga	pirang1		Piranga
+sp:Periporphyrus celaeno	crcgro	1506156	Crimson-collared grosbeak
+sp:Cardinalis cardinalis	norcar	9083	Northern cardinal
+sp:Cardinalis sinuatus	pyrrhu	9081	Pyrrhuloxia
+genus:Cardinalis			Cardinalis
+sp:Pheucticus chrysopeplus	yelgro	10277	Yellow grosbeak
+sp:Pheucticus ludovicianus	robgro	10271	Rose-breasted grosbeak
+sp:Pheucticus melanocephalus	bkhgro	10274	Black-headed grosbeak
+genus:Pheucticus	pheuct1		Pheucticus
+sp:Cyanocompsa parellina	blubun	9519	Blue bunting
+sp:Passerina caerulea	blugrb1	73155	Blue grosbeak
+sp:Passerina amoena	lazbun	10234	Lazuli bunting
+sp:Passerina cyanea	indbun	10227	Indigo bunting
+sp:Passerina versicolor	varbun	10228	Varied bunting
+sp:Passerina ciris	paibun	10224	Painted bunting
+genus:Passerina	buntin		Passerina
+sp:Spiza americana	dickci	10676	Dickcissel
+sp:Paroaria coronata	reccar	10254	Red-crested cardinal
+sp:Paroaria capitata	yebcar	10257	Yellow-billed cardinal
+sp:Thraupis episcopus	bugtan	10295	Blue-gray tanager
+sp:Sicalis flaveola	saffin	9864	Saffron finch
+sp:Volatinia jacarina	blbgra1	10288	Blue-black grassquit
+sp:Cyanerpes cyaneus	relhon1	10262	Red-legged honeycreeper
+sp:Coereba flaveola	banana	10199	Bananaquit
+sp:Tiaris olivaceus	yefgra1	73504	Yellow-faced grassquit
+sp:Melanospiza bicolor	bkfgra	979800	Black-faced grassquit
+sp:Sporophila morelleti	whcsee1	827413	Morelet's seedeater
+group:passerine	passer1		
+group:bird	bird1		
+sp:Aix galericulata	manduc	7106	Mandarin duck
+sp:Coturnix japonica	japqua	791	Japanese quail
+sp:Chrysolophus pictus	golphe	1230	Golden pheasant
+sp:Lophura nycthemera	silphe	1096	Silver pheasant
+sp:Cacatua goffiniana	tancoc1	117152	Tanimbar corella
+sp:Amazona autumnalis	relpar10	18990	Red-lored amazon
+sp:Amazona albifrons	whfpar1	18995	White-fronted amazon
+sp:Amazona amazonica	orwpar	18982	Orange-winged amazon
+sp:Cyanoliseus patagonus	burpar	19347	Burrowing parrot
+sp:Ara ararauna	baymac	19018	Blue-and-yellow macaw
+sp:Ara severus	chfmac1	72520	Chestnut-fronted macaw
+sp:Thectocercus acuticaudatus	bucpar	367564	Blue-crowned parakeet
+sp:Psittacara leucophthalmus	whepar2	367573	White-eyed parakeet
+sp:Parus major	gretit1	203153	Great tit
+sp:Zosterops simplex	swiwhe1	980257	Swinhoe's white-eye
+sp:Euplectes franciscanus	orabis1	13966	Northern red bishop
+sp:Estrilda melpoda	orcwax	13780	Orange-cheeked waxbill
+sp:Vidua macroura	pitwhy	14011	Pin-tailed whydah
+sp:Dendrocygna arborea	wiwduc1	6892	West Indian whistling duck
+sp:Tadorna ferruginea	rudshe	7068	Ruddy shelduck
+sp:Porphyrio flavirostris	azugal1	520	Azure gallinule
+sp:Anthropoides virgo	demcra1		Demoiselle crane
+sp:Pelecanus onocrotalus	grwpel1	4327	Great white pelican
+sp:Geranoaetus polyosoma	rebhaw2	201044	Variable hawk
+sp:Machetornis rixosa	cattyr	17289	Cattle tyrant
+sp:Corvus splendens	houcro1	8031	House crow
+sp:Corvus cornix	hoocro1	144757	Hooded crow
+sp:Melanoptila glabrirostris	blacat1	15018	Black catbird
+sp:Toxostoma cinereum	grathr1	14909	Gray thrasher
+sp:Mimus gilvus	tromoc	14884	Tropical mockingbird
+sp:Zonotrichia capensis	rucspa1	9183	Rufous-collared sparrow
+sp:Oriturus superciliosus	strspa1	10702	Striped sparrow
+sp:Sporophila bouvronides	lessee2	9490	Lesson's seedeater

@@ -1,0 +1,1446 @@
+key	order	kind	common	scientific	aliases	alpha	familyCommon	familyScientific	abaCode	hawaiiOnly	note
+sp:Dendrocygna autumnalis	100	S	Black-bellied Whistling-Duck	Dendrocygna autumnalis		BBWD	Ducks, Geese, and Swans	Anatidae	1		
+sp:Dendrocygna bicolor	200	S	Fulvous Whistling-Duck	Dendrocygna bicolor		FUWD	Ducks, Geese, and Swans	Anatidae	1		
+genus:Dendrocygna	250	G	Dendrocygna sp.	Dendrocygna sp.	whistling-duck		Ducks, Geese, and Swans	Anatidae			Unidentified Dendrocygna: Black-bellied Whistling-Duck, Fulvous Whistling-Duck
+sp:Anser canagicus	300	S	Emperor Goose	Anser canagicus		EMGO	Ducks, Geese, and Swans	Anatidae	2		
+sp:Anser caerulescens	400	S	Snow Goose	Anser caerulescens		SNGO	Ducks, Geese, and Swans	Anatidae	1		
+sp:Anser rossii	500	S	Ross's Goose	Anser rossii		ROGO	Ducks, Geese, and Swans	Anatidae	1		
+sp:Anser anser	600	S	Graylag Goose	Anser anser		GRGO	Ducks, Geese, and Swans	Anatidae	5		
+sp:Anser albifrons	700	S	Greater White-fronted Goose	Anser albifrons		GWFG	Ducks, Geese, and Swans	Anatidae	1		
+sp:Anser erythropus	800	S	Lesser White-fronted Goose	Anser erythropus		LWFG	Ducks, Geese, and Swans	Anatidae	5		
+sp:Anser fabalis	900	S	Taiga Bean-Goose	Anser fabalis		TABG	Ducks, Geese, and Swans	Anatidae	3		
+sp:Anser serrirostris	1000	S	Tundra Bean-Goose	Anser serrirostris		TUBG	Ducks, Geese, and Swans	Anatidae	3		
+sp:Anser brachyrhynchus	1100	S	Pink-footed Goose	Anser brachyrhynchus		PFGO	Ducks, Geese, and Swans	Anatidae	3		
+genus:Anser	1150	G	Anser sp.	Anser sp.	goose		Ducks, Geese, and Swans	Anatidae			Unidentified Anser: Emperor Goose, Snow Goose, Ross's Goose, Graylag Goose, Greater White-fronted Goose, Lesser White-fronted Goose, ...
+sp:Branta bernicla	1200	S	Brant	Branta bernicla		BRAN	Ducks, Geese, and Swans	Anatidae	1		
+sp:Branta leucopsis	1300	S	Barnacle Goose	Branta leucopsis		BARG	Ducks, Geese, and Swans	Anatidae	3		
+sp:Branta hutchinsii	1400	S	Cackling Goose	Branta hutchinsii		CACG	Ducks, Geese, and Swans	Anatidae	1		
+sp:Branta canadensis	1500	S	Canada Goose	Branta canadensis		CANG	Ducks, Geese, and Swans	Anatidae	1		
+genus:Branta	1550	G	Branta sp.	Branta sp.	goose		Ducks, Geese, and Swans	Anatidae			Unidentified Branta: Brant, Barnacle Goose, Cackling Goose, Canada Goose
+sp:Branta sandvicensis	1600	S	Hawaiian Goose	Branta sandvicensis		HAGO	Ducks, Geese, and Swans	Anatidae	2	1	
+sp:Cygnus olor	1700	S	Mute Swan	Cygnus olor		MUSW	Ducks, Geese, and Swans	Anatidae	1		
+sp:Cygnus buccinator	1800	S	Trumpeter Swan	Cygnus buccinator		TRUS	Ducks, Geese, and Swans	Anatidae	1		
+sp:Cygnus columbianus	1900	S	Tundra Swan	Cygnus columbianus		TUSW	Ducks, Geese, and Swans	Anatidae	1		
+sp:Cygnus cygnus	2000	S	Whooper Swan	Cygnus cygnus		WHOS	Ducks, Geese, and Swans	Anatidae	3		
+genus:Cygnus	2050	G	Cygnus sp.	Cygnus sp.	swan		Ducks, Geese, and Swans	Anatidae			Unidentified Cygnus: Mute Swan, Trumpeter Swan, Tundra Swan, Whooper Swan
+sp:Alopochen aegyptiaca	2100	S	Egyptian Goose	Alopochen aegyptiaca		EGGO	Ducks, Geese, and Swans	Anatidae	2		
+sp:Tadorna tadorna	2200	S	Common Shelduck	Tadorna tadorna		COMS	Ducks, Geese, and Swans	Anatidae	4		
+sp:Cairina moschata	2300	S	Muscovy Duck	Cairina moschata		MUDU	Ducks, Geese, and Swans	Anatidae	2		
+sp:Aix sponsa	2400	S	Wood Duck	Aix sponsa		WODU	Ducks, Geese, and Swans	Anatidae	1		
+sp:Sibirionetta formosa	2500	S	Baikal Teal	Sibirionetta formosa		BATE	Ducks, Geese, and Swans	Anatidae	4		
+sp:Spatula querquedula	2600	S	Garganey	Spatula querquedula		GARG	Ducks, Geese, and Swans	Anatidae	4		
+sp:Spatula discors	2700	S	Blue-winged Teal	Spatula discors		BWTE	Ducks, Geese, and Swans	Anatidae	1		
+sp:Spatula cyanoptera	2800	S	Cinnamon Teal	Spatula cyanoptera		CITE	Ducks, Geese, and Swans	Anatidae	1		
+sp:Spatula clypeata	2900	S	Northern Shoveler	Spatula clypeata		NSHO	Ducks, Geese, and Swans	Anatidae	1		
+genus:Spatula	2950	G	Spatula sp.	Spatula sp.	teal/shoveler		Ducks, Geese, and Swans	Anatidae			Unidentified Spatula: Garganey, Blue-winged Teal, Cinnamon Teal, Northern Shoveler
+sp:Mareca strepera	3000	S	Gadwall	Mareca strepera		GADW	Ducks, Geese, and Swans	Anatidae	1		
+sp:Mareca falcata	3100	S	Falcated Duck	Mareca falcata		FADU	Ducks, Geese, and Swans	Anatidae	4		
+sp:Mareca penelope	3200	S	Eurasian Wigeon	Mareca penelope		EUWI	Ducks, Geese, and Swans	Anatidae	2		
+sp:Mareca americana	3300	S	American Wigeon	Mareca americana		AMWI	Ducks, Geese, and Swans	Anatidae	1		
+genus:Mareca	3350	G	Mareca sp.	Mareca sp.	wigeon/gadwall		Ducks, Geese, and Swans	Anatidae			Unidentified Mareca: Gadwall, Falcated Duck, Eurasian Wigeon, American Wigeon
+sp:Anas laysanensis	3400	S	Laysan Duck	Anas laysanensis		LAYD	Ducks, Geese, and Swans	Anatidae	3	1	
+sp:Anas wyvilliana	3500	S	Hawaiian Duck	Anas wyvilliana		HAWD	Ducks, Geese, and Swans	Anatidae	2	1	
+sp:Anas zonorhyncha	3600	S	Eastern Spot-billed Duck	Anas zonorhyncha		ESBD	Ducks, Geese, and Swans	Anatidae	4		
+sp:Anas platyrhynchos	3700	S	Mallard	Anas platyrhynchos		MALL	Ducks, Geese, and Swans	Anatidae	1		
+sp:Anas diazi	3800	S	Mexican Duck	Anas diazi		MEDU	Ducks, Geese, and Swans	Anatidae	2		
+sp:Anas rubripes	3900	S	American Black Duck	Anas rubripes		ABDU	Ducks, Geese, and Swans	Anatidae	1		
+sp:Anas fulvigula	4000	S	Mottled Duck	Anas fulvigula		MODU	Ducks, Geese, and Swans	Anatidae	1		
+sp:Anas bahamensis	4100	S	White-cheeked Pintail	Anas bahamensis		WCHP	Ducks, Geese, and Swans	Anatidae	4		
+sp:Anas acuta	4200	S	Northern Pintail	Anas acuta		NOPI	Ducks, Geese, and Swans	Anatidae	1		
+sp:Anas crecca	4300	S	Green-winged Teal	Anas crecca		GWTE	Ducks, Geese, and Swans	Anatidae	1		
+genus:Anas	4350	G	Anas sp.	Anas sp.	duck		Ducks, Geese, and Swans	Anatidae			Unidentified Anas: Eastern Spot-billed Duck, Mallard, Mexican Duck, American Black Duck, Mottled Duck, White-cheeked Pintail, ...
+sp:Aythya valisineria	4400	S	Canvasback	Aythya valisineria		CANV	Ducks, Geese, and Swans	Anatidae	1		
+sp:Aythya americana	4500	S	Redhead	Aythya americana		REDH	Ducks, Geese, and Swans	Anatidae	1		
+sp:Aythya ferina	4600	S	Common Pochard	Aythya ferina		COMP	Ducks, Geese, and Swans	Anatidae	3		
+sp:Aythya collaris	4700	S	Ring-necked Duck	Aythya collaris		RNDU	Ducks, Geese, and Swans	Anatidae	1		
+sp:Aythya fuligula	4800	S	Tufted Duck	Aythya fuligula		TUDU	Ducks, Geese, and Swans	Anatidae	3		
+sp:Aythya marila	4900	S	Greater Scaup	Aythya marila		GRSC	Ducks, Geese, and Swans	Anatidae	1		
+sp:Aythya affinis	5000	S	Lesser Scaup	Aythya affinis		LESC	Ducks, Geese, and Swans	Anatidae	1		
+genus:Aythya	5050	G	Aythya sp.	Aythya sp.	scaup		Ducks, Geese, and Swans	Anatidae			Unidentified Aythya: Canvasback, Redhead, Common Pochard, Ring-necked Duck, Tufted Duck, Greater Scaup, ...
+sp:Polysticta stelleri	5100	S	Steller's Eider	Polysticta stelleri		STEI	Ducks, Geese, and Swans	Anatidae	2		
+sp:Camptorhynchus labradorius	5200	S	Labrador Duck	Camptorhynchus labradorius		LABD	Ducks, Geese, and Swans	Anatidae	6		Extinct, 1858
+sp:Somateria fischeri	5300	S	Spectacled Eider	Somateria fischeri		SPEI	Ducks, Geese, and Swans	Anatidae	2		
+sp:Somateria spectabilis	5400	S	King Eider	Somateria spectabilis		KIEI	Ducks, Geese, and Swans	Anatidae	2		
+sp:Somateria mollissima	5500	S	Common Eider	Somateria mollissima		COEI	Ducks, Geese, and Swans	Anatidae	1		
+genus:Somateria	5550	G	Somateria sp.	Somateria sp.			Ducks, Geese, and Swans	Anatidae			Unidentified Somateria: Spectacled Eider, King Eider, Common Eider
+sp:Histrionicus histrionicus	5600	S	Harlequin Duck	Histrionicus histrionicus		HADU	Ducks, Geese, and Swans	Anatidae	1		
+sp:Melanitta perspicillata	5700	S	Surf Scoter	Melanitta perspicillata		SUSC	Ducks, Geese, and Swans	Anatidae	1		
+sp:Melanitta deglandi	5800	S	White-winged Scoter	Melanitta deglandi		WWSC	Ducks, Geese, and Swans	Anatidae	1		
+sp:Melanitta stejnegeri	5900	S	Stejneger's Scoter	Melanitta stejnegeri		STSC	Ducks, Geese, and Swans	Anatidae	3		
+sp:Melanitta nigra	6000	S	Common Scoter	Melanitta nigra		COSC	Ducks, Geese, and Swans	Anatidae	5		
+sp:Melanitta americana	6100	S	Black Scoter	Melanitta americana		BLSC	Ducks, Geese, and Swans	Anatidae	1		
+genus:Melanitta	6150	G	Melanitta sp.	Melanitta sp.	scoter		Ducks, Geese, and Swans	Anatidae			Unidentified Melanitta: Surf Scoter, White-winged Scoter, Stejneger's Scoter, Common Scoter, Black Scoter
+sp:Clangula hyemalis	6200	S	Long-tailed Duck	Clangula hyemalis	Oldsquaw	LTDU	Ducks, Geese, and Swans	Anatidae	1		
+sp:Bucephala albeola	6300	S	Bufflehead	Bucephala albeola		BUFF	Ducks, Geese, and Swans	Anatidae	1		
+sp:Bucephala clangula	6400	S	Common Goldeneye	Bucephala clangula		COGO	Ducks, Geese, and Swans	Anatidae	1		
+sp:Bucephala islandica	6500	S	Barrow's Goldeneye	Bucephala islandica		BAGO	Ducks, Geese, and Swans	Anatidae	1		
+genus:Bucephala	6550	G	Bucephala sp.	Bucephala sp.	goldeneye/bufflehead		Ducks, Geese, and Swans	Anatidae			Unidentified Bucephala: Bufflehead, Common Goldeneye, Barrow's Goldeneye
+sp:Mergellus albellus	6600	S	Smew	Mergellus albellus		SMEW	Ducks, Geese, and Swans	Anatidae	3		
+sp:Lophodytes cucullatus	6700	S	Hooded Merganser	Lophodytes cucullatus		HOME	Ducks, Geese, and Swans	Anatidae	1		
+sp:Mergus merganser	6800	S	Common Merganser	Mergus merganser		COME	Ducks, Geese, and Swans	Anatidae	1		
+sp:Mergus serrator	6900	S	Red-breasted Merganser	Mergus serrator		RBME	Ducks, Geese, and Swans	Anatidae	1		
+genus:Mergus	6950	G	Mergus sp.	Mergus sp.	merganser		Ducks, Geese, and Swans	Anatidae			Unidentified Mergus: Common Merganser, Red-breasted Merganser
+sp:Nomonyx dominicus	7000	S	Masked Duck	Nomonyx dominicus		MADU	Ducks, Geese, and Swans	Anatidae	3		
+sp:Oxyura jamaicensis	7100	S	Ruddy Duck	Oxyura jamaicensis		RUDU	Ducks, Geese, and Swans	Anatidae	1		
+group:goose	7160	X	goose sp.	Anserinae sp.			Ducks, Geese, and Swans	Anatidae			Any goose
+group:duck	7161	X	duck sp.	Anatidae sp.			Ducks, Geese, and Swans	Anatidae			Any duck
+group:dabbling-duck	7162	X	dabbling duck sp.	Anatinae sp. (dabbling)			Ducks, Geese, and Swans	Anatidae			Mallard, teal, wigeon, pintail, shoveler, gadwall and kin
+group:teal	7163	X	teal sp.	Spatula/Anas sp.			Ducks, Geese, and Swans	Anatidae			Green-winged, Blue-winged or Cinnamon Teal
+group:scaup	7164	X	scaup sp.	Aythya marila/affinis			Ducks, Geese, and Swans	Anatidae			Greater/Lesser Scaup
+group:goldeneye	7165	X	goldeneye sp.	Bucephala clangula/islandica			Ducks, Geese, and Swans	Anatidae			Common/Barrow's Goldeneye
+group:diving-duck	7166	X	diving duck sp.	Aythyini sp.			Ducks, Geese, and Swans	Anatidae			Scaup, Redhead, Canvasback, Ring-necked Duck and kin
+group:merganser	7167	X	merganser sp.	Mergus/Lophodytes sp.			Ducks, Geese, and Swans	Anatidae			Any merganser
+sp:Ortalis vetula	7200	S	Plain Chachalaca	Ortalis vetula		PLCH	Curassows and Guans	Cracidae	2		
+sp:Oreortyx pictus	7300	S	Mountain Quail	Oreortyx pictus		MOUQ	New World Quail	Odontophoridae	1		
+sp:Colinus virginianus	7400	S	Northern Bobwhite	Colinus virginianus		NOBO	New World Quail	Odontophoridae	1		
+sp:Callipepla squamata	7500	S	Scaled Quail	Callipepla squamata		SCQU	New World Quail	Odontophoridae	1		
+sp:Callipepla californica	7600	S	California Quail	Callipepla californica		CAQU	New World Quail	Odontophoridae	1		
+sp:Callipepla gambelii	7700	S	Gambel's Quail	Callipepla gambelii		GAQU	New World Quail	Odontophoridae	1		
+genus:Callipepla	7750	G	Callipepla sp.	Callipepla sp.	quail		New World Quail	Odontophoridae			Unidentified Callipepla: Scaled Quail, California Quail, Gambel's Quail
+sp:Cyrtonyx montezumae	7800	S	Montezuma Quail	Cyrtonyx montezumae		MONQ	New World Quail	Odontophoridae	2		
+sp:Meleagris gallopavo	7900	S	Wild Turkey	Meleagris gallopavo		WITU	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	1		
+sp:Bonasa umbellus	8000	S	Ruffed Grouse	Bonasa umbellus		RUGR	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	1		
+sp:Canachites canadensis	8100	S	Spruce Grouse	Canachites canadensis		SPGR	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2		
+sp:Lagopus lagopus	8200	S	Willow Ptarmigan	Lagopus lagopus		WIPT	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2		
+sp:Lagopus muta	8300	S	Rock Ptarmigan	Lagopus muta		ROPT	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2		
+sp:Lagopus leucura	8400	S	White-tailed Ptarmigan	Lagopus leucura		WTPT	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2		
+genus:Lagopus	8450	G	Lagopus sp.	Lagopus sp.	ptarmigan		Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae			Unidentified Lagopus: Willow Ptarmigan, Rock Ptarmigan, White-tailed Ptarmigan
+sp:Centrocercus urophasianus	8500	S	Greater Sage-Grouse	Centrocercus urophasianus		GRSG	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	1		
+sp:Centrocercus minimus	8600	S	Gunnison Sage-Grouse	Centrocercus minimus		GUSG	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2		
+genus:Centrocercus	8650	G	Centrocercus sp.	Centrocercus sp.			Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae			Unidentified Centrocercus: Greater Sage-Grouse, Gunnison Sage-Grouse
+sp:Dendragapus obscurus	8700	S	Dusky Grouse	Dendragapus obscurus	Blue Grouse	DUGR	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2		
+sp:Dendragapus fuliginosus	8800	S	Sooty Grouse	Dendragapus fuliginosus	Blue Grouse	SOGR	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2		
+genus:Dendragapus	8850	G	Dendragapus sp.	Dendragapus sp.			Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae			Unidentified Dendragapus: Dusky Grouse, Sooty Grouse
+sp:Tympanuchus phasianellus	8900	S	Sharp-tailed Grouse	Tympanuchus phasianellus		STGR	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2		
+sp:Tympanuchus cupido	9000	S	Greater Prairie-Chicken	Tympanuchus cupido		GRPC	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2		
+sp:Tympanuchus pallidicinctus	9100	S	Lesser Prairie-Chicken	Tympanuchus pallidicinctus		LEPC	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2		
+genus:Tympanuchus	9150	G	Tympanuchus sp.	Tympanuchus sp.	prairie-chicken		Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae			Unidentified Tympanuchus: Sharp-tailed Grouse, Greater Prairie-Chicken, Lesser Prairie-Chicken
+sp:Perdix perdix	9200	S	Gray Partridge	Perdix perdix		GRAP	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2		
+sp:Phasianus colchicus	9300	S	Ring-necked Pheasant	Phasianus colchicus		RNEP	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	1		
+sp:Lophura leucomelanos	9400	S	Kalij Pheasant	Lophura leucomelanos		KAPH	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2	1	
+sp:Pavo cristatus	9500	S	Indian Peafowl	Pavo cristatus		INPE	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2	1	
+sp:Ortygornis pondicerianus	9600	S	Gray Francolin	Ortygornis pondicerianus		GRAF	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2	1	
+sp:Francolinus francolinus	9700	S	Black Francolin	Francolinus francolinus		BLFR	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2	1	
+sp:Gallus gallus	9800	S	Red Junglefowl	Gallus gallus		REJU	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2	1	
+sp:Tetraogallus himalayensis	9900	S	Himalayan Snowcock	Tetraogallus himalayensis		HISN	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2		
+sp:Alectoris chukar	10000	S	Chukar	Alectoris chukar		CHUK	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2		
+sp:Pternistis erckelii	10100	S	Erckel's Spurfowl	Pternistis erckelii	Erckel's Francolin	ERFR	Partridges, Grouse, Turkeys, and Old World Quail	Phasianidae	2	1	
+sp:Phoenicopterus ruber	10200	S	American Flamingo	Phoenicopterus ruber		AMFL	Flamingos	Phoenicopteridae	3		
+sp:Tachybaptus dominicus	10300	S	Least Grebe	Tachybaptus dominicus		LEGR	Grebes	Podicipedidae	2		
+sp:Podilymbus podiceps	10400	S	Pied-billed Grebe	Podilymbus podiceps		PBGR	Grebes	Podicipedidae	1		
+sp:Podiceps auritus	10500	S	Horned Grebe	Podiceps auritus		HOGR	Grebes	Podicipedidae	1		
+sp:Podiceps grisegena	10600	S	Red-necked Grebe	Podiceps grisegena		RNGR	Grebes	Podicipedidae	1		
+sp:Podiceps nigricollis	10700	S	Eared Grebe	Podiceps nigricollis		EAGR	Grebes	Podicipedidae	1		
+genus:Podiceps	10750	G	Podiceps sp.	Podiceps sp.	grebe		Grebes	Podicipedidae			Unidentified Podiceps: Horned Grebe, Red-necked Grebe, Eared Grebe
+sp:Aechmophorus occidentalis	10800	S	Western Grebe	Aechmophorus occidentalis		WEGR	Grebes	Podicipedidae	1		
+sp:Aechmophorus clarkii	10900	S	Clark's Grebe	Aechmophorus clarkii		CLGR	Grebes	Podicipedidae	1		
+genus:Aechmophorus	10950	G	Aechmophorus sp.	Aechmophorus sp.	Western/Clark's Grebe		Grebes	Podicipedidae			Unidentified Aechmophorus: Western Grebe, Clark's Grebe
+group:grebe	10960	X	grebe sp.	Podicipedidae sp.			Grebes	Podicipedidae			Any grebe
+sp:Pterocles exustus	11000	S	Chestnut-bellied Sandgrouse	Pterocles exustus		CBSA	Sandgrouses	Pteroclidae	3	1	
+sp:Columbina inca	11100	S	Inca Dove	Columbina inca		INDO	Pigeons and Doves	Columbidae	1		
+sp:Columbina passerina	11200	S	Common Ground Dove	Columbina passerina		CGDO	Pigeons and Doves	Columbidae	1		
+sp:Columbina talpacoti	11300	S	Ruddy Ground Dove	Columbina talpacoti		RGDO	Pigeons and Doves	Columbidae	3		
+genus:Columbina	11350	G	Columbina sp.	Columbina sp.	ground dove		Pigeons and Doves	Columbidae			Unidentified Columbina: Inca Dove, Common Ground Dove, Ruddy Ground Dove
+sp:Geotrygon montana	11400	S	Ruddy Quail-Dove	Geotrygon montana		RUQD	Pigeons and Doves	Columbidae	4		
+sp:Geotrygon chrysia	11500	S	Key West Quail-Dove	Geotrygon chrysia		KWQD	Pigeons and Doves	Columbidae	4		
+genus:Geotrygon	11550	G	Geotrygon sp.	Geotrygon sp.			Pigeons and Doves	Columbidae			Unidentified Geotrygon: Ruddy Quail-Dove, Key West Quail-Dove
+sp:Leptotila verreauxi	11600	S	White-tipped Dove	Leptotila verreauxi		WTDO	Pigeons and Doves	Columbidae	2		
+sp:Zenaida asiatica	11700	S	White-winged Dove	Zenaida asiatica		WWDO	Pigeons and Doves	Columbidae	1		
+sp:Zenaida aurita	11800	S	Zenaida Dove	Zenaida aurita		ZEND	Pigeons and Doves	Columbidae	4		
+sp:Zenaida macroura	11900	S	Mourning Dove	Zenaida macroura		MODO	Pigeons and Doves	Columbidae	1		
+genus:Zenaida	11950	G	Zenaida sp.	Zenaida sp.			Pigeons and Doves	Columbidae			Unidentified Zenaida: White-winged Dove, Zenaida Dove, Mourning Dove
+sp:Ectopistes migratorius	12000	S	Passenger Pigeon	Ectopistes migratorius		PAPI	Pigeons and Doves	Columbidae	6		Extinct, 1914
+sp:Patagioenas fasciata	12100	S	Band-tailed Pigeon	Patagioenas fasciata		BTPI	Pigeons and Doves	Columbidae	1		
+sp:Patagioenas squamosa	12200	S	Scaly-naped Pigeon	Patagioenas squamosa		SNPI	Pigeons and Doves	Columbidae	5		
+sp:Patagioenas leucocephala	12300	S	White-crowned Pigeon	Patagioenas leucocephala		WCPI	Pigeons and Doves	Columbidae	2		
+sp:Patagioenas flavirostris	12400	S	Red-billed Pigeon	Patagioenas flavirostris		RBPI	Pigeons and Doves	Columbidae	2		
+genus:Patagioenas	12450	G	Patagioenas sp.	Patagioenas sp.	pigeon		Pigeons and Doves	Columbidae			Unidentified Patagioenas: Band-tailed Pigeon, Scaly-naped Pigeon, White-crowned Pigeon, Red-billed Pigeon
+sp:Spilopelia chinensis	12500	S	Spotted Dove	Spilopelia chinensis		SPDO	Pigeons and Doves	Columbidae	2		
+sp:Streptopelia orientalis	12600	S	Oriental Turtle-Dove	Streptopelia orientalis		ORTD	Pigeons and Doves	Columbidae	4		
+sp:Streptopelia turtur	12700	S	European Turtle-Dove	Streptopelia turtur		EUTD	Pigeons and Doves	Columbidae	5		
+sp:Streptopelia decaocto	12800	S	Eurasian Collared-Dove	Streptopelia decaocto		EUCD	Pigeons and Doves	Columbidae	1		
+genus:Streptopelia	12850	G	Streptopelia sp.	Streptopelia sp.			Pigeons and Doves	Columbidae			Unidentified Streptopelia: Oriental Turtle-Dove, European Turtle-Dove, Eurasian Collared-Dove
+sp:Streptopelia roseogrisea	12900	S	African Collared-Dove	Streptopelia roseogrisea		AFCD	Pigeons and Doves	Columbidae	6		Former exotic population 1969-1994
+sp:Columba palumbus	13000	S	Common Wood-Pigeon	Columba palumbus	Wood Pigeon	CWPI	Pigeons and Doves	Columbidae	5		
+sp:Columba livia	13100	S	Rock Pigeon	Columba livia	Rock Dove	ROPI	Pigeons and Doves	Columbidae	1		
+genus:Columba	13150	G	Columba sp.	Columba sp.			Pigeons and Doves	Columbidae			Unidentified Columba: Common Wood-Pigeon, Rock Pigeon
+sp:Geopelia striata	13200	S	Zebra Dove	Geopelia striata		ZEBD	Pigeons and Doves	Columbidae	2	1	
+group:pigeon-dove	13260	X	pigeon/dove sp.	Columbidae sp.			Pigeons and Doves	Columbidae			Any pigeon or dove
+sp:Crotophaga ani	13300	S	Smooth-billed Ani	Crotophaga ani		SBAN	Cuckoos, Roadrunners, and Anis	Cuculidae	3		
+sp:Crotophaga sulcirostris	13400	S	Groove-billed Ani	Crotophaga sulcirostris		GBAN	Cuckoos, Roadrunners, and Anis	Cuculidae	2		
+genus:Crotophaga	13450	G	Crotophaga sp.	Crotophaga sp.			Cuckoos, Roadrunners, and Anis	Cuculidae			Unidentified Crotophaga: Smooth-billed Ani, Groove-billed Ani
+sp:Geococcyx californianus	13500	S	Greater Roadrunner	Geococcyx californianus		GRRO	Cuckoos, Roadrunners, and Anis	Cuculidae	1		
+sp:Cuculus canorus	13600	S	Common Cuckoo	Cuculus canorus		COCU	Cuckoos, Roadrunners, and Anis	Cuculidae	3		
+sp:Cuculus optatus	13700	S	Oriental Cuckoo	Cuculus optatus		ORCU	Cuckoos, Roadrunners, and Anis	Cuculidae	4		
+genus:Cuculus	13750	G	Cuculus sp.	Cuculus sp.			Cuckoos, Roadrunners, and Anis	Cuculidae			Unidentified Cuculus: Common Cuckoo, Oriental Cuckoo
+sp:Coccyzus melacoryphus	13800	S	Dark-billed Cuckoo	Coccyzus melacoryphus		DBCU	Cuckoos, Roadrunners, and Anis	Cuculidae	5		
+sp:Coccyzus americanus	13900	S	Yellow-billed Cuckoo	Coccyzus americanus		YBCU	Cuckoos, Roadrunners, and Anis	Cuculidae	1		
+sp:Coccyzus minor	14000	S	Mangrove Cuckoo	Coccyzus minor		MACU	Cuckoos, Roadrunners, and Anis	Cuculidae	2		
+sp:Coccyzus erythropthalmus	14100	S	Black-billed Cuckoo	Coccyzus erythropthalmus		BBCU	Cuckoos, Roadrunners, and Anis	Cuculidae	1		
+genus:Coccyzus	14150	G	Coccyzus sp.	Coccyzus sp.	cuckoo		Cuckoos, Roadrunners, and Anis	Cuculidae			Unidentified Coccyzus: Dark-billed Cuckoo, Yellow-billed Cuckoo, Mangrove Cuckoo, Black-billed Cuckoo
+sp:Chordeiles acutipennis	14200	S	Lesser Nighthawk	Chordeiles acutipennis		LENI	Goatsuckers	Caprimulgidae	1		
+sp:Chordeiles minor	14300	S	Common Nighthawk	Chordeiles minor		CONI	Goatsuckers	Caprimulgidae	1		
+sp:Chordeiles gundlachii	14400	S	Antillean Nighthawk	Chordeiles gundlachii		ANNI	Goatsuckers	Caprimulgidae	2		
+genus:Chordeiles	14450	G	Chordeiles sp.	Chordeiles sp.	nighthawk		Goatsuckers	Caprimulgidae			Unidentified Chordeiles: Lesser Nighthawk, Common Nighthawk, Antillean Nighthawk
+sp:Nyctidromus albicollis	14500	S	Common Pauraque	Nyctidromus albicollis		COPA	Goatsuckers	Caprimulgidae	2		
+sp:Phalaenoptilus nuttallii	14600	S	Common Poorwill	Phalaenoptilus nuttallii		COPO	Goatsuckers	Caprimulgidae	1		
+sp:Antrostomus carolinensis	14700	S	Chuck-will's-widow	Antrostomus carolinensis		CWWI	Goatsuckers	Caprimulgidae	1		
+sp:Antrostomus ridgwayi	14800	S	Buff-collared Nightjar	Antrostomus ridgwayi		BCNI	Goatsuckers	Caprimulgidae	3		
+sp:Antrostomus vociferus	14900	S	Eastern Whip-poor-will	Antrostomus vociferus		EWPW	Goatsuckers	Caprimulgidae	1		
+sp:Antrostomus arizonae	15000	S	Mexican Whip-poor-will	Antrostomus arizonae		MWPW	Goatsuckers	Caprimulgidae	2		
+genus:Antrostomus	15050	G	Antrostomus sp.	Antrostomus sp.	nightjar		Goatsuckers	Caprimulgidae			Unidentified Antrostomus: Chuck-will's-widow, Buff-collared Nightjar, Eastern Whip-poor-will, Mexican Whip-poor-will
+sp:Caprimulgus jotaka	15100	S	Gray Nightjar	Caprimulgus jotaka		GRNI	Goatsuckers	Caprimulgidae	5		
+group:nightjar	15160	X	nightjar sp.	Caprimulgidae sp.			Goatsuckers	Caprimulgidae			Any nighthawk, poorwill or whip-poor-will
+sp:Cypseloides niger	15200	S	Black Swift	Cypseloides niger		BLSW	Swifts	Apodidae	2		
+sp:Streptoprocne zonaris	15300	S	White-collared Swift	Streptoprocne zonaris		WCSW	Swifts	Apodidae	4		
+sp:Chaetura pelagica	15400	S	Chimney Swift	Chaetura pelagica		CHSW	Swifts	Apodidae	1		
+sp:Chaetura vauxi	15500	S	Vaux's Swift	Chaetura vauxi		VASW	Swifts	Apodidae	1		
+genus:Chaetura	15550	G	Chaetura sp.	Chaetura sp.	swift		Swifts	Apodidae			Unidentified Chaetura: Chimney Swift, Vaux's Swift
+sp:Hirundapus caudacutus	15600	S	White-throated Needletail	Hirundapus caudacutus		WTNE	Swifts	Apodidae	5		
+sp:Aerodramus bartschi	15700	S	Mariana Swiftlet	Aerodramus bartschi		MASW	Swifts	Apodidae	2	1	
+sp:Apus apus	15800	S	Common Swift	Apus apus		COSW	Swifts	Apodidae	4		
+sp:Apus pacificus	15900	S	Pacific Swift	Apus pacificus	Fork-tailed Swift	FTSW	Swifts	Apodidae	4		
+genus:Apus	15950	G	Apus sp.	Apus sp.			Swifts	Apodidae			Unidentified Apus: Common Swift, Pacific Swift
+sp:Aeronautes saxatalis	16000	S	White-throated Swift	Aeronautes saxatalis		WTSW	Swifts	Apodidae	1		
+sp:Tachornis phoenicobia	16100	S	Antillean Palm Swift	Tachornis phoenicobia	Antillean Palm-Swift	ANPS	Swifts	Apodidae	5		
+group:swift	16160	X	swift sp.	Apodidae sp.			Swifts	Apodidae			Any swift
+sp:Colibri thalassinus	16200	S	Mexican Violetear	Colibri thalassinus		MEVI	Hummingbirds	Trochilidae	3		
+sp:Anthracothorax prevostii	16300	S	Green-breasted Mango	Anthracothorax prevostii		GNBM	Hummingbirds	Trochilidae	4		
+sp:Eugenes fulgens	16400	S	Rivoli's Hummingbird	Eugenes fulgens		RIHU	Hummingbirds	Trochilidae	2		
+sp:Heliomaster constantii	16500	S	Plain-capped Starthroat	Heliomaster constantii		PCST	Hummingbirds	Trochilidae	4		
+sp:Lampornis amethystinus	16600	S	Amethyst-throated Mountain-gem	Lampornis amethystinus		ATMG	Hummingbirds	Trochilidae	5		
+sp:Lampornis clemenciae	16700	S	Blue-throated Mountain-gem	Lampornis clemenciae		BTMG	Hummingbirds	Trochilidae	2		
+genus:Lampornis	16750	G	Lampornis sp.	Lampornis sp.			Hummingbirds	Trochilidae			Unidentified Lampornis: Amethyst-throated Mountain-gem, Blue-throated Mountain-gem
+sp:Calothorax lucifer	16800	S	Lucifer Hummingbird	Calothorax lucifer		LUHU	Hummingbirds	Trochilidae	2		
+sp:Archilochus colubris	16900	S	Ruby-throated Hummingbird	Archilochus colubris		RTHU	Hummingbirds	Trochilidae	1		
+sp:Archilochus alexandri	17000	S	Black-chinned Hummingbird	Archilochus alexandri		BCHU	Hummingbirds	Trochilidae	1		
+genus:Archilochus	17050	G	Archilochus sp.	Archilochus sp.	hummingbird		Hummingbirds	Trochilidae			Unidentified Archilochus: Ruby-throated Hummingbird, Black-chinned Hummingbird
+sp:Nesophlox evelynae	17100	S	Bahama Woodstar	Nesophlox evelynae		BAWO	Hummingbirds	Trochilidae	5		
+sp:Calypte anna	17200	S	Anna's Hummingbird	Calypte anna		ANHU	Hummingbirds	Trochilidae	1		
+sp:Calypte costae	17300	S	Costa's Hummingbird	Calypte costae		COHU	Hummingbirds	Trochilidae	1		
+genus:Calypte	17350	G	Calypte sp.	Calypte sp.			Hummingbirds	Trochilidae			Unidentified Calypte: Anna's Hummingbird, Costa's Hummingbird
+sp:Selasphorus calliope	17400	S	Calliope Hummingbird	Selasphorus calliope		CAHU	Hummingbirds	Trochilidae	1		
+sp:Selasphorus rufus	17500	S	Rufous Hummingbird	Selasphorus rufus		RUHU	Hummingbirds	Trochilidae	1		
+sp:Selasphorus sasin	17600	S	Allen's Hummingbird	Selasphorus sasin		ALHU	Hummingbirds	Trochilidae	1		
+sp:Selasphorus platycercus	17700	S	Broad-tailed Hummingbird	Selasphorus platycercus		BTHU	Hummingbirds	Trochilidae	1		
+sp:Selasphorus heloisa	17800	S	Bumblebee Hummingbird	Selasphorus heloisa		BUHU	Hummingbirds	Trochilidae	5		
+genus:Selasphorus	17850	G	Selasphorus sp.	Selasphorus sp.	hummingbird		Hummingbirds	Trochilidae			Unidentified Selasphorus: Calliope Hummingbird, Rufous Hummingbird, Allen's Hummingbird, Broad-tailed Hummingbird, Bumblebee Hummingbird
+sp:Cynanthus latirostris	17900	S	Broad-billed Hummingbird	Cynanthus latirostris		BBIH	Hummingbirds	Trochilidae	2		
+sp:Basilinna leucotis	18000	S	White-eared Hummingbird	Basilinna leucotis		WEHU	Hummingbirds	Trochilidae	3		
+sp:Basilinna xantusii	18100	S	Xantus's Hummingbird	Basilinna xantusii		XAHU	Hummingbirds	Trochilidae	5		
+genus:Basilinna	18150	G	Basilinna sp.	Basilinna sp.			Hummingbirds	Trochilidae			Unidentified Basilinna: White-eared Hummingbird, Xantus's Hummingbird
+sp:Ramosomyia violiceps	18200	S	Violet-crowned Hummingbird	Ramosomyia violiceps		VCHU	Hummingbirds	Trochilidae	2		
+sp:Saucerottia beryllina	18300	S	Berylline Hummingbird	Saucerottia beryllina		BEHU	Hummingbirds	Trochilidae	3		
+sp:Amazilia rutila	18400	S	Cinnamon Hummingbird	Amazilia rutila		CIHU	Hummingbirds	Trochilidae	5		
+sp:Amazilia yucatanensis	18500	S	Buff-bellied Hummingbird	Amazilia yucatanensis		BBEH	Hummingbirds	Trochilidae	2		
+genus:Amazilia	18550	G	Amazilia sp.	Amazilia sp.			Hummingbirds	Trochilidae			Unidentified Amazilia: Cinnamon Hummingbird, Buff-bellied Hummingbird
+group:hummingbird	18560	X	hummingbird sp.	Trochilidae sp.			Hummingbirds	Trochilidae			Any hummingbird
+sp:Heliornis fulica	18600	S	Sungrebe	Heliornis fulica		SUNG	Sungrebes	Heliornithidae	5		
+sp:Aramus guarauna	18700	S	Limpkin	Aramus guarauna		LIMP	Limpkins	Aramidae	2		
+sp:Antigone canadensis	18800	S	Sandhill Crane	Antigone canadensis		SACR	Cranes	Gruidae	1		
+sp:Grus grus	18900	S	Common Crane	Grus grus		CCRA	Cranes	Gruidae	4		
+sp:Grus monacha	19000	S	Hooded Crane	Grus monacha		HOCR	Cranes	Gruidae	5		
+sp:Grus americana	19100	S	Whooping Crane	Grus americana		WHCR	Cranes	Gruidae	2		
+genus:Grus	19150	G	Grus sp.	Grus sp.			Cranes	Gruidae			Unidentified Grus: Common Crane, Hooded Crane, Whooping Crane
+sp:Pardirallus maculatus	19200	S	Spotted Rail	Pardirallus maculatus		SPRA	Rails, Gallinules, and Coots	Rallidae	5		
+sp:Mustelirallus erythrops	19300	S	Paint-billed Crake	Mustelirallus erythrops		PBCR	Rails, Gallinules, and Coots	Rallidae	5		
+sp:Aramides axillaris	19400	S	Rufous-necked Wood-Rail	Aramides axillaris		RNWR	Rails, Gallinules, and Coots	Rallidae	5		
+sp:Rallus obsoletus	19500	S	Ridgway's Rail	Rallus obsoletus		RIRA	Rails, Gallinules, and Coots	Rallidae	2		
+sp:Rallus elegans	19600	S	King Rail	Rallus elegans		KIRA	Rails, Gallinules, and Coots	Rallidae	1		
+sp:Rallus crepitans	19700	S	Clapper Rail	Rallus crepitans		CLRA	Rails, Gallinules, and Coots	Rallidae	1		
+sp:Rallus limicola	19800	S	Virginia Rail	Rallus limicola		VIRA	Rails, Gallinules, and Coots	Rallidae	1		
+genus:Rallus	19850	G	Rallus sp.	Rallus sp.	rail		Rails, Gallinules, and Coots	Rallidae			Unidentified Rallus: Ridgway's Rail, King Rail, Clapper Rail, Virginia Rail
+sp:Crex crex	19900	S	Corn Crake	Crex crex		CORC	Rails, Gallinules, and Coots	Rallidae	4		
+sp:Porzana carolina	20000	S	Sora	Porzana carolina		SORA	Rails, Gallinules, and Coots	Rallidae	1		
+sp:Gallinula galeata	20100	S	Common Gallinule	Gallinula galeata		COGA	Rails, Gallinules, and Coots	Rallidae	1		
+sp:Gallinula chloropus	20200	S	Eurasian Moorhen	Gallinula chloropus	Common Moorhen	COMO	Rails, Gallinules, and Coots	Rallidae	5		
+genus:Gallinula	20250	G	Gallinula sp.	Gallinula sp.			Rails, Gallinules, and Coots	Rallidae			Unidentified Gallinula: Common Gallinule, Eurasian Moorhen
+sp:Fulica atra	20300	S	Eurasian Coot	Fulica atra		EUCO	Rails, Gallinules, and Coots	Rallidae	5		
+sp:Fulica alai	20400	S	Hawaiian Coot	Fulica alai		HACO	Rails, Gallinules, and Coots	Rallidae	2	1	
+sp:Fulica americana	20500	S	American Coot	Fulica americana		AMCO	Rails, Gallinules, and Coots	Rallidae	1		
+genus:Fulica	20550	G	Fulica sp.	Fulica sp.			Rails, Gallinules, and Coots	Rallidae			Unidentified Fulica: Eurasian Coot, American Coot
+sp:Porphyrio martinica	20600	S	Purple Gallinule	Porphyrio martinica	Porphyrio martinicus	PUGA	Rails, Gallinules, and Coots	Rallidae	1		
+sp:Porphyrio poliocephalus	20700	S	Gray-headed Swamphen	Porphyrio poliocephalus	Purple Swamphen|Porphyrio porphyrio	PUSW	Rails, Gallinules, and Coots	Rallidae	2		
+genus:Porphyrio	20750	G	Porphyrio sp.	Porphyrio sp.			Rails, Gallinules, and Coots	Rallidae			Unidentified Porphyrio: Purple Gallinule, Gray-headed Swamphen
+sp:Coturnicops noveboracensis	20800	S	Yellow Rail	Coturnicops noveboracensis		YERA	Rails, Gallinules, and Coots	Rallidae	2		
+sp:Laterallus jamaicensis	20900	S	Black Rail	Laterallus jamaicensis		BLRA	Rails, Gallinules, and Coots	Rallidae	2		
+sp:Zapornia palmeri	21000	S	Laysan Rail	Zapornia palmeri		LARA	Rails, Gallinules, and Coots	Rallidae	6	1	
+sp:Zapornia sandwichensis	21100	S	Hawaiian Rail	Zapornia sandwichensis		HARA	Rails, Gallinules, and Coots	Rallidae	6	1	
+group:rail	21160	X	rail/crake sp.	Rallidae sp.			Rails, Gallinules, and Coots	Rallidae			Any rail or crake
+sp:Hesperoburhinus bistriatus	21200	S	Double-striped Thick-knee	Hesperoburhinus bistriatus		DSTK	Thick-knees	Burhinidae	5		
+sp:Himantopus himantopus	21300	S	Black-winged Stilt	Himantopus himantopus		BWST	Stilts and Avocets	Recurvirostridae	5		
+sp:Himantopus mexicanus	21400	S	Black-necked Stilt	Himantopus mexicanus		BNST	Stilts and Avocets	Recurvirostridae	1		
+genus:Himantopus	21450	G	Himantopus sp.	Himantopus sp.			Stilts and Avocets	Recurvirostridae			Unidentified Himantopus: Black-winged Stilt, Black-necked Stilt
+sp:Recurvirostra americana	21500	S	American Avocet	Recurvirostra americana		AMAV	Stilts and Avocets	Recurvirostridae	1		
+sp:Haematopus ostralegus	21600	S	Eurasian Oystercatcher	Haematopus ostralegus		EUOY	Oystercatchers	Haematopodidae	4		
+sp:Haematopus palliatus	21700	S	American Oystercatcher	Haematopus palliatus		AMOY	Oystercatchers	Haematopodidae	1		
+sp:Haematopus bachmani	21800	S	Black Oystercatcher	Haematopus bachmani		BLOY	Oystercatchers	Haematopodidae	1		
+genus:Haematopus	21850	G	Haematopus sp.	Haematopus sp.			Oystercatchers	Haematopodidae			Unidentified Haematopus: Eurasian Oystercatcher, American Oystercatcher, Black Oystercatcher
+sp:Pluvialis squatarola	21900	S	Black-bellied Plover	Pluvialis squatarola		BBPL	Lapwings and Plovers	Charadriidae	1		
+sp:Pluvialis apricaria	22000	S	European Golden-Plover	Pluvialis apricaria		EUGP	Lapwings and Plovers	Charadriidae	4		
+sp:Pluvialis dominica	22100	S	American Golden-Plover	Pluvialis dominica		AMGP	Lapwings and Plovers	Charadriidae	1		
+sp:Pluvialis fulva	22200	S	Pacific Golden-Plover	Pluvialis fulva		PAGP	Lapwings and Plovers	Charadriidae	2		
+genus:Pluvialis	22250	G	Pluvialis sp.	Pluvialis sp.	plover		Lapwings and Plovers	Charadriidae			Unidentified Pluvialis: Black-bellied Plover, European Golden-Plover, American Golden-Plover, Pacific Golden-Plover
+sp:Eudromias morinellus	22300	S	Eurasian Dotterel	Eudromias morinellus		EUDO	Lapwings and Plovers	Charadriidae	4		
+sp:Charadrius vociferus	22400	S	Killdeer	Charadrius vociferus		KILL	Lapwings and Plovers	Charadriidae	1		
+sp:Charadrius hiaticula	22500	S	Common Ringed Plover	Charadrius hiaticula		CRPL	Lapwings and Plovers	Charadriidae	3		
+sp:Charadrius semipalmatus	22600	S	Semipalmated Plover	Charadrius semipalmatus		SEPL	Lapwings and Plovers	Charadriidae	1		
+sp:Charadrius melodus	22700	S	Piping Plover	Charadrius melodus		PIPL	Lapwings and Plovers	Charadriidae	2		
+genus:Charadrius	22750	G	Charadrius sp.	Charadrius sp.	plover		Lapwings and Plovers	Charadriidae			Unidentified Charadrius: Killdeer, Common Ringed Plover, Semipalmated Plover, Piping Plover
+sp:Thinornis dubius	22800	S	Little Ringed Plover	Thinornis dubius		LRPL	Lapwings and Plovers	Charadriidae	5		
+sp:Vanellus vanellus	22900	S	Northern Lapwing	Vanellus vanellus		NOLA	Lapwings and Plovers	Charadriidae	4		
+sp:Vanellus chilensis	23000	S	Southern Lapwing	Vanellus chilensis		SOLA	Lapwings and Plovers	Charadriidae	5		
+genus:Vanellus	23050	G	Vanellus sp.	Vanellus sp.			Lapwings and Plovers	Charadriidae			Unidentified Vanellus: Northern Lapwing, Southern Lapwing
+sp:Anarhynchus mongolus	23100	S	Siberian Sand-Plover	Anarhynchus mongolus		SISP	Lapwings and Plovers	Charadriidae	3		
+sp:Anarhynchus leschenaultii	23200	S	Greater Sand-Plover	Anarhynchus leschenaultii		GSAP	Lapwings and Plovers	Charadriidae	5		
+sp:Anarhynchus wilsonia	23300	S	Wilson's Plover	Anarhynchus wilsonia		WIPL	Lapwings and Plovers	Charadriidae	1		
+sp:Anarhynchus collaris	23400	S	Collared Plover	Anarhynchus collaris		COPL	Lapwings and Plovers	Charadriidae	5		
+sp:Anarhynchus montanus	23500	S	Mountain Plover	Anarhynchus montanus		MOPL	Lapwings and Plovers	Charadriidae	2		
+sp:Anarhynchus nivosus	23600	S	Snowy Plover	Anarhynchus nivosus		SNPL	Lapwings and Plovers	Charadriidae	1		
+sp:Anarhynchus alexandrinus	23700	S	Kentish Plover	Anarhynchus alexandrinus		KEPL	Lapwings and Plovers	Charadriidae	5		
+genus:Anarhynchus	23750	G	Anarhynchus sp.	Anarhynchus sp.			Lapwings and Plovers	Charadriidae			Unidentified Anarhynchus: Siberian Sand-Plover, Greater Sand-Plover, Wilson's Plover, Collared Plover, Mountain Plover, Snowy Plover, ...
+group:plover	23760	X	plover sp.	Charadriidae sp.			Lapwings and Plovers	Charadriidae			Any plover
+sp:Jacana spinosa	23800	S	Northern Jacana	Jacana spinosa		NOJA	Jacanas	Jacanidae	4		
+sp:Bartramia longicauda	23900	S	Upland Sandpiper	Bartramia longicauda		UPSA	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Numenius tahitiensis	24000	S	Bristle-thighed Curlew	Numenius tahitiensis		BTCU	Sandpipers, Phalaropes, and Allies	Scolopacidae	2		
+sp:Numenius hudsonicus	24100	S	Hudsonian Whimbrel	Numenius hudsonicus	Whimbrel|Numenius phaeopus	WHIM	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Numenius phaeopus	24200	S	Eurasian Whimbrel	Numenius phaeopus	Whimbrel	EUWH	Sandpipers, Phalaropes, and Allies	Scolopacidae	4		
+sp:Numenius minutus	24300	S	Little Curlew	Numenius minutus		LICU	Sandpipers, Phalaropes, and Allies	Scolopacidae	5		
+sp:Numenius borealis	24400	S	Eskimo Curlew	Numenius borealis		ESCU	Sandpipers, Phalaropes, and Allies	Scolopacidae	6		Extinct, 1962
+sp:Numenius americanus	24500	S	Long-billed Curlew	Numenius americanus		LBCU	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Numenius madagascariensis	24600	S	Far Eastern Curlew	Numenius madagascariensis		FECU	Sandpipers, Phalaropes, and Allies	Scolopacidae	4		
+sp:Numenius tenuirostris	24700	S	Slender-billed Curlew	Numenius tenuirostris		SBCU	Sandpipers, Phalaropes, and Allies	Scolopacidae	5		
+sp:Numenius arquata	24800	S	Eurasian Curlew	Numenius arquata		EUCU	Sandpipers, Phalaropes, and Allies	Scolopacidae	5		
+genus:Numenius	24850	G	Numenius sp.	Numenius sp.	curlew		Sandpipers, Phalaropes, and Allies	Scolopacidae			Unidentified Numenius: Bristle-thighed Curlew, Hudsonian Whimbrel, Eurasian Whimbrel, Little Curlew, Long-billed Curlew, Far Eastern Curlew, ...
+sp:Limosa lapponica	24900	S	Bar-tailed Godwit	Limosa lapponica		BTGO	Sandpipers, Phalaropes, and Allies	Scolopacidae	2		
+sp:Limosa limosa	25000	S	Black-tailed Godwit	Limosa limosa		BLTG	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
+sp:Limosa haemastica	25100	S	Hudsonian Godwit	Limosa haemastica		HUGO	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Limosa fedoa	25200	S	Marbled Godwit	Limosa fedoa		MAGO	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+genus:Limosa	25250	G	Limosa sp.	Limosa sp.	godwit		Sandpipers, Phalaropes, and Allies	Scolopacidae			Unidentified Limosa: Bar-tailed Godwit, Black-tailed Godwit, Hudsonian Godwit, Marbled Godwit
+sp:Arenaria interpres	25300	S	Ruddy Turnstone	Arenaria interpres		RUTU	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Arenaria melanocephala	25400	S	Black Turnstone	Arenaria melanocephala		BLTU	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+genus:Arenaria	25450	G	Arenaria sp.	Arenaria sp.			Sandpipers, Phalaropes, and Allies	Scolopacidae			Unidentified Arenaria: Ruddy Turnstone, Black Turnstone
+sp:Calidris tenuirostris	25500	S	Great Knot	Calidris tenuirostris		GRKN	Sandpipers, Phalaropes, and Allies	Scolopacidae	4		
+sp:Calidris canutus	25600	S	Red Knot	Calidris canutus		REKN	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Calidris virgata	25700	S	Surfbird	Calidris virgata		SURF	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Calidris pugnax	25800	S	Ruff	Calidris pugnax		RUFF	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
+sp:Calidris falcinellus	25900	S	Broad-billed Sandpiper	Calidris falcinellus		BBIS	Sandpipers, Phalaropes, and Allies	Scolopacidae	4		
+sp:Calidris acuminata	26000	S	Sharp-tailed Sandpiper	Calidris acuminata		SPTS	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
+sp:Calidris himantopus	26100	S	Stilt Sandpiper	Calidris himantopus		STSA	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Calidris ferruginea	26200	S	Curlew Sandpiper	Calidris ferruginea		CUSA	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
+sp:Calidris temminckii	26300	S	Temminck's Stint	Calidris temminckii		TEST	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
+sp:Calidris subminuta	26400	S	Long-toed Stint	Calidris subminuta		LTST	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
+sp:Calidris pygmaea	26500	S	Spoon-billed Sandpiper	Calidris pygmaea	Calidris pygmea	SBSA	Sandpipers, Phalaropes, and Allies	Scolopacidae	4		
+sp:Calidris ruficollis	26600	S	Red-necked Stint	Calidris ruficollis		RNST	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
+sp:Calidris alba	26700	S	Sanderling	Calidris alba		SAND	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Calidris alpina	26800	S	Dunlin	Calidris alpina		DUNL	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Calidris ptilocnemis	26900	S	Rock Sandpiper	Calidris ptilocnemis		ROSA	Sandpipers, Phalaropes, and Allies	Scolopacidae	2		
+sp:Calidris maritima	27000	S	Purple Sandpiper	Calidris maritima		PUSA	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Calidris bairdii	27100	S	Baird's Sandpiper	Calidris bairdii		BASA	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Calidris minuta	27200	S	Little Stint	Calidris minuta		LIST	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
+sp:Calidris minutilla	27300	S	Least Sandpiper	Calidris minutilla		LESA	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Calidris fuscicollis	27400	S	White-rumped Sandpiper	Calidris fuscicollis		WRSA	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Calidris subruficollis	27500	S	Buff-breasted Sandpiper	Calidris subruficollis		BBSA	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Calidris melanotos	27600	S	Pectoral Sandpiper	Calidris melanotos		PESA	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Calidris pusilla	27700	S	Semipalmated Sandpiper	Calidris pusilla		SESA	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Calidris mauri	27800	S	Western Sandpiper	Calidris mauri		WESA	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+genus:Calidris	27850	G	Calidris sp.	Calidris sp.	sandpiper		Sandpipers, Phalaropes, and Allies	Scolopacidae			Unidentified Calidris: Great Knot, Red Knot, Surfbird, Ruff, Broad-billed Sandpiper, Sharp-tailed Sandpiper, ...
+sp:Limnodromus griseus	27900	S	Short-billed Dowitcher	Limnodromus griseus		SBDO	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Limnodromus scolopaceus	28000	S	Long-billed Dowitcher	Limnodromus scolopaceus		LBDO	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+genus:Limnodromus	28050	G	Limnodromus sp.	Limnodromus sp.	dowitcher		Sandpipers, Phalaropes, and Allies	Scolopacidae			Unidentified Limnodromus: Short-billed Dowitcher, Long-billed Dowitcher
+sp:Lymnocryptes minimus	28100	S	Jack Snipe	Lymnocryptes minimus		JASN	Sandpipers, Phalaropes, and Allies	Scolopacidae	4		
+sp:Scolopax rusticola	28200	S	Eurasian Woodcock	Scolopax rusticola		EUWO	Sandpipers, Phalaropes, and Allies	Scolopacidae	5		
+sp:Scolopax minor	28300	S	American Woodcock	Scolopax minor		AMWO	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+genus:Scolopax	28350	G	Scolopax sp.	Scolopax sp.			Sandpipers, Phalaropes, and Allies	Scolopacidae			Unidentified Scolopax: Eurasian Woodcock, American Woodcock
+sp:Gallinago solitaria	28400	S	Solitary Snipe	Gallinago solitaria		SOSN	Sandpipers, Phalaropes, and Allies	Scolopacidae	5		
+sp:Gallinago stenura	28500	S	Pin-tailed Snipe	Gallinago stenura		PTSN	Sandpipers, Phalaropes, and Allies	Scolopacidae	4		
+sp:Gallinago gallinago	28600	S	Common Snipe	Gallinago gallinago		COSN	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
+sp:Gallinago delicata	28700	S	Wilson's Snipe	Gallinago delicata		WISN	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+genus:Gallinago	28750	G	Gallinago sp.	Gallinago sp.			Sandpipers, Phalaropes, and Allies	Scolopacidae			Unidentified Gallinago: Solitary Snipe, Pin-tailed Snipe, Common Snipe, Wilson's Snipe
+sp:Xenus cinereus	28800	S	Terek Sandpiper	Xenus cinereus		TESA	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
+sp:Actitis hypoleucos	28900	S	Common Sandpiper	Actitis hypoleucos		COSA	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
+sp:Actitis macularius	29000	S	Spotted Sandpiper	Actitis macularius		SPSA	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+genus:Actitis	29050	G	Actitis sp.	Actitis sp.			Sandpipers, Phalaropes, and Allies	Scolopacidae			Unidentified Actitis: Common Sandpiper, Spotted Sandpiper
+sp:Tringa ochropus	29100	S	Green Sandpiper	Tringa ochropus		GRSA	Sandpipers, Phalaropes, and Allies	Scolopacidae	4		
+sp:Tringa solitaria	29200	S	Solitary Sandpiper	Tringa solitaria		SOSA	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Tringa brevipes	29300	S	Gray-tailed Tattler	Tringa brevipes		GTTA	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
+sp:Tringa incana	29400	S	Wandering Tattler	Tringa incana		WATA	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Tringa flavipes	29500	S	Lesser Yellowlegs	Tringa flavipes		LEYE	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Tringa semipalmata	29600	S	Willet	Tringa semipalmata		WILL	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Tringa erythropus	29700	S	Spotted Redshank	Tringa erythropus		SPRE	Sandpipers, Phalaropes, and Allies	Scolopacidae	4		
+sp:Tringa nebularia	29800	S	Common Greenshank	Tringa nebularia		COMG	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
+sp:Tringa melanoleuca	29900	S	Greater Yellowlegs	Tringa melanoleuca		GRYE	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Tringa totanus	30000	S	Common Redshank	Tringa totanus		CREH	Sandpipers, Phalaropes, and Allies	Scolopacidae	4		
+sp:Tringa glareola	30100	S	Wood Sandpiper	Tringa glareola		WOSA	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
+sp:Tringa stagnatilis	30200	S	Marsh Sandpiper	Tringa stagnatilis		MASA	Sandpipers, Phalaropes, and Allies	Scolopacidae	4		
+genus:Tringa	30250	G	Tringa sp.	Tringa sp.	yellowlegs		Sandpipers, Phalaropes, and Allies	Scolopacidae			Unidentified Tringa: Green Sandpiper, Solitary Sandpiper, Gray-tailed Tattler, Wandering Tattler, Lesser Yellowlegs, Willet, ...
+sp:Phalaropus tricolor	30300	S	Wilson's Phalarope	Phalaropus tricolor		WIPH	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Phalaropus lobatus	30400	S	Red-necked Phalarope	Phalaropus lobatus		RNPH	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Phalaropus fulicarius	30500	S	Red Phalarope	Phalaropus fulicarius		REPH	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+genus:Phalaropus	30550	G	Phalaropus sp.	Phalaropus sp.	phalarope		Sandpipers, Phalaropes, and Allies	Scolopacidae			Unidentified Phalaropus: Wilson's Phalarope, Red-necked Phalarope, Red Phalarope
+group:peep	30560	X	peep sp.	Calidris sp. (peep)			Sandpipers, Phalaropes, and Allies	Scolopacidae			Small Calidris sandpipers: Least, Semipalmated, Western and kin
+group:yellowlegs	30561	X	yellowlegs sp.	Tringa melanoleuca/flavipes			Sandpipers, Phalaropes, and Allies	Scolopacidae			Greater/Lesser Yellowlegs
+group:small-shorebird	30562	X	small shorebird sp.	Charadriiformes sp. (small)			Sandpipers, Phalaropes, and Allies	Scolopacidae			Any small shorebird
+group:shorebird	30563	X	shorebird sp.	Charadriiformes sp.			Sandpipers, Phalaropes, and Allies	Scolopacidae			Any shorebird
+sp:Glareola maldivarum	30600	S	Oriental Pratincole	Glareola maldivarum		ORPR	Pratincoles	Glareolidae	5		
+sp:Stercorarius skua	30700	S	Great Skua	Stercorarius skua		GRSK	Skuas and Jaegers	Stercorariidae	3		
+sp:Stercorarius maccormicki	30800	S	South Polar Skua	Stercorarius maccormicki		SPSK	Skuas and Jaegers	Stercorariidae	2		
+sp:Stercorarius pomarinus	30900	S	Pomarine Jaeger	Stercorarius pomarinus		POJA	Skuas and Jaegers	Stercorariidae	1		
+sp:Stercorarius parasiticus	31000	S	Parasitic Jaeger	Stercorarius parasiticus		PAJA	Skuas and Jaegers	Stercorariidae	1		
+sp:Stercorarius longicaudus	31100	S	Long-tailed Jaeger	Stercorarius longicaudus		LTJA	Skuas and Jaegers	Stercorariidae	1		
+genus:Stercorarius	31150	G	Stercorarius sp.	Stercorarius sp.	jaeger/skua		Skuas and Jaegers	Stercorariidae			Unidentified Stercorarius: Great Skua, South Polar Skua, Pomarine Jaeger, Parasitic Jaeger, Long-tailed Jaeger
+group:jaeger	31160	X	jaeger sp.	Stercorarius sp. (jaeger)			Skuas and Jaegers	Stercorariidae			Pomarine, Parasitic or Long-tailed Jaeger
+sp:Alle alle	31200	S	Dovekie	Alle alle		DOVE	Auks, Murres, and Puffins	Alcidae	2		
+sp:Uria aalge	31300	S	Common Murre	Uria aalge		COMU	Auks, Murres, and Puffins	Alcidae	1		
+sp:Uria lomvia	31400	S	Thick-billed Murre	Uria lomvia		TBMU	Auks, Murres, and Puffins	Alcidae	1		
+genus:Uria	31450	G	Uria sp.	Uria sp.	murre		Auks, Murres, and Puffins	Alcidae			Unidentified Uria: Common Murre, Thick-billed Murre
+sp:Alca torda	31500	S	Razorbill	Alca torda		RAZO	Auks, Murres, and Puffins	Alcidae	1		
+sp:Pinguinus impennis	31600	S	Great Auk	Pinguinus impennis		GRAU	Auks, Murres, and Puffins	Alcidae	6		Extinct, 1844
+sp:Cepphus grylle	31700	S	Black Guillemot	Cepphus grylle		BLGU	Auks, Murres, and Puffins	Alcidae	1		
+sp:Cepphus columba	31800	S	Pigeon Guillemot	Cepphus columba		PIGU	Auks, Murres, and Puffins	Alcidae	1		
+genus:Cepphus	31850	G	Cepphus sp.	Cepphus sp.			Auks, Murres, and Puffins	Alcidae			Unidentified Cepphus: Black Guillemot, Pigeon Guillemot
+sp:Brachyramphus perdix	31900	S	Long-billed Murrelet	Brachyramphus perdix		LBMU	Auks, Murres, and Puffins	Alcidae	4		
+sp:Brachyramphus marmoratus	32000	S	Marbled Murrelet	Brachyramphus marmoratus		MAMU	Auks, Murres, and Puffins	Alcidae	1		
+sp:Brachyramphus brevirostris	32100	S	Kittlitz's Murrelet	Brachyramphus brevirostris		KIMU	Auks, Murres, and Puffins	Alcidae	2		
+genus:Brachyramphus	32150	G	Brachyramphus sp.	Brachyramphus sp.			Auks, Murres, and Puffins	Alcidae			Unidentified Brachyramphus: Long-billed Murrelet, Marbled Murrelet, Kittlitz's Murrelet
+sp:Synthliboramphus scrippsi	32200	S	Scripps's Murrelet	Synthliboramphus scrippsi		SCMU	Auks, Murres, and Puffins	Alcidae	2		
+sp:Synthliboramphus hypoleucus	32300	S	Guadalupe Murrelet	Synthliboramphus hypoleucus		GUMU	Auks, Murres, and Puffins	Alcidae	3		
+sp:Synthliboramphus craveri	32400	S	Craveri's Murrelet	Synthliboramphus craveri		CRMU	Auks, Murres, and Puffins	Alcidae	2		
+sp:Synthliboramphus antiquus	32500	S	Ancient Murrelet	Synthliboramphus antiquus		ANMU	Auks, Murres, and Puffins	Alcidae	2		
+genus:Synthliboramphus	32550	G	Synthliboramphus sp.	Synthliboramphus sp.			Auks, Murres, and Puffins	Alcidae			Unidentified Synthliboramphus: Scripps's Murrelet, Guadalupe Murrelet, Craveri's Murrelet, Ancient Murrelet
+sp:Ptychoramphus aleuticus	32600	S	Cassin's Auklet	Ptychoramphus aleuticus		CAAU	Auks, Murres, and Puffins	Alcidae	1		
+sp:Aethia psittacula	32700	S	Parakeet Auklet	Aethia psittacula		PAAU	Auks, Murres, and Puffins	Alcidae	2		
+sp:Aethia pusilla	32800	S	Least Auklet	Aethia pusilla		LEAU	Auks, Murres, and Puffins	Alcidae	2		
+sp:Aethia pygmaea	32900	S	Whiskered Auklet	Aethia pygmaea		WHAU	Auks, Murres, and Puffins	Alcidae	2		
+sp:Aethia cristatella	33000	S	Crested Auklet	Aethia cristatella		CRAU	Auks, Murres, and Puffins	Alcidae	2		
+genus:Aethia	33050	G	Aethia sp.	Aethia sp.			Auks, Murres, and Puffins	Alcidae			Unidentified Aethia: Parakeet Auklet, Least Auklet, Whiskered Auklet, Crested Auklet
+sp:Cerorhinca monocerata	33100	S	Rhinoceros Auklet	Cerorhinca monocerata		RHAU	Auks, Murres, and Puffins	Alcidae	1		
+sp:Fratercula arctica	33200	S	Atlantic Puffin	Fratercula arctica		ATPU	Auks, Murres, and Puffins	Alcidae	1		
+sp:Fratercula corniculata	33300	S	Horned Puffin	Fratercula corniculata		HOPU	Auks, Murres, and Puffins	Alcidae	1		
+sp:Fratercula cirrhata	33400	S	Tufted Puffin	Fratercula cirrhata		TUPU	Auks, Murres, and Puffins	Alcidae	1		
+genus:Fratercula	33450	G	Fratercula sp.	Fratercula sp.			Auks, Murres, and Puffins	Alcidae			Unidentified Fratercula: Atlantic Puffin, Horned Puffin, Tufted Puffin
+group:alcid	33460	X	alcid sp.	Alcidae sp.			Auks, Murres, and Puffins	Alcidae			Any auk, murre, murrelet, auklet or puffin
+sp:Anous stolidus	33500	S	Brown Noddy	Anous stolidus		BRNO	Gulls, Terns, and Skimmers	Laridae	2		
+sp:Anous minutus	33600	S	Black Noddy	Anous minutus		BLNO	Gulls, Terns, and Skimmers	Laridae	2		
+sp:Anous ceruleus	33700	S	Blue-gray Noddy	Anous ceruleus		BGNO	Gulls, Terns, and Skimmers	Laridae	3		
+genus:Anous	33750	G	Anous sp.	Anous sp.			Gulls, Terns, and Skimmers	Laridae			Unidentified Anous: Brown Noddy, Black Noddy, Blue-gray Noddy
+sp:Gygis candida	33800	S	Blue-billed White-Tern	Gygis candida		BBWT	Gulls, Terns, and Skimmers	Laridae	2		
+sp:Gygis microrhyncha	33900	S	Little White-Tern	Gygis microrhyncha		LIWT	Gulls, Terns, and Skimmers	Laridae	5		
+genus:Gygis	33950	G	Gygis sp.	Gygis sp.			Gulls, Terns, and Skimmers	Laridae			Unidentified Gygis: Blue-billed White-Tern, Little White-Tern
+sp:Onychoprion fuscatus	34000	S	Sooty Tern	Onychoprion fuscatus		SOTE	Gulls, Terns, and Skimmers	Laridae	2		
+sp:Onychoprion lunatus	34100	S	Gray-backed Tern	Onychoprion lunatus		GBAT	Gulls, Terns, and Skimmers	Laridae	2		
+sp:Onychoprion anaethetus	34200	S	Bridled Tern	Onychoprion anaethetus		BRTE	Gulls, Terns, and Skimmers	Laridae	2		
+sp:Onychoprion aleuticus	34300	S	Aleutian Tern	Onychoprion aleuticus		ALTE	Gulls, Terns, and Skimmers	Laridae	2		
+genus:Onychoprion	34350	G	Onychoprion sp.	Onychoprion sp.			Gulls, Terns, and Skimmers	Laridae			Unidentified Onychoprion: Sooty Tern, Gray-backed Tern, Bridled Tern, Aleutian Tern
+sp:Sternula albifrons	34400	S	Little Tern	Sternula albifrons		LITE	Gulls, Terns, and Skimmers	Laridae	4		
+sp:Sternula antillarum	34500	S	Least Tern	Sternula antillarum		LETE	Gulls, Terns, and Skimmers	Laridae	1		
+genus:Sternula	34550	G	Sternula sp.	Sternula sp.			Gulls, Terns, and Skimmers	Laridae			Unidentified Sternula: Little Tern, Least Tern
+sp:Phaetusa simplex	34600	S	Large-billed Tern	Phaetusa simplex		LBTE	Gulls, Terns, and Skimmers	Laridae	5		
+sp:Gelochelidon nilotica	34700	S	Gull-billed Tern	Gelochelidon nilotica		GBTE	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Hydroprogne caspia	34800	S	Caspian Tern	Hydroprogne caspia		CATE	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Larosterna inca	34900	S	Inca Tern	Larosterna inca		INTE	Gulls, Terns, and Skimmers	Laridae	5		
+sp:Chlidonias niger	35000	S	Black Tern	Chlidonias niger		BLTE	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Chlidonias leucopterus	35100	S	White-winged Tern	Chlidonias leucopterus		WWTE	Gulls, Terns, and Skimmers	Laridae	4		
+sp:Chlidonias hybrida	35200	S	Whiskered Tern	Chlidonias hybrida		WHTE	Gulls, Terns, and Skimmers	Laridae	5		
+genus:Chlidonias	35250	G	Chlidonias sp.	Chlidonias sp.			Gulls, Terns, and Skimmers	Laridae			Unidentified Chlidonias: Black Tern, White-winged Tern, Whiskered Tern
+sp:Sterna dougallii	35300	S	Roseate Tern	Sterna dougallii		ROST	Gulls, Terns, and Skimmers	Laridae	2		
+sp:Sterna hirundo	35400	S	Common Tern	Sterna hirundo		COTE	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Sterna paradisaea	35500	S	Arctic Tern	Sterna paradisaea		ARTE	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Sterna forsteri	35600	S	Forster's Tern	Sterna forsteri		FOTE	Gulls, Terns, and Skimmers	Laridae	1		
+genus:Sterna	35650	G	Sterna sp.	Sterna sp.	tern		Gulls, Terns, and Skimmers	Laridae			Unidentified Sterna: Roseate Tern, Common Tern, Arctic Tern, Forster's Tern
+sp:Thalasseus maximus	35700	S	Royal Tern	Thalasseus maximus		ROYT	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Thalasseus bergii	35800	S	Great Crested Tern	Thalasseus bergii		GCTE	Gulls, Terns, and Skimmers	Laridae	5		
+sp:Thalasseus sandvicensis	35900	S	Sandwich Tern	Thalasseus sandvicensis		SATE	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Thalasseus elegans	36000	S	Elegant Tern	Thalasseus elegans		ELTE	Gulls, Terns, and Skimmers	Laridae	1		
+genus:Thalasseus	36050	G	Thalasseus sp.	Thalasseus sp.	tern		Gulls, Terns, and Skimmers	Laridae			Unidentified Thalasseus: Royal Tern, Great Crested Tern, Sandwich Tern, Elegant Tern
+sp:Rynchops niger	36100	S	Black Skimmer	Rynchops niger		BLSK	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Creagrus furcatus	36200	S	Swallow-tailed Gull	Creagrus furcatus		STGU	Gulls, Terns, and Skimmers	Laridae	5		
+sp:Rissa tridactyla	36300	S	Black-legged Kittiwake	Rissa tridactyla		BLKI	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Rissa brevirostris	36400	S	Red-legged Kittiwake	Rissa brevirostris		RLKI	Gulls, Terns, and Skimmers	Laridae	2		
+genus:Rissa	36450	G	Rissa sp.	Rissa sp.			Gulls, Terns, and Skimmers	Laridae			Unidentified Rissa: Black-legged Kittiwake, Red-legged Kittiwake
+sp:Pagophila eburnea	36500	S	Ivory Gull	Pagophila eburnea		IVGU	Gulls, Terns, and Skimmers	Laridae	3		
+sp:Xema sabini	36600	S	Sabine's Gull	Xema sabini		SAGU	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Chroicocephalus philadelphia	36700	S	Bonaparte's Gull	Chroicocephalus philadelphia		BOGU	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Chroicocephalus cirrocephalus	36800	S	Gray-hooded Gull	Chroicocephalus cirrocephalus		GHGU	Gulls, Terns, and Skimmers	Laridae	5		
+sp:Chroicocephalus ridibundus	36900	S	Black-headed Gull	Chroicocephalus ridibundus		BHGU	Gulls, Terns, and Skimmers	Laridae	2		
+genus:Chroicocephalus	36950	G	Chroicocephalus sp.	Chroicocephalus sp.			Gulls, Terns, and Skimmers	Laridae			Unidentified Chroicocephalus: Bonaparte's Gull, Gray-hooded Gull, Black-headed Gull
+sp:Hydrocoloeus minutus	37000	S	Little Gull	Hydrocoloeus minutus		LIGU	Gulls, Terns, and Skimmers	Laridae	2		
+sp:Rhodostethia rosea	37100	S	Ross's Gull	Rhodostethia rosea		ROGU	Gulls, Terns, and Skimmers	Laridae	3		
+sp:Leucophaeus modestus	37200	S	Gray Gull	Leucophaeus modestus		GRGU	Gulls, Terns, and Skimmers	Laridae	5		
+sp:Leucophaeus atricilla	37300	S	Laughing Gull	Leucophaeus atricilla		LAGU	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Leucophaeus pipixcan	37400	S	Franklin's Gull	Leucophaeus pipixcan		FRGU	Gulls, Terns, and Skimmers	Laridae	1		
+genus:Leucophaeus	37450	G	Leucophaeus sp.	Leucophaeus sp.			Gulls, Terns, and Skimmers	Laridae			Unidentified Leucophaeus: Gray Gull, Laughing Gull, Franklin's Gull
+sp:Ichthyaetus ichthyaetus	37500	S	Pallas's Gull	Ichthyaetus ichthyaetus		PAGU	Gulls, Terns, and Skimmers	Laridae	5		
+sp:Larus belcheri	37600	S	Belcher's Gull	Larus belcheri		BEGU	Gulls, Terns, and Skimmers	Laridae	5		
+sp:Larus crassirostris	37700	S	Black-tailed Gull	Larus crassirostris		BTGU	Gulls, Terns, and Skimmers	Laridae	4		
+sp:Larus heermanni	37800	S	Heermann's Gull	Larus heermanni		HEGU	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Larus canus	37900	S	Common Gull	Larus canus	Mew Gull	COGU	Gulls, Terns, and Skimmers	Laridae	3		
+sp:Larus brachyrhynchus	38000	S	Short-billed Gull	Larus brachyrhynchus	Mew Gull	SBIG	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Larus delawarensis	38100	S	Ring-billed Gull	Larus delawarensis		RBGU	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Larus occidentalis	38200	S	Western Gull	Larus occidentalis		WEGU	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Larus livens	38300	S	Yellow-footed Gull	Larus livens		YFGU	Gulls, Terns, and Skimmers	Laridae	2		
+sp:Larus californicus	38400	S	California Gull	Larus californicus		CAGU	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Larus argentatus	38500	S	European Herring Gull	Larus argentatus	Herring Gull	EHGU	Gulls, Terns, and Skimmers	Laridae	5		
+sp:Larus vegae	38600	S	Vega Gull	Larus vegae		VEGU	Gulls, Terns, and Skimmers	Laridae	3		
+sp:Larus smithsonianus	38700	S	American Herring Gull	Larus smithsonianus	Herring Gull	AHGU	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Larus michahellis	38800	S	Yellow-legged Gull	Larus michahellis		YLGU	Gulls, Terns, and Skimmers	Laridae	4		
+sp:Larus glaucoides	38900	S	Iceland Gull	Larus glaucoides	Thayer's Gull|Kumlien's Gull	ICGU	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Larus fuscus	39000	S	Lesser Black-backed Gull	Larus fuscus		LBBG	Gulls, Terns, and Skimmers	Laridae	2		
+sp:Larus schistisagus	39100	S	Slaty-backed Gull	Larus schistisagus		SBAG	Gulls, Terns, and Skimmers	Laridae	3		
+sp:Larus glaucescens	39200	S	Glaucous-winged Gull	Larus glaucescens		GWGU	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Larus hyperboreus	39300	S	Glaucous Gull	Larus hyperboreus		GLGU	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Larus marinus	39400	S	Great Black-backed Gull	Larus marinus		GBBG	Gulls, Terns, and Skimmers	Laridae	1		
+sp:Larus dominicanus	39500	S	Kelp Gull	Larus dominicanus		KEGU	Gulls, Terns, and Skimmers	Laridae	4		
+genus:Larus	39550	G	Larus sp.	Larus sp.	gull		Gulls, Terns, and Skimmers	Laridae			Unidentified Larus: Belcher's Gull, Black-tailed Gull, Heermann's Gull, Common Gull, Short-billed Gull, Ring-billed Gull, ...
+group:gull	39560	X	gull sp.	Laridae sp. (gull)			Gulls, Terns, and Skimmers	Laridae			Any gull
+group:large-gull	39561	X	large gull sp.	Larus sp. (large)			Gulls, Terns, and Skimmers	Laridae			Herring-type and other large gulls
+group:tern	39562	X	tern sp.	Sterninae sp.			Gulls, Terns, and Skimmers	Laridae			Any tern
+sp:Phaethon lepturus	39600	S	White-tailed Tropicbird	Phaethon lepturus		WTTR	Tropicbirds	Phaethontidae	2		
+sp:Phaethon aethereus	39700	S	Red-billed Tropicbird	Phaethon aethereus		RBTR	Tropicbirds	Phaethontidae	3		
+sp:Phaethon rubricauda	39800	S	Red-tailed Tropicbird	Phaethon rubricauda		RTTR	Tropicbirds	Phaethontidae	2		
+genus:Phaethon	39850	G	Phaethon sp.	Phaethon sp.			Tropicbirds	Phaethontidae			Unidentified Phaethon: White-tailed Tropicbird, Red-billed Tropicbird, Red-tailed Tropicbird
+sp:Gavia stellata	39900	S	Red-throated Loon	Gavia stellata		RTLO	Loons	Gaviidae	1		
+sp:Gavia arctica	40000	S	Arctic Loon	Gavia arctica		ARLO	Loons	Gaviidae	3		
+sp:Gavia pacifica	40100	S	Pacific Loon	Gavia pacifica		PALO	Loons	Gaviidae	1		
+sp:Gavia immer	40200	S	Common Loon	Gavia immer		COLO	Loons	Gaviidae	1		
+sp:Gavia adamsii	40300	S	Yellow-billed Loon	Gavia adamsii		YBLO	Loons	Gaviidae	2		
+genus:Gavia	40350	G	Gavia sp.	Gavia sp.	loon		Loons	Gaviidae			Unidentified Gavia: Red-throated Loon, Arctic Loon, Pacific Loon, Common Loon, Yellow-billed Loon
+sp:Thalassarche chlororhynchos	40400	S	Atlantic Yellow-nosed Albatross	Thalassarche chlororhynchos	Yellow-nosed Albatross	YNAL	Albatrosses	Diomedeidae	4		
+sp:Thalassarche cauta	40500	S	White-capped Albatross	Thalassarche cauta		WCAL	Albatrosses	Diomedeidae	4		
+sp:Thalassarche eremita	40600	S	Chatham Albatross	Thalassarche eremita		CHAL	Albatrosses	Diomedeidae	5		
+sp:Thalassarche salvini	40700	S	Salvin's Albatross	Thalassarche salvini		SAAL	Albatrosses	Diomedeidae	5		
+sp:Thalassarche melanophris	40800	S	Black-browed Albatross	Thalassarche melanophris		BBAL	Albatrosses	Diomedeidae	4		
+genus:Thalassarche	40850	G	Thalassarche sp.	Thalassarche sp.			Albatrosses	Diomedeidae			Unidentified Thalassarche: Atlantic Yellow-nosed Albatross, White-capped Albatross, Chatham Albatross, Salvin's Albatross, Black-browed Albatross
+sp:Phoebetria palpebrata	40900	S	Light-mantled Albatross	Phoebetria palpebrata		LMAL	Albatrosses	Diomedeidae	5		
+sp:Diomedea exulans	41000	S	Wandering Albatross	Diomedea exulans		WAAL	Albatrosses	Diomedeidae	5		
+sp:Phoebastria immutabilis	41100	S	Laysan Albatross	Phoebastria immutabilis		LAAL	Albatrosses	Diomedeidae	2		
+sp:Phoebastria nigripes	41200	S	Black-footed Albatross	Phoebastria nigripes		BFAL	Albatrosses	Diomedeidae	1		
+sp:Phoebastria irrorata	41300	S	Waved Albatross	Phoebastria irrorata		WAVA	Albatrosses	Diomedeidae	5		
+sp:Phoebastria albatrus	41400	S	Short-tailed Albatross	Phoebastria albatrus		STAL	Albatrosses	Diomedeidae	3		
+genus:Phoebastria	41450	G	Phoebastria sp.	Phoebastria sp.			Albatrosses	Diomedeidae			Unidentified Phoebastria: Laysan Albatross, Black-footed Albatross, Waved Albatross, Short-tailed Albatross
+sp:Oceanites oceanicus	41500	S	Wilson's Storm-Petrel	Oceanites oceanicus		WISP	Southern Storm-Petrels	Oceanitidae	1		
+sp:Pelagodroma marina	41600	S	White-faced Storm-Petrel	Pelagodroma marina		WFSP	Southern Storm-Petrels	Oceanitidae	3		
+sp:Fregetta tropica	41700	S	Black-bellied Storm-Petrel	Fregetta tropica		BBSP	Southern Storm-Petrels	Oceanitidae	5		
+sp:Hydrobates pelagicus	41800	S	European Storm-Petrel	Hydrobates pelagicus		EUSP	Northern Storm-Petrels	Hydrobatidae	4		
+sp:Hydrobates furcatus	41900	S	Fork-tailed Storm-Petrel	Hydrobates furcatus		FTSP	Northern Storm-Petrels	Hydrobatidae	2		
+sp:Hydrobates hornbyi	42000	S	Ringed Storm-Petrel	Hydrobates hornbyi		RISP	Northern Storm-Petrels	Hydrobatidae	5		
+sp:Hydrobates monorhis	42100	S	Swinhoe's Storm-Petrel	Hydrobates monorhis		SSTP	Northern Storm-Petrels	Hydrobatidae	5		
+sp:Hydrobates leucorhous	42200	S	Leach's Storm-Petrel	Hydrobates leucorhous		LESP	Northern Storm-Petrels	Hydrobatidae	1		
+sp:Hydrobates socorroensis	42300	S	Townsend's Storm-Petrel	Hydrobates socorroensis		TOSP	Northern Storm-Petrels	Hydrobatidae	3		
+sp:Hydrobates cheimomnestes	42400	S	Ainley's Storm-Petrel	Hydrobates cheimomnestes		AISP	Northern Storm-Petrels	Hydrobatidae	5		
+sp:Hydrobates homochroa	42500	S	Ashy Storm-Petrel	Hydrobates homochroa		ASSP	Northern Storm-Petrels	Hydrobatidae	2		
+sp:Hydrobates castro	42600	S	Band-rumped Storm-Petrel	Hydrobates castro		BSTP	Northern Storm-Petrels	Hydrobatidae	2		
+sp:Hydrobates tethys	42700	S	Wedge-rumped Storm-Petrel	Hydrobates tethys		WRSP	Northern Storm-Petrels	Hydrobatidae	4		
+sp:Hydrobates melania	42800	S	Black Storm-Petrel	Hydrobates melania		BLSP	Northern Storm-Petrels	Hydrobatidae	1		
+sp:Hydrobates tristrami	42900	S	Tristram's Storm-Petrel	Hydrobates tristrami		TRSP	Northern Storm-Petrels	Hydrobatidae	3		
+sp:Hydrobates microsoma	43000	S	Least Storm-Petrel	Hydrobates microsoma		LSTP	Northern Storm-Petrels	Hydrobatidae	2		
+genus:Hydrobates	43050	G	Hydrobates sp.	Hydrobates sp.	storm-petrel		Northern Storm-Petrels	Hydrobatidae			Unidentified Hydrobates: European Storm-Petrel, Fork-tailed Storm-Petrel, Ringed Storm-Petrel, Swinhoe's Storm-Petrel, Leach's Storm-Petrel, Townsend's Storm-Petrel, ...
+group:storm-petrel	43060	X	storm-petrel sp.	Hydrobatidae/Oceanitidae sp.			Northern Storm-Petrels	Hydrobatidae			Any storm-petrel
+sp:Macronectes halli	43100	S	Northern Giant-Petrel	Macronectes halli		NOGP	Shearwaters and Petrels	Procellariidae	5		
+sp:Fulmarus glacialis	43200	S	Northern Fulmar	Fulmarus glacialis		NOFU	Shearwaters and Petrels	Procellariidae	1		
+sp:Pterodroma gouldi	43300	S	Gray-faced Petrel	Pterodroma gouldi		GFPE	Shearwaters and Petrels	Procellariidae	5		
+sp:Pterodroma solandri	43400	S	Providence Petrel	Pterodroma solandri		PRPE	Shearwaters and Petrels	Procellariidae	4		
+sp:Pterodroma neglecta	43500	S	Kermadec Petrel	Pterodroma neglecta		KEPE	Shearwaters and Petrels	Procellariidae	4		
+sp:Pterodroma arminjoniana	43600	S	Trindade Petrel	Pterodroma arminjoniana		TRPE	Shearwaters and Petrels	Procellariidae	3		
+sp:Pterodroma heraldica	43700	S	Herald Petrel	Pterodroma heraldica		HEPE	Shearwaters and Petrels	Procellariidae	4		
+sp:Pterodroma ultima	43800	S	Murphy's Petrel	Pterodroma ultima		MUPE	Shearwaters and Petrels	Procellariidae	3		
+sp:Pterodroma inexpectata	43900	S	Mottled Petrel	Pterodroma inexpectata		MOPE	Shearwaters and Petrels	Procellariidae	2		
+sp:Pterodroma cahow	44000	S	Bermuda Petrel	Pterodroma cahow		BEPE	Shearwaters and Petrels	Procellariidae	3		
+sp:Pterodroma hasitata	44100	S	Black-capped Petrel	Pterodroma hasitata		BCPE	Shearwaters and Petrels	Procellariidae	2		
+sp:Pterodroma externa	44200	S	Juan Fernandez Petrel	Pterodroma externa		JFPE	Shearwaters and Petrels	Procellariidae	3		
+sp:Pterodroma sandwichensis	44300	S	Hawaiian Petrel	Pterodroma sandwichensis		HAPE	Shearwaters and Petrels	Procellariidae	2		
+sp:Pterodroma cervicalis	44400	S	White-necked Petrel	Pterodroma cervicalis		WNPE	Shearwaters and Petrels	Procellariidae	3		
+sp:Pterodroma hypoleuca	44500	S	Bonin Petrel	Pterodroma hypoleuca		BOPE	Shearwaters and Petrels	Procellariidae	3	1	
+sp:Pterodroma nigripennis	44600	S	Black-winged Petrel	Pterodroma nigripennis		BWPE	Shearwaters and Petrels	Procellariidae	3		
+sp:Pterodroma deserta	44700	S	Desertas Petrel	Pterodroma deserta	Fea's Petrel|Pterodroma feae	FEPE	Shearwaters and Petrels	Procellariidae	3		
+sp:Pterodroma madeira	44800	S	Zino's Petrel	Pterodroma madeira		ZIPE	Shearwaters and Petrels	Procellariidae	5		
+sp:Pterodroma cookii	44900	S	Cook's Petrel	Pterodroma cookii		COPE	Shearwaters and Petrels	Procellariidae	3		
+sp:Pterodroma longirostris	45000	S	Stejneger's Petrel	Pterodroma longirostris		STPE	Shearwaters and Petrels	Procellariidae	4		
+genus:Pterodroma	45050	G	Pterodroma sp.	Pterodroma sp.	petrel		Shearwaters and Petrels	Procellariidae			Unidentified Pterodroma: Gray-faced Petrel, Providence Petrel, Kermadec Petrel, Trindade Petrel, Herald Petrel, Murphy's Petrel, ...
+sp:Pseudobulweria rostrata	45100	S	Tahiti Petrel	Pseudobulweria rostrata		TAPE	Shearwaters and Petrels	Procellariidae	5		
+sp:Bulweria bulwerii	45200	S	Bulwer's Petrel	Bulweria bulwerii		BUPE	Shearwaters and Petrels	Procellariidae	3		
+sp:Bulweria fallax	45300	S	Jouanin's Petrel	Bulweria fallax		JOPE	Shearwaters and Petrels	Procellariidae	5		
+genus:Bulweria	45350	G	Bulweria sp.	Bulweria sp.			Shearwaters and Petrels	Procellariidae			Unidentified Bulweria: Bulwer's Petrel, Jouanin's Petrel
+sp:Procellaria aequinoctialis	45400	S	White-chinned Petrel	Procellaria aequinoctialis		WCPE	Shearwaters and Petrels	Procellariidae	5		
+sp:Procellaria parkinsoni	45500	S	Parkinson's Petrel	Procellaria parkinsoni		PAPE	Shearwaters and Petrels	Procellariidae	5		
+genus:Procellaria	45550	G	Procellaria sp.	Procellaria sp.			Shearwaters and Petrels	Procellariidae			Unidentified Procellaria: White-chinned Petrel, Parkinson's Petrel
+sp:Calonectris leucomelas	45600	S	Streaked Shearwater	Calonectris leucomelas		STRS	Shearwaters and Petrels	Procellariidae	4		
+sp:Calonectris diomedea	45700	S	Scopoli's Shearwater	Calonectris diomedea		SCSH	Shearwaters and Petrels	Procellariidae	2		
+sp:Calonectris borealis	45800	S	Cory's Shearwater	Calonectris borealis		CORS	Shearwaters and Petrels	Procellariidae	1		
+sp:Calonectris edwardsii	45900	S	Cape Verde Shearwater	Calonectris edwardsii		CVSH	Shearwaters and Petrels	Procellariidae	5		
+genus:Calonectris	45950	G	Calonectris sp.	Calonectris sp.			Shearwaters and Petrels	Procellariidae			Unidentified Calonectris: Streaked Shearwater, Scopoli's Shearwater, Cory's Shearwater, Cape Verde Shearwater
+sp:Ardenna pacifica	46000	S	Wedge-tailed Shearwater	Ardenna pacifica		WTSH	Shearwaters and Petrels	Procellariidae	2		
+sp:Ardenna bulleri	46100	S	Buller's Shearwater	Ardenna bulleri		BULS	Shearwaters and Petrels	Procellariidae	2		
+sp:Ardenna tenuirostris	46200	S	Short-tailed Shearwater	Ardenna tenuirostris		STTS	Shearwaters and Petrels	Procellariidae	2		
+sp:Ardenna grisea	46300	S	Sooty Shearwater	Ardenna grisea		SOSH	Shearwaters and Petrels	Procellariidae	1		
+sp:Ardenna gravis	46400	S	Great Shearwater	Ardenna gravis		GRSH	Shearwaters and Petrels	Procellariidae	1		
+sp:Ardenna creatopus	46500	S	Pink-footed Shearwater	Ardenna creatopus		PFSH	Shearwaters and Petrels	Procellariidae	1		
+sp:Ardenna carneipes	46600	S	Flesh-footed Shearwater	Ardenna carneipes		FFSH	Shearwaters and Petrels	Procellariidae	3		
+genus:Ardenna	46650	G	Ardenna sp.	Ardenna sp.	shearwater		Shearwaters and Petrels	Procellariidae			Unidentified Ardenna: Wedge-tailed Shearwater, Buller's Shearwater, Short-tailed Shearwater, Sooty Shearwater, Great Shearwater, Pink-footed Shearwater, ...
+sp:Puffinus nativitatis	46700	S	Christmas Shearwater	Puffinus nativitatis		CHSH	Shearwaters and Petrels	Procellariidae	3		
+sp:Puffinus puffinus	46800	S	Manx Shearwater	Puffinus puffinus		MASH	Shearwaters and Petrels	Procellariidae	2		
+sp:Puffinus newelli	46900	S	Newell's Shearwater	Puffinus newelli		NESH	Shearwaters and Petrels	Procellariidae	2	1	
+sp:Puffinus bryani	47000	S	Bryan's Shearwater	Puffinus bryani		BRYS	Shearwaters and Petrels	Procellariidae	5		
+sp:Puffinus opisthomelas	47100	S	Black-vented Shearwater	Puffinus opisthomelas		BVSH	Shearwaters and Petrels	Procellariidae	1		
+sp:Puffinus lherminieri	47200	S	Sargasso Shearwater	Puffinus lherminieri		SASH	Shearwaters and Petrels	Procellariidae	1		
+sp:Puffinus baroli	47300	S	Barolo Shearwater	Puffinus baroli		BASH	Shearwaters and Petrels	Procellariidae	4		
+genus:Puffinus	47350	G	Puffinus sp.	Puffinus sp.	shearwater		Shearwaters and Petrels	Procellariidae			Unidentified Puffinus: Christmas Shearwater, Manx Shearwater, Bryan's Shearwater, Black-vented Shearwater, Sargasso Shearwater, Barolo Shearwater
+group:shearwater	47360	X	shearwater sp.	Procellariidae sp. (shearwater)			Shearwaters and Petrels	Procellariidae			Any shearwater
+sp:Jabiru mycteria	47400	S	Jabiru	Jabiru mycteria		JABI	Storks	Ciconiidae	4		
+sp:Mycteria americana	47500	S	Wood Stork	Mycteria americana		WOST	Storks	Ciconiidae	1		
+sp:Fregata ariel	47600	S	Lesser Frigatebird	Fregata ariel		LEFR	Frigatebirds	Fregatidae	4		
+sp:Fregata magnificens	47700	S	Magnificent Frigatebird	Fregata magnificens		MAFR	Frigatebirds	Fregatidae	1		
+sp:Fregata minor	47800	S	Great Frigatebird	Fregata minor		GREF	Frigatebirds	Fregatidae	2		
+genus:Fregata	47850	G	Fregata sp.	Fregata sp.			Frigatebirds	Fregatidae			Unidentified Fregata: Lesser Frigatebird, Magnificent Frigatebird, Great Frigatebird
+sp:Sula dactylatra	47900	S	Masked Booby	Sula dactylatra		MABO	Boobies and Gannets	Sulidae	2		
+sp:Sula granti	48000	S	Nazca Booby	Sula granti		NABO	Boobies and Gannets	Sulidae	3		
+sp:Sula nebouxii	48100	S	Blue-footed Booby	Sula nebouxii		BFBO	Boobies and Gannets	Sulidae	4		
+sp:Sula leucogaster	48200	S	Brown Booby	Sula leucogaster		BRBO	Boobies and Gannets	Sulidae	2		
+sp:Sula brewsteri	48300	S	Cocos Booby	Sula brewsteri		COBO	Boobies and Gannets	Sulidae	2		
+sp:Sula sula	48400	S	Red-footed Booby	Sula sula		RFBO	Boobies and Gannets	Sulidae	2		
+genus:Sula	48450	G	Sula sp.	Sula sp.	booby		Boobies and Gannets	Sulidae			Unidentified Sula: Masked Booby, Nazca Booby, Blue-footed Booby, Brown Booby, Cocos Booby, Red-footed Booby
+sp:Morus bassanus	48500	S	Northern Gannet	Morus bassanus		NOGA	Boobies and Gannets	Sulidae	1		
+sp:Anhinga anhinga	48600	S	Anhinga	Anhinga anhinga		ANHI	Darters	Anhingidae	1		
+sp:Urile penicillatus	48700	S	Brandt's Cormorant	Urile penicillatus		BRAC	Cormorants	Phalacrocoracidae	1		
+sp:Urile urile	48800	S	Red-faced Cormorant	Urile urile		RFCO	Cormorants	Phalacrocoracidae	2		
+sp:Urile pelagicus	48900	S	Pelagic Cormorant	Urile pelagicus		PECO	Cormorants	Phalacrocoracidae	1		
+genus:Urile	48950	G	Urile sp.	Urile sp.			Cormorants	Phalacrocoracidae			Unidentified Urile: Brandt's Cormorant, Red-faced Cormorant, Pelagic Cormorant
+sp:Phalacrocorax carbo	49000	S	Great Cormorant	Phalacrocorax carbo		GRCO	Cormorants	Phalacrocoracidae	1		
+sp:Nannopterum auritum	49100	S	Double-crested Cormorant	Nannopterum auritum		DCCO	Cormorants	Phalacrocoracidae	1		
+sp:Nannopterum brasilianum	49200	S	Neotropic Cormorant	Nannopterum brasilianum		NECO	Cormorants	Phalacrocoracidae	1		
+genus:Nannopterum	49250	G	Nannopterum sp.	Nannopterum sp.			Cormorants	Phalacrocoracidae			Unidentified Nannopterum: Double-crested Cormorant, Neotropic Cormorant
+group:cormorant	49260	X	cormorant sp.	Phalacrocoracidae sp.			Cormorants	Phalacrocoracidae			Any cormorant
+sp:Eudocimus albus	49300	S	White Ibis	Eudocimus albus		WHIB	Ibises and Spoonbills	Threskiornithidae	1		
+sp:Eudocimus ruber	49400	S	Scarlet Ibis	Eudocimus ruber		SCIB	Ibises and Spoonbills	Threskiornithidae	5		
+genus:Eudocimus	49450	G	Eudocimus sp.	Eudocimus sp.			Ibises and Spoonbills	Threskiornithidae			Unidentified Eudocimus: White Ibis, Scarlet Ibis
+sp:Plegadis falcinellus	49500	S	Glossy Ibis	Plegadis falcinellus		GLIB	Ibises and Spoonbills	Threskiornithidae	1		
+sp:Plegadis chihi	49600	S	White-faced Ibis	Plegadis chihi		WFIB	Ibises and Spoonbills	Threskiornithidae	1		
+genus:Plegadis	49650	G	Plegadis sp.	Plegadis sp.			Ibises and Spoonbills	Threskiornithidae			Unidentified Plegadis: Glossy Ibis, White-faced Ibis
+sp:Platalea ajaja	49700	S	Roseate Spoonbill	Platalea ajaja		ROSP	Ibises and Spoonbills	Threskiornithidae	1		
+sp:Pelecanus erythrorhynchos	49800	S	American White Pelican	Pelecanus erythrorhynchos		AWPE	Pelicans	Pelecanidae	1		
+sp:Pelecanus occidentalis	49900	S	Brown Pelican	Pelecanus occidentalis		BRPE	Pelicans	Pelecanidae	1		
+genus:Pelecanus	49950	G	Pelecanus sp.	Pelecanus sp.			Pelicans	Pelecanidae			Unidentified Pelecanus: American White Pelican, Brown Pelican
+sp:Tigrisoma mexicanum	50000	S	Bare-throated Tiger-Heron	Tigrisoma mexicanum		BTTH	Bitterns, Herons, and Allies	Ardeidae	5		
+sp:Botaurus exilis	50100	S	Least Bittern	Botaurus exilis		LEBI	Bitterns, Herons, and Allies	Ardeidae	1		
+sp:Botaurus lentiginosus	50200	S	American Bittern	Botaurus lentiginosus		AMBI	Bitterns, Herons, and Allies	Ardeidae	1		
+sp:Botaurus sinensis	50300	S	Yellow Bittern	Botaurus sinensis		YEBI	Bitterns, Herons, and Allies	Ardeidae	5		
+genus:Botaurus	50350	G	Botaurus sp.	Botaurus sp.			Bitterns, Herons, and Allies	Ardeidae			Unidentified Botaurus: Least Bittern, American Bittern, Yellow Bittern
+sp:Egretta caerulea	50400	S	Little Blue Heron	Egretta caerulea		LBHE	Bitterns, Herons, and Allies	Ardeidae	1		
+sp:Egretta tricolor	50500	S	Tricolored Heron	Egretta tricolor		TRHE	Bitterns, Herons, and Allies	Ardeidae	1		
+sp:Egretta rufescens	50600	S	Reddish Egret	Egretta rufescens		REEG	Bitterns, Herons, and Allies	Ardeidae	1		
+sp:Egretta eulophotes	50700	S	Chinese Egret	Egretta eulophotes		CHEG	Bitterns, Herons, and Allies	Ardeidae	5		
+sp:Egretta thula	50800	S	Snowy Egret	Egretta thula		SNEG	Bitterns, Herons, and Allies	Ardeidae	1		
+sp:Egretta garzetta	50900	S	Little Egret	Egretta garzetta		LIEG	Bitterns, Herons, and Allies	Ardeidae	4		
+sp:Egretta gularis	51000	S	Western Reef-Heron	Egretta gularis		WERH	Bitterns, Herons, and Allies	Ardeidae	5		
+genus:Egretta	51050	G	Egretta sp.	Egretta sp.	egret/heron		Bitterns, Herons, and Allies	Ardeidae			Unidentified Egretta: Little Blue Heron, Tricolored Heron, Reddish Egret, Chinese Egret, Snowy Egret, Little Egret, ...
+sp:Nycticorax nycticorax	51100	S	Black-crowned Night Heron	Nycticorax nycticorax		BCNH	Bitterns, Herons, and Allies	Ardeidae	1		
+sp:Nyctanassa violacea	51200	S	Yellow-crowned Night Heron	Nyctanassa violacea		YCNH	Bitterns, Herons, and Allies	Ardeidae	1		
+sp:Butorides virescens	51300	S	Green Heron	Butorides virescens		GRHE	Bitterns, Herons, and Allies	Ardeidae	1		
+sp:Ardeola bacchus	51400	S	Chinese Pond-Heron	Ardeola bacchus		CHPH	Bitterns, Herons, and Allies	Ardeidae	5		
+sp:Ardea alba	51500	S	Great Egret	Ardea alba		GREG	Bitterns, Herons, and Allies	Ardeidae	1		
+sp:Ardea intermedia	51600	S	Medium Egret	Ardea intermedia		MEEG	Bitterns, Herons, and Allies	Ardeidae	5		
+sp:Ardea ibis	51700	S	Western Cattle-Egret	Ardea ibis		WECE	Bitterns, Herons, and Allies	Ardeidae	1		
+sp:Ardea coromanda	51800	S	Eastern Cattle-Egret	Ardea coromanda		EACE	Bitterns, Herons, and Allies	Ardeidae	5		
+sp:Ardea cinerea	51900	S	Gray Heron	Ardea cinerea		GRAH	Bitterns, Herons, and Allies	Ardeidae	4		
+sp:Ardea herodias	52000	S	Great Blue Heron	Ardea herodias		GBHE	Bitterns, Herons, and Allies	Ardeidae	1		
+genus:Ardea	52050	G	Ardea sp.	Ardea sp.	heron		Bitterns, Herons, and Allies	Ardeidae			Unidentified Ardea: Great Egret, Medium Egret, Western Cattle-Egret, Eastern Cattle-Egret, Gray Heron, Great Blue Heron
+group:heron	52060	X	heron/egret sp.	Ardeidae sp.			Bitterns, Herons, and Allies	Ardeidae			Any heron, egret or bittern
+sp:Gymnogyps californianus	52100	S	California Condor	Gymnogyps californianus		CACO	New World Vultures	Cathartidae	2		
+sp:Coragyps atratus	52200	S	Black Vulture	Coragyps atratus		BLVU	New World Vultures	Cathartidae	1		
+sp:Cathartes aura	52300	S	Turkey Vulture	Cathartes aura		TUVU	New World Vultures	Cathartidae	1		
+group:vulture	52360	X	vulture sp.	Cathartidae sp.			New World Vultures	Cathartidae			Black/Turkey Vulture
+sp:Pandion haliaetus	52400	S	Osprey	Pandion haliaetus		OSPR	Ospreys	Pandionidae	1		
+sp:Elanus leucurus	52500	S	White-tailed Kite	Elanus leucurus		WTKI	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Chondrohierax uncinatus	52600	S	Hook-billed Kite	Chondrohierax uncinatus		HBKI	Hawks, Kites, Eagles, and Allies	Accipitridae	3		
+sp:Pernis ptilorhynchus	52700	S	Oriental Honey-buzzard	Pernis ptilorhynchus		ORHB	Hawks, Kites, Eagles, and Allies	Accipitridae	5		
+sp:Elanoides forficatus	52800	S	Swallow-tailed Kite	Elanoides forficatus		STKI	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Aquila chrysaetos	52900	S	Golden Eagle	Aquila chrysaetos		GOEA	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Harpagus bidentatus	53000	S	Double-toothed Kite	Harpagus bidentatus		DTKI	Hawks, Kites, Eagles, and Allies	Accipitridae	5		
+sp:Tachyspiza soloensis	53100	S	Chinese Sparrowhawk	Tachyspiza soloensis		CHIS	Hawks, Kites, Eagles, and Allies	Accipitridae	5		
+sp:Accipiter striatus	53200	S	Sharp-shinned Hawk	Accipiter striatus		SSHA	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Accipiter nisus	53300	S	Eurasian Sparrowhawk	Accipiter nisus		ESPA	Hawks, Kites, Eagles, and Allies	Accipitridae	5		
+genus:Accipiter	53350	G	Accipiter sp.	Accipiter sp.	hawk		Hawks, Kites, Eagles, and Allies	Accipitridae			Unidentified Accipiter: Sharp-shinned Hawk, Eurasian Sparrowhawk
+sp:Astur cooperii	53400	S	Cooper's Hawk	Astur cooperii		COHA	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Astur atricapillus	53500	S	American Goshawk	Astur atricapillus	Northern Goshawk	AGOS	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+genus:Astur	53550	G	Astur sp.	Astur sp.			Hawks, Kites, Eagles, and Allies	Accipitridae			Unidentified Astur: Cooper's Hawk, American Goshawk
+sp:Circus cyaneus	53600	S	Hen Harrier	Circus cyaneus		HEHA	Hawks, Kites, Eagles, and Allies	Accipitridae	5		
+sp:Circus hudsonius	53700	S	Northern Harrier	Circus hudsonius		NOHA	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Circus aeruginosus	53800	S	Western Marsh Harrier	Circus aeruginosus		WMHA	Hawks, Kites, Eagles, and Allies	Accipitridae	5		
+genus:Circus	53850	G	Circus sp.	Circus sp.			Hawks, Kites, Eagles, and Allies	Accipitridae			Unidentified Circus: Hen Harrier, Northern Harrier, Western Marsh Harrier
+sp:Milvus migrans	53900	S	Black Kite	Milvus migrans		BLAK	Hawks, Kites, Eagles, and Allies	Accipitridae	5		
+sp:Haliaeetus leucocephalus	54000	S	Bald Eagle	Haliaeetus leucocephalus		BAEA	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Haliaeetus albicilla	54100	S	White-tailed Eagle	Haliaeetus albicilla		WTEA	Hawks, Kites, Eagles, and Allies	Accipitridae	4		
+sp:Haliaeetus pelagicus	54200	S	Steller's Sea-Eagle	Haliaeetus pelagicus		STSE	Hawks, Kites, Eagles, and Allies	Accipitridae	4		
+genus:Haliaeetus	54250	G	Haliaeetus sp.	Haliaeetus sp.			Hawks, Kites, Eagles, and Allies	Accipitridae			Unidentified Haliaeetus: Bald Eagle, White-tailed Eagle, Steller's Sea-Eagle
+sp:Ictinia mississippiensis	54300	S	Mississippi Kite	Ictinia mississippiensis		MIKI	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Geranospiza caerulescens	54400	S	Crane Hawk	Geranospiza caerulescens		CRHA	Hawks, Kites, Eagles, and Allies	Accipitridae	5		
+sp:Rostrhamus sociabilis	54500	S	Snail Kite	Rostrhamus sociabilis		SNKI	Hawks, Kites, Eagles, and Allies	Accipitridae	2		
+sp:Buteogallus anthracinus	54600	S	Common Black Hawk	Buteogallus anthracinus		COBH	Hawks, Kites, Eagles, and Allies	Accipitridae	2		
+sp:Buteogallus urubitinga	54700	S	Great Black Hawk	Buteogallus urubitinga		GBHA	Hawks, Kites, Eagles, and Allies	Accipitridae	5		
+genus:Buteogallus	54750	G	Buteogallus sp.	Buteogallus sp.			Hawks, Kites, Eagles, and Allies	Accipitridae			Unidentified Buteogallus: Common Black Hawk, Great Black Hawk
+sp:Rupornis magnirostris	54800	S	Roadside Hawk	Rupornis magnirostris		ROHA	Hawks, Kites, Eagles, and Allies	Accipitridae	4		
+sp:Parabuteo unicinctus	54900	S	Harris's Hawk	Parabuteo unicinctus		HAHA	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Geranoaetus albicaudatus	55000	S	White-tailed Hawk	Geranoaetus albicaudatus		WTHA	Hawks, Kites, Eagles, and Allies	Accipitridae	2		
+sp:Buteo plagiatus	55100	S	Gray Hawk	Buteo plagiatus		GRHA	Hawks, Kites, Eagles, and Allies	Accipitridae	2		
+sp:Buteo lineatus	55200	S	Red-shouldered Hawk	Buteo lineatus		RSHA	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Buteo platypterus	55300	S	Broad-winged Hawk	Buteo platypterus		BWHA	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Buteo solitarius	55400	S	Hawaiian Hawk	Buteo solitarius		HAWH	Hawks, Kites, Eagles, and Allies	Accipitridae	2	1	
+sp:Buteo brachyurus	55500	S	Short-tailed Hawk	Buteo brachyurus		STHA	Hawks, Kites, Eagles, and Allies	Accipitridae	2		
+sp:Buteo swainsoni	55600	S	Swainson's Hawk	Buteo swainsoni		SWHA	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Buteo albonotatus	55700	S	Zone-tailed Hawk	Buteo albonotatus		ZTHA	Hawks, Kites, Eagles, and Allies	Accipitridae	2		
+sp:Buteo jamaicensis	55800	S	Red-tailed Hawk	Buteo jamaicensis		RTHA	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Buteo lagopus	55900	S	Rough-legged Hawk	Buteo lagopus		RLHA	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Buteo regalis	56000	S	Ferruginous Hawk	Buteo regalis		FEHA	Hawks, Kites, Eagles, and Allies	Accipitridae	1		
+sp:Buteo rufinus	56100	S	Long-legged Buzzard	Buteo rufinus		LLBU	Hawks, Kites, Eagles, and Allies	Accipitridae	5		
+genus:Buteo	56150	G	Buteo sp.	Buteo sp.	hawk		Hawks, Kites, Eagles, and Allies	Accipitridae			Unidentified Buteo: Gray Hawk, Red-shouldered Hawk, Broad-winged Hawk, Short-tailed Hawk, Swainson's Hawk, Zone-tailed Hawk, ...
+group:accipiter	56160	X	accipiter sp.	Accipiter/Astur sp.			Hawks, Kites, Eagles, and Allies	Accipitridae			Sharp-shinned/Cooper's Hawk or goshawk
+group:eagle	56161	X	eagle sp.	Accipitridae sp. (eagle)			Hawks, Kites, Eagles, and Allies	Accipitridae			Bald/Golden Eagle
+group:hawk	56162	X	hawk sp.	Accipitridae sp.			Hawks, Kites, Eagles, and Allies	Accipitridae			Any hawk
+group:raptor	56163	X	raptor sp.	Accipitriformes/Falconiformes sp.			Hawks, Kites, Eagles, and Allies	Accipitridae			Any diurnal raptor
+sp:Tyto furcata	56200	S	American Barn Owl	Tyto furcata		ABOW	Barn Owls	Tytonidae	1		
+sp:Otus sunia	56300	S	Oriental Scops-Owl	Otus sunia		ORSO	Typical Owls	Strigidae	5		
+sp:Psiloscops flammeolus	56400	S	Flammulated Owl	Psiloscops flammeolus		FLOW	Typical Owls	Strigidae	2		
+sp:Megascops trichopsis	56500	S	Whiskered Screech-Owl	Megascops trichopsis		WHSO	Typical Owls	Strigidae	2		
+sp:Megascops kennicottii	56600	S	Western Screech-Owl	Megascops kennicottii		WESO	Typical Owls	Strigidae	1		
+sp:Megascops asio	56700	S	Eastern Screech-Owl	Megascops asio		EASO	Typical Owls	Strigidae	1		
+genus:Megascops	56750	G	Megascops sp.	Megascops sp.	screech-owl		Typical Owls	Strigidae			Unidentified Megascops: Whiskered Screech-Owl, Western Screech-Owl, Eastern Screech-Owl
+sp:Bubo virginianus	56800	S	Great Horned Owl	Bubo virginianus		GHOW	Typical Owls	Strigidae	1		
+sp:Bubo scandiacus	56900	S	Snowy Owl	Bubo scandiacus		SNOW	Typical Owls	Strigidae	2		
+genus:Bubo	56950	G	Bubo sp.	Bubo sp.	owl		Typical Owls	Strigidae			Unidentified Bubo: Great Horned Owl, Snowy Owl
+sp:Surnia ulula	57000	S	Northern Hawk Owl	Surnia ulula		NHOW	Typical Owls	Strigidae	2		
+sp:Glaucidium gnoma	57100	S	Northern Pygmy-Owl	Glaucidium gnoma		NOPO	Typical Owls	Strigidae	2		
+sp:Glaucidium brasilianum	57200	S	Ferruginous Pygmy-Owl	Glaucidium brasilianum		FEPO	Typical Owls	Strigidae	3		
+genus:Glaucidium	57250	G	Glaucidium sp.	Glaucidium sp.			Typical Owls	Strigidae			Unidentified Glaucidium: Northern Pygmy-Owl, Ferruginous Pygmy-Owl
+sp:Micrathene whitneyi	57300	S	Elf Owl	Micrathene whitneyi		ELOW	Typical Owls	Strigidae	2		
+sp:Athene cunicularia	57400	S	Burrowing Owl	Athene cunicularia		BUOW	Typical Owls	Strigidae	1		
+sp:Strix occidentalis	57500	S	Spotted Owl	Strix occidentalis		SPOW	Typical Owls	Strigidae	2		
+sp:Strix varia	57600	S	Barred Owl	Strix varia		BAOW	Typical Owls	Strigidae	1		
+sp:Strix virgata	57700	S	Mottled Owl	Strix virgata		MOOW	Typical Owls	Strigidae	5		
+sp:Strix nebulosa	57800	S	Great Gray Owl	Strix nebulosa		GGOW	Typical Owls	Strigidae	2		
+genus:Strix	57850	G	Strix sp.	Strix sp.	owl		Typical Owls	Strigidae			Unidentified Strix: Spotted Owl, Barred Owl, Mottled Owl, Great Gray Owl
+sp:Asio otus	57900	S	Long-eared Owl	Asio otus		LEOW	Typical Owls	Strigidae	2		
+sp:Asio stygius	58000	S	Stygian Owl	Asio stygius		STOW	Typical Owls	Strigidae	5		
+sp:Asio flammeus	58100	S	Short-eared Owl	Asio flammeus		SEOW	Typical Owls	Strigidae	1		
+genus:Asio	58150	G	Asio sp.	Asio sp.			Typical Owls	Strigidae			Unidentified Asio: Long-eared Owl, Stygian Owl, Short-eared Owl
+sp:Aegolius funereus	58200	S	Boreal Owl	Aegolius funereus		BOOW	Typical Owls	Strigidae	2		
+sp:Aegolius acadicus	58300	S	Northern Saw-whet Owl	Aegolius acadicus		NSWO	Typical Owls	Strigidae	2		
+genus:Aegolius	58350	G	Aegolius sp.	Aegolius sp.			Typical Owls	Strigidae			Unidentified Aegolius: Boreal Owl, Northern Saw-whet Owl
+sp:Ninox japonica	58400	S	Northern Boobook	Ninox japonica		NOBB	Typical Owls	Strigidae	5		
+group:owl	58460	X	owl sp.	Strigiformes sp.			Typical Owls	Strigidae			Any owl
+sp:Trogon elegans	58500	S	Elegant Trogon	Trogon elegans		ELTR	Trogons	Trogonidae	2		
+sp:Euptilotis neoxenus	58600	S	Eared Quetzal	Euptilotis neoxenus		EAQU	Trogons	Trogonidae	4		
+sp:Upupa epops	58700	S	Eurasian Hoopoe	Upupa epops	Common Hoopoe	COHO	Hoopoes	Upupidae	5		
+sp:Megaceryle torquata	58800	S	Ringed Kingfisher	Megaceryle torquata		RIKI	Kingfishers	Alcedinidae	2		
+sp:Megaceryle alcyon	58900	S	Belted Kingfisher	Megaceryle alcyon		BEKI	Kingfishers	Alcedinidae	1		
+genus:Megaceryle	58950	G	Megaceryle sp.	Megaceryle sp.			Kingfishers	Alcedinidae			Unidentified Megaceryle: Ringed Kingfisher, Belted Kingfisher
+sp:Chloroceryle amazona	59000	S	Amazon Kingfisher	Chloroceryle amazona		AMKI	Kingfishers	Alcedinidae	5		
+sp:Chloroceryle americana	59100	S	Green Kingfisher	Chloroceryle americana		GKIN	Kingfishers	Alcedinidae	2		
+genus:Chloroceryle	59150	G	Chloroceryle sp.	Chloroceryle sp.			Kingfishers	Alcedinidae			Unidentified Chloroceryle: Amazon Kingfisher, Green Kingfisher
+sp:Jynx torquilla	59200	S	Eurasian Wryneck	Jynx torquilla		EUWR	Woodpeckers and Allies	Picidae	5		
+sp:Melanerpes lewis	59300	S	Lewis's Woodpecker	Melanerpes lewis		LEWO	Woodpeckers and Allies	Picidae	1		
+sp:Melanerpes erythrocephalus	59400	S	Red-headed Woodpecker	Melanerpes erythrocephalus		RHWO	Woodpeckers and Allies	Picidae	1		
+sp:Melanerpes formicivorus	59500	S	Acorn Woodpecker	Melanerpes formicivorus		ACWO	Woodpeckers and Allies	Picidae	1		
+sp:Melanerpes uropygialis	59600	S	Gila Woodpecker	Melanerpes uropygialis		GIWO	Woodpeckers and Allies	Picidae	1		
+sp:Melanerpes aurifrons	59700	S	Golden-fronted Woodpecker	Melanerpes aurifrons		GFWO	Woodpeckers and Allies	Picidae	1		
+sp:Melanerpes carolinus	59800	S	Red-bellied Woodpecker	Melanerpes carolinus		RBWO	Woodpeckers and Allies	Picidae	1		
+genus:Melanerpes	59850	G	Melanerpes sp.	Melanerpes sp.	woodpecker		Woodpeckers and Allies	Picidae			Unidentified Melanerpes: Lewis's Woodpecker, Red-headed Woodpecker, Acorn Woodpecker, Gila Woodpecker, Golden-fronted Woodpecker, Red-bellied Woodpecker
+sp:Sphyrapicus thyroideus	59900	S	Williamson's Sapsucker	Sphyrapicus thyroideus		WISA	Woodpeckers and Allies	Picidae	1		
+sp:Sphyrapicus varius	60000	S	Yellow-bellied Sapsucker	Sphyrapicus varius		YBSA	Woodpeckers and Allies	Picidae	1		
+sp:Sphyrapicus nuchalis	60100	S	Red-naped Sapsucker	Sphyrapicus nuchalis		RNSA	Woodpeckers and Allies	Picidae	1		
+sp:Sphyrapicus ruber	60200	S	Red-breasted Sapsucker	Sphyrapicus ruber		RBSA	Woodpeckers and Allies	Picidae	1		
+genus:Sphyrapicus	60250	G	Sphyrapicus sp.	Sphyrapicus sp.	sapsucker		Woodpeckers and Allies	Picidae			Unidentified Sphyrapicus: Williamson's Sapsucker, Yellow-bellied Sapsucker, Red-naped Sapsucker, Red-breasted Sapsucker
+sp:Picoides dorsalis	60300	S	American Three-toed Woodpecker	Picoides dorsalis		ATTW	Woodpeckers and Allies	Picidae	2		
+sp:Picoides arcticus	60400	S	Black-backed Woodpecker	Picoides arcticus		BBWO	Woodpeckers and Allies	Picidae	2		
+genus:Picoides	60450	G	Picoides sp.	Picoides sp.	woodpecker		Woodpeckers and Allies	Picidae			Unidentified Picoides: American Three-toed Woodpecker, Black-backed Woodpecker
+sp:Dendrocopos major	60500	S	Great Spotted Woodpecker	Dendrocopos major		GSWO	Woodpeckers and Allies	Picidae	4		
+sp:Dryobates pubescens	60600	S	Downy Woodpecker	Dryobates pubescens		DOWO	Woodpeckers and Allies	Picidae	1		
+sp:Dryobates nuttallii	60700	S	Nuttall's Woodpecker	Dryobates nuttallii		NUWO	Woodpeckers and Allies	Picidae	1		
+sp:Dryobates scalaris	60800	S	Ladder-backed Woodpecker	Dryobates scalaris		LBWO	Woodpeckers and Allies	Picidae	1		
+sp:Dryobates borealis	60900	S	Red-cockaded Woodpecker	Dryobates borealis		RCWO	Woodpeckers and Allies	Picidae	2		
+sp:Dryobates villosus	61000	S	Hairy Woodpecker	Dryobates villosus		HAWO	Woodpeckers and Allies	Picidae	1		
+sp:Dryobates albolarvatus	61100	S	White-headed Woodpecker	Dryobates albolarvatus		WHWO	Woodpeckers and Allies	Picidae	1		
+sp:Dryobates arizonae	61200	S	Arizona Woodpecker	Dryobates arizonae		ARWO	Woodpeckers and Allies	Picidae	2		
+genus:Dryobates	61250	G	Dryobates sp.	Dryobates sp.	woodpecker		Woodpeckers and Allies	Picidae			Unidentified Dryobates: Downy Woodpecker, Nuttall's Woodpecker, Ladder-backed Woodpecker, Red-cockaded Woodpecker, Hairy Woodpecker, White-headed Woodpecker, ...
+sp:Colaptes auratus	61300	S	Northern Flicker	Colaptes auratus		NOFL	Woodpeckers and Allies	Picidae	1		
+sp:Colaptes chrysoides	61400	S	Gilded Flicker	Colaptes chrysoides		GIFL	Woodpeckers and Allies	Picidae	2		
+genus:Colaptes	61450	G	Colaptes sp.	Colaptes sp.	flicker		Woodpeckers and Allies	Picidae			Unidentified Colaptes: Northern Flicker, Gilded Flicker
+sp:Dryocopus pileatus	61500	S	Pileated Woodpecker	Dryocopus pileatus		PIWO	Woodpeckers and Allies	Picidae	1		
+sp:Campephilus principalis	61600	S	Ivory-billed Woodpecker	Campephilus principalis		IBWO	Woodpeckers and Allies	Picidae	6		Extinct, 1944
+group:woodpecker	61660	X	woodpecker sp.	Picidae sp.			Woodpeckers and Allies	Picidae			Any woodpecker
+sp:Micrastur semitorquatus	61700	S	Collared Forest-Falcon	Micrastur semitorquatus		COFF	Caracaras and Falcons	Falconidae	5		
+sp:Caracara plancus	61800	S	Crested Caracara	Caracara plancus		CRCA	Caracaras and Falcons	Falconidae	2		
+sp:Milvago chimachima	61900	S	Yellow-headed Caracara	Milvago chimachima		YHCA	Caracaras and Falcons	Falconidae	5		
+sp:Falco tinnunculus	62000	S	Eurasian Kestrel	Falco tinnunculus		EUKE	Caracaras and Falcons	Falconidae	4		
+sp:Falco sparverius	62100	S	American Kestrel	Falco sparverius		AMKE	Caracaras and Falcons	Falconidae	1		
+sp:Falco vespertinus	62200	S	Red-footed Falcon	Falco vespertinus		RFFA	Caracaras and Falcons	Falconidae	5		
+sp:Falco columbarius	62300	S	Merlin	Falco columbarius		MERL	Caracaras and Falcons	Falconidae	1		
+sp:Falco subbuteo	62400	S	Eurasian Hobby	Falco subbuteo		EUHO	Caracaras and Falcons	Falconidae	4		
+sp:Falco femoralis	62500	S	Aplomado Falcon	Falco femoralis		APFA	Caracaras and Falcons	Falconidae	3		
+sp:Falco rufigularis	62600	S	Bat Falcon	Falco rufigularis		BAFA	Caracaras and Falcons	Falconidae	5		
+sp:Falco rusticolus	62700	S	Gyrfalcon	Falco rusticolus		GYRF	Caracaras and Falcons	Falconidae	2		
+sp:Falco peregrinus	62800	S	Peregrine Falcon	Falco peregrinus		PEFA	Caracaras and Falcons	Falconidae	1		
+sp:Falco mexicanus	62900	S	Prairie Falcon	Falco mexicanus		PRFA	Caracaras and Falcons	Falconidae	1		
+genus:Falco	62950	G	Falco sp.	Falco sp.	falcon		Caracaras and Falcons	Falconidae			Unidentified Falco: Eurasian Kestrel, American Kestrel, Red-footed Falcon, Merlin, Eurasian Hobby, Aplomado Falcon, ...
+group:large-falcon	62960	X	large falcon sp.	Falco sp. (large)			Caracaras and Falcons	Falconidae			Peregrine, Prairie, Gyrfalcon
+group:falcon	62961	X	falcon sp.	Falco sp.			Caracaras and Falcons	Falconidae			Any falcon
+sp:Melopsittacus undulatus	63000	S	Budgerigar	Melopsittacus undulatus		BUDG	Parakeets, Macaws, Amazons, and Parrots	Psittacidae	6		Former exotic population 1975-2015
+sp:Myiopsitta monachus	63100	S	Monk Parakeet	Myiopsitta monachus		MOPA	Parakeets, Macaws, Amazons, and Parrots	Psittacidae	2		
+sp:Conuropsis carolinensis	63200	S	Carolina Parakeet	Conuropsis carolinensis		CAPA	Parakeets, Macaws, Amazons, and Parrots	Psittacidae	6		Extinct, 1939
+sp:Aratinga nenday	63300	S	Nanday Parakeet	Aratinga nenday		NAPA	Parakeets, Macaws, Amazons, and Parrots	Psittacidae	2		
+sp:Psittacara holochlorus	63400	S	Green Parakeet	Psittacara holochlorus		GREP	Parakeets, Macaws, Amazons, and Parrots	Psittacidae	2		
+sp:Psittacara mitratus	63500	S	Mitred Parakeet	Psittacara mitratus		MIPA	Parakeets, Macaws, Amazons, and Parrots	Psittacidae	2		
+sp:Psittacara erythrogenys	63600	S	Red-masked Parakeet	Psittacara erythrogenys		RMPA	Parakeets, Macaws, Amazons, and Parrots	Psittacidae	2		
+genus:Psittacara	63650	G	Psittacara sp.	Psittacara sp.			Parakeets, Macaws, Amazons, and Parrots	Psittacidae			Unidentified Psittacara: Green Parakeet, Mitred Parakeet, Red-masked Parakeet
+sp:Rhynchopsitta pachyrhyncha	63700	S	Thick-billed Parrot	Rhynchopsitta pachyrhyncha		TBPA	Parakeets, Macaws, Amazons, and Parrots	Psittacidae	5		
+sp:Brotogeris versicolurus	63800	S	White-winged Parakeet	Brotogeris versicolurus		WWPA	Parakeets, Macaws, Amazons, and Parrots	Psittacidae	2		
+sp:Brotogeris chiriri	63900	S	Yellow-chevroned Parakeet	Brotogeris chiriri		YCPA	Parakeets, Macaws, Amazons, and Parrots	Psittacidae	2		
+genus:Brotogeris	63950	G	Brotogeris sp.	Brotogeris sp.			Parakeets, Macaws, Amazons, and Parrots	Psittacidae			Unidentified Brotogeris: White-winged Parakeet, Yellow-chevroned Parakeet
+sp:Amazona viridigenalis	64000	S	Red-crowned Amazon	Amazona viridigenalis		RCAM	Parakeets, Macaws, Amazons, and Parrots	Psittacidae	2		
+sp:Amazona finschi	64100	S	Lilac-crowned Amazon	Amazona finschi		LCAM	Parakeets, Macaws, Amazons, and Parrots	Psittacidae	2		
+genus:Amazona	64150	G	Amazona sp.	Amazona sp.			Parakeets, Macaws, Amazons, and Parrots	Psittacidae			Unidentified Amazona: Red-crowned Amazon, Lilac-crowned Amazon
+sp:Amazona oratrix	64200	S	Yellow-headed Amazon	Amazona oratrix		YHAM	Parakeets, Macaws, Amazons, and Parrots	Psittacidae	6		Former exotic population 1975-1982
+group:parrot	64260	X	parakeet/parrot sp.	Psittaciformes sp.			Parakeets, Macaws, Amazons, and Parrots	Psittacidae			Any parakeet or parrot
+sp:Psittacula krameri	64300	S	Rose-ringed Parakeet	Psittacula krameri		RRPA	Lories, Lovebirds, and Australasian Parrots	Psittaculidae	2		
+sp:Agapornis roseicollis	64400	S	Rosy-faced Lovebird	Agapornis roseicollis		RFLO	Lories, Lovebirds, and Australasian Parrots	Psittaculidae	2		
+sp:Tityra semifasciata	64500	S	Masked Tityra	Tityra semifasciata		MATI	Becards, Tityras, and Allies	Tityridae	5		
+sp:Pachyramphus major	64600	S	Gray-collared Becard	Pachyramphus major		GCBE	Becards, Tityras, and Allies	Tityridae	5		
+sp:Pachyramphus aglaiae	64700	S	Rose-throated Becard	Pachyramphus aglaiae		RTBE	Becards, Tityras, and Allies	Tityridae	3		
+genus:Pachyramphus	64750	G	Pachyramphus sp.	Pachyramphus sp.			Becards, Tityras, and Allies	Tityridae			Unidentified Pachyramphus: Gray-collared Becard, Rose-throated Becard
+sp:Camptostoma imberbe	64800	S	Northern Beardless-Tyrannulet	Camptostoma imberbe		NOBT	Tyrant Flycatchers	Tyrannidae	2		
+sp:Myiopagis viridicata	64900	S	Greenish Elaenia	Myiopagis viridicata		GREL	Tyrant Flycatchers	Tyrannidae	5		
+sp:Elaenia parvirostris	65000	S	Small-billed Elaenia	Elaenia parvirostris		SBEL	Tyrant Flycatchers	Tyrannidae	5		
+sp:Elaenia albiceps	65100	S	White-crested Elaenia	Elaenia albiceps		WCEL	Tyrant Flycatchers	Tyrannidae	5		
+genus:Elaenia	65150	G	Elaenia sp.	Elaenia sp.			Tyrant Flycatchers	Tyrannidae			Unidentified Elaenia: Small-billed Elaenia, White-crested Elaenia
+sp:Myiarchus tuberculifer	65200	S	Dusky-capped Flycatcher	Myiarchus tuberculifer		DCFL	Tyrant Flycatchers	Tyrannidae	2		
+sp:Myiarchus cinerascens	65300	S	Ash-throated Flycatcher	Myiarchus cinerascens		ATFL	Tyrant Flycatchers	Tyrannidae	1		
+sp:Myiarchus nuttingi	65400	S	Nutting's Flycatcher	Myiarchus nuttingi		NUFL	Tyrant Flycatchers	Tyrannidae	4		
+sp:Myiarchus crinitus	65500	S	Great Crested Flycatcher	Myiarchus crinitus		GCFL	Tyrant Flycatchers	Tyrannidae	1		
+sp:Myiarchus tyrannulus	65600	S	Brown-crested Flycatcher	Myiarchus tyrannulus		BCFL	Tyrant Flycatchers	Tyrannidae	1		
+sp:Myiarchus sagrae	65700	S	La Sagra's Flycatcher	Myiarchus sagrae		LSFL	Tyrant Flycatchers	Tyrannidae	3		
+genus:Myiarchus	65750	G	Myiarchus sp.	Myiarchus sp.	flycatcher		Tyrant Flycatchers	Tyrannidae			Unidentified Myiarchus: Dusky-capped Flycatcher, Ash-throated Flycatcher, Nutting's Flycatcher, Great Crested Flycatcher, Brown-crested Flycatcher, La Sagra's Flycatcher
+sp:Pitangus sulphuratus	65800	S	Great Kiskadee	Pitangus sulphuratus		GKIS	Tyrant Flycatchers	Tyrannidae	2		
+sp:Myiozetetes similis	65900	S	Social Flycatcher	Myiozetetes similis		SOFL	Tyrant Flycatchers	Tyrannidae	5		
+sp:Myiodynastes luteiventris	66000	S	Sulphur-bellied Flycatcher	Myiodynastes luteiventris		SBFL	Tyrant Flycatchers	Tyrannidae	2		
+sp:Legatus leucophaius	66100	S	Piratic Flycatcher	Legatus leucophaius		PIRF	Tyrant Flycatchers	Tyrannidae	4		
+sp:Empidonomus varius	66200	S	Variegated Flycatcher	Empidonomus varius		VAFL	Tyrant Flycatchers	Tyrannidae	4		
+sp:Empidonomus aurantioatrocristatus	66300	S	Crowned Slaty Flycatcher	Empidonomus aurantioatrocristatus		CSFL	Tyrant Flycatchers	Tyrannidae	5		
+genus:Empidonomus	66350	G	Empidonomus sp.	Empidonomus sp.			Tyrant Flycatchers	Tyrannidae			Unidentified Empidonomus: Variegated Flycatcher, Crowned Slaty Flycatcher
+sp:Tyrannus melancholicus	66400	S	Tropical Kingbird	Tyrannus melancholicus		TRKI	Tyrant Flycatchers	Tyrannidae	2		
+sp:Tyrannus couchii	66500	S	Couch's Kingbird	Tyrannus couchii		COKI	Tyrant Flycatchers	Tyrannidae	2		
+sp:Tyrannus vociferans	66600	S	Cassin's Kingbird	Tyrannus vociferans		CAKI	Tyrant Flycatchers	Tyrannidae	1		
+sp:Tyrannus crassirostris	66700	S	Thick-billed Kingbird	Tyrannus crassirostris		TBKI	Tyrant Flycatchers	Tyrannidae	2		
+sp:Tyrannus verticalis	66800	S	Western Kingbird	Tyrannus verticalis		WEKI	Tyrant Flycatchers	Tyrannidae	1		
+sp:Tyrannus tyrannus	66900	S	Eastern Kingbird	Tyrannus tyrannus		EAKI	Tyrant Flycatchers	Tyrannidae	1		
+sp:Tyrannus dominicensis	67000	S	Gray Kingbird	Tyrannus dominicensis		GRAK	Tyrant Flycatchers	Tyrannidae	2		
+sp:Tyrannus caudifasciatus	67100	S	Loggerhead Kingbird	Tyrannus caudifasciatus		LOKI	Tyrant Flycatchers	Tyrannidae	5		
+sp:Tyrannus forficatus	67200	S	Scissor-tailed Flycatcher	Tyrannus forficatus		STFL	Tyrant Flycatchers	Tyrannidae	1		
+sp:Tyrannus savana	67300	S	Fork-tailed Flycatcher	Tyrannus savana		FTFL	Tyrant Flycatchers	Tyrannidae	3		
+genus:Tyrannus	67350	G	Tyrannus sp.	Tyrannus sp.	kingbird		Tyrant Flycatchers	Tyrannidae			Unidentified Tyrannus: Tropical Kingbird, Couch's Kingbird, Cassin's Kingbird, Thick-billed Kingbird, Western Kingbird, Eastern Kingbird, ...
+sp:Mitrephanes phaeocercus	67400	S	Tufted Flycatcher	Mitrephanes phaeocercus		TUFL	Tyrant Flycatchers	Tyrannidae	4		
+sp:Contopus cooperi	67500	S	Olive-sided Flycatcher	Contopus cooperi		OSFL	Tyrant Flycatchers	Tyrannidae	1		
+sp:Contopus pertinax	67600	S	Greater Pewee	Contopus pertinax		GRPE	Tyrant Flycatchers	Tyrannidae	2		
+sp:Contopus sordidulus	67700	S	Western Wood-Pewee	Contopus sordidulus		WEWP	Tyrant Flycatchers	Tyrannidae	1		
+sp:Contopus virens	67800	S	Eastern Wood-Pewee	Contopus virens		EAWP	Tyrant Flycatchers	Tyrannidae	1		
+sp:Contopus caribaeus	67900	S	Cuban Pewee	Contopus caribaeus		CUPE	Tyrant Flycatchers	Tyrannidae	4		
+genus:Contopus	67950	G	Contopus sp.	Contopus sp.	pewee		Tyrant Flycatchers	Tyrannidae			Unidentified Contopus: Olive-sided Flycatcher, Greater Pewee, Western Wood-Pewee, Eastern Wood-Pewee, Cuban Pewee
+sp:Empidonax flaviventris	68000	S	Yellow-bellied Flycatcher	Empidonax flaviventris		YBFL	Tyrant Flycatchers	Tyrannidae	1		
+sp:Empidonax virescens	68100	S	Acadian Flycatcher	Empidonax virescens		ACFL	Tyrant Flycatchers	Tyrannidae	1		
+sp:Empidonax alnorum	68200	S	Alder Flycatcher	Empidonax alnorum		ALFL	Tyrant Flycatchers	Tyrannidae	1		
+sp:Empidonax traillii	68300	S	Willow Flycatcher	Empidonax traillii		WIFL	Tyrant Flycatchers	Tyrannidae	1		
+sp:Empidonax minimus	68400	S	Least Flycatcher	Empidonax minimus		LEFL	Tyrant Flycatchers	Tyrannidae	1		
+sp:Empidonax hammondii	68500	S	Hammond's Flycatcher	Empidonax hammondii		HAFL	Tyrant Flycatchers	Tyrannidae	1		
+sp:Empidonax wrightii	68600	S	Gray Flycatcher	Empidonax wrightii		GRFL	Tyrant Flycatchers	Tyrannidae	1		
+sp:Empidonax oberholseri	68700	S	Dusky Flycatcher	Empidonax oberholseri		DUFL	Tyrant Flycatchers	Tyrannidae	1		
+sp:Empidonax affinis	68800	S	Pine Flycatcher	Empidonax affinis		PINF	Tyrant Flycatchers	Tyrannidae	5		
+sp:Empidonax difficilis	68900	S	Western Flycatcher	Empidonax difficilis	Pacific-slope Flycatcher|Cordilleran Flycatcher	WEFL	Tyrant Flycatchers	Tyrannidae	1		
+sp:Empidonax fulvifrons	69000	S	Buff-breasted Flycatcher	Empidonax fulvifrons		BBFL	Tyrant Flycatchers	Tyrannidae	2		
+genus:Empidonax	69050	G	Empidonax sp.	Empidonax sp.	empid flycatcher		Tyrant Flycatchers	Tyrannidae			Unidentified Empidonax: Yellow-bellied Flycatcher, Acadian Flycatcher, Alder Flycatcher, Willow Flycatcher, Least Flycatcher, Hammond's Flycatcher, ...
+sp:Sayornis nigricans	69100	S	Black Phoebe	Sayornis nigricans		BLPH	Tyrant Flycatchers	Tyrannidae	1		
+sp:Sayornis phoebe	69200	S	Eastern Phoebe	Sayornis phoebe		EAPH	Tyrant Flycatchers	Tyrannidae	1		
+sp:Sayornis saya	69300	S	Say's Phoebe	Sayornis saya		SAPH	Tyrant Flycatchers	Tyrannidae	1		
+genus:Sayornis	69350	G	Sayornis sp.	Sayornis sp.			Tyrant Flycatchers	Tyrannidae			Unidentified Sayornis: Black Phoebe, Eastern Phoebe, Say's Phoebe
+sp:Pyrocephalus rubinus	69400	S	Vermilion Flycatcher	Pyrocephalus rubinus		VEFL	Tyrant Flycatchers	Tyrannidae	1		
+group:flycatcher	69460	X	flycatcher sp.	Tyrannidae sp.			Tyrant Flycatchers	Tyrannidae			Any tyrant flycatcher
+sp:Vireo atricapilla	69500	S	Black-capped Vireo	Vireo atricapilla		BCVI	Vireos	Vireonidae	2		
+sp:Vireo griseus	69600	S	White-eyed Vireo	Vireo griseus		WEVI	Vireos	Vireonidae	1		
+sp:Vireo crassirostris	69700	S	Thick-billed Vireo	Vireo crassirostris		TBVI	Vireos	Vireonidae	4		
+sp:Vireo gundlachii	69800	S	Cuban Vireo	Vireo gundlachii		CUVI	Vireos	Vireonidae	5		
+sp:Vireo bellii	69900	S	Bell's Vireo	Vireo bellii		BEVI	Vireos	Vireonidae	1		
+sp:Vireo vicinior	70000	S	Gray Vireo	Vireo vicinior		GRVI	Vireos	Vireonidae	2		
+sp:Vireo huttoni	70100	S	Hutton's Vireo	Vireo huttoni		HUVI	Vireos	Vireonidae	1		
+sp:Vireo flavifrons	70200	S	Yellow-throated Vireo	Vireo flavifrons		YTVI	Vireos	Vireonidae	1		
+sp:Vireo cassinii	70300	S	Cassin's Vireo	Vireo cassinii		CAVI	Vireos	Vireonidae	1		
+sp:Vireo solitarius	70400	S	Blue-headed Vireo	Vireo solitarius		BHVI	Vireos	Vireonidae	1		
+sp:Vireo plumbeus	70500	S	Plumbeous Vireo	Vireo plumbeus		PLVI	Vireos	Vireonidae	1		
+sp:Vireo philadelphicus	70600	S	Philadelphia Vireo	Vireo philadelphicus		PHVI	Vireos	Vireonidae	1		
+sp:Vireo swainsoni	70700	S	Western Warbling-Vireo	Vireo swainsoni		WEWV	Vireos	Vireonidae	1		
+sp:Vireo gilvus	70800	S	Eastern Warbling-Vireo	Vireo gilvus		EAWV	Vireos	Vireonidae	1		
+sp:Vireo olivaceus	70900	S	Red-eyed Vireo	Vireo olivaceus		REVI	Vireos	Vireonidae	1		
+sp:Vireo flavoviridis	71000	S	Yellow-green Vireo	Vireo flavoviridis		YGVI	Vireos	Vireonidae	3		
+sp:Vireo altiloquus	71100	S	Black-whiskered Vireo	Vireo altiloquus		BWVI	Vireos	Vireonidae	2		
+sp:Vireo magister	71200	S	Yucatan Vireo	Vireo magister		YUVI	Vireos	Vireonidae	5		
+genus:Vireo	71250	G	Vireo sp.	Vireo sp.	vireo		Vireos	Vireonidae			Unidentified Vireo: Black-capped Vireo, White-eyed Vireo, Thick-billed Vireo, Cuban Vireo, Bell's Vireo, Gray Vireo, ...
+sp:Chasiempis sclateri	71300	S	Kauai Elepaio	Chasiempis sclateri		KAEL	Monarch Flycatchers	Monarchidae	2	1	
+sp:Chasiempis ibidis	71400	S	Oahu Elepaio	Chasiempis ibidis		OAEL	Monarch Flycatchers	Monarchidae	2	1	
+sp:Chasiempis sandwichensis	71500	S	Hawaii Elepaio	Chasiempis sandwichensis		HAEL	Monarch Flycatchers	Monarchidae	2	1	
+sp:Lanius cristatus	71600	S	Brown Shrike	Lanius cristatus		BROS	Shrikes	Laniidae	4		
+sp:Lanius collurio	71700	S	Red-backed Shrike	Lanius collurio		RBSH	Shrikes	Laniidae	5		
+sp:Lanius ludovicianus	71800	S	Loggerhead Shrike	Lanius ludovicianus		LOSH	Shrikes	Laniidae	1		
+sp:Lanius borealis	71900	S	Northern Shrike	Lanius borealis		NSHR	Shrikes	Laniidae	1		
+genus:Lanius	71950	G	Lanius sp.	Lanius sp.			Shrikes	Laniidae			Unidentified Lanius: Brown Shrike, Red-backed Shrike, Loggerhead Shrike, Northern Shrike
+sp:Perisoreus canadensis	72000	S	Canada Jay	Perisoreus canadensis	Gray Jay	CAJA	Jays and Crows	Corvidae	1		
+sp:Cyanocorax morio	72100	S	Brown Jay	Cyanocorax morio		BRJA	Jays and Crows	Corvidae	4		
+sp:Cyanocorax yncas	72200	S	Green Jay	Cyanocorax yncas		GRJA	Jays and Crows	Corvidae	2		
+genus:Cyanocorax	72250	G	Cyanocorax sp.	Cyanocorax sp.			Jays and Crows	Corvidae			Unidentified Cyanocorax: Brown Jay, Green Jay
+sp:Gymnorhinus cyanocephalus	72300	S	Pinyon Jay	Gymnorhinus cyanocephalus		PIJA	Jays and Crows	Corvidae	1		
+sp:Cyanocitta stelleri	72400	S	Steller's Jay	Cyanocitta stelleri		STJA	Jays and Crows	Corvidae	1		
+sp:Cyanocitta cristata	72500	S	Blue Jay	Cyanocitta cristata		BLJA	Jays and Crows	Corvidae	1		
+genus:Cyanocitta	72550	G	Cyanocitta sp.	Cyanocitta sp.			Jays and Crows	Corvidae			Unidentified Cyanocitta: Steller's Jay, Blue Jay
+sp:Aphelocoma coerulescens	72600	S	Florida Scrub-Jay	Aphelocoma coerulescens		FLSJ	Jays and Crows	Corvidae	2		
+sp:Aphelocoma insularis	72700	S	Island Scrub-Jay	Aphelocoma insularis		ISSJ	Jays and Crows	Corvidae	2		
+sp:Aphelocoma californica	72800	S	California Scrub-Jay	Aphelocoma californica	Western Scrub-Jay	CASJ	Jays and Crows	Corvidae	1		
+sp:Aphelocoma woodhouseii	72900	S	Woodhouse's Scrub-Jay	Aphelocoma woodhouseii	Western Scrub-Jay	WOSJ	Jays and Crows	Corvidae	1		
+sp:Aphelocoma wollweberi	73000	S	Mexican Jay	Aphelocoma wollweberi		MEJA	Jays and Crows	Corvidae	2		
+genus:Aphelocoma	73050	G	Aphelocoma sp.	Aphelocoma sp.	scrub-jay		Jays and Crows	Corvidae			Unidentified Aphelocoma: Florida Scrub-Jay, Island Scrub-Jay, California Scrub-Jay, Woodhouse's Scrub-Jay, Mexican Jay
+sp:Nucifraga columbiana	73100	S	Clark's Nutcracker	Nucifraga columbiana		CLNU	Jays and Crows	Corvidae	1		
+sp:Pica hudsonia	73200	S	Black-billed Magpie	Pica hudsonia		BBMA	Jays and Crows	Corvidae	1		
+sp:Pica nuttalli	73300	S	Yellow-billed Magpie	Pica nuttalli		YBMA	Jays and Crows	Corvidae	2		
+genus:Pica	73350	G	Pica sp.	Pica sp.			Jays and Crows	Corvidae			Unidentified Pica: Black-billed Magpie, Yellow-billed Magpie
+sp:Coloeus monedula	73400	S	Eurasian Jackdaw	Coloeus monedula		EUJA	Jays and Crows	Corvidae	4		
+sp:Corvus brachyrhynchos	73500	S	American Crow	Corvus brachyrhynchos		AMCR	Jays and Crows	Corvidae	1		
+sp:Corvus imparatus	73600	S	Tamaulipas Crow	Corvus imparatus		TACR	Jays and Crows	Corvidae	4		
+sp:Corvus ossifragus	73700	S	Fish Crow	Corvus ossifragus		FICR	Jays and Crows	Corvidae	1		
+sp:Corvus hawaiiensis	73800	S	Hawaiian Crow	Corvus hawaiiensis		HCRO	Jays and Crows	Corvidae	6	1	
+sp:Corvus cryptoleucus	73900	S	Chihuahuan Raven	Corvus cryptoleucus		CHRA	Jays and Crows	Corvidae	1		
+sp:Corvus corax	74000	S	Common Raven	Corvus corax		CORA	Jays and Crows	Corvidae	1		
+genus:Corvus	74050	G	Corvus sp.	Corvus sp.	crow/raven		Jays and Crows	Corvidae			Unidentified Corvus: American Crow, Tamaulipas Crow, Fish Crow, Chihuahuan Raven, Common Raven
+sp:Auriparus flaviceps	74100	S	Verdin	Auriparus flaviceps		VERD	Verdin	Remizidae	1		
+sp:Poecile carolinensis	74200	S	Carolina Chickadee	Poecile carolinensis		CACH	Chickadees and Titmice	Paridae	1		
+sp:Poecile atricapillus	74300	S	Black-capped Chickadee	Poecile atricapillus		BCCH	Chickadees and Titmice	Paridae	1		
+sp:Poecile gambeli	74400	S	Mountain Chickadee	Poecile gambeli		MOCH	Chickadees and Titmice	Paridae	1		
+sp:Poecile sclateri	74500	S	Mexican Chickadee	Poecile sclateri		MECH	Chickadees and Titmice	Paridae	2		
+sp:Poecile rufescens	74600	S	Chestnut-backed Chickadee	Poecile rufescens		CBCH	Chickadees and Titmice	Paridae	1		
+sp:Poecile hudsonicus	74700	S	Boreal Chickadee	Poecile hudsonicus		BOCH	Chickadees and Titmice	Paridae	1		
+sp:Poecile cinctus	74800	S	Gray-headed Chickadee	Poecile cinctus		GHCH	Chickadees and Titmice	Paridae	3		
+genus:Poecile	74850	G	Poecile sp.	Poecile sp.	chickadee		Chickadees and Titmice	Paridae			Unidentified Poecile: Carolina Chickadee, Black-capped Chickadee, Mountain Chickadee, Mexican Chickadee, Chestnut-backed Chickadee, Boreal Chickadee, ...
+sp:Baeolophus wollweberi	74900	S	Bridled Titmouse	Baeolophus wollweberi		BRTI	Chickadees and Titmice	Paridae	2		
+sp:Baeolophus inornatus	75000	S	Oak Titmouse	Baeolophus inornatus		OATI	Chickadees and Titmice	Paridae	1		
+sp:Baeolophus ridgwayi	75100	S	Juniper Titmouse	Baeolophus ridgwayi		JUTI	Chickadees and Titmice	Paridae	1		
+sp:Baeolophus bicolor	75200	S	Tufted Titmouse	Baeolophus bicolor		TUTI	Chickadees and Titmice	Paridae	1		
+sp:Baeolophus atricristatus	75300	S	Black-crested Titmouse	Baeolophus atricristatus		BCTI	Chickadees and Titmice	Paridae	2		
+genus:Baeolophus	75350	G	Baeolophus sp.	Baeolophus sp.	titmouse		Chickadees and Titmice	Paridae			Unidentified Baeolophus: Bridled Titmouse, Oak Titmouse, Juniper Titmouse, Tufted Titmouse, Black-crested Titmouse
+sp:Alauda arvensis	75400	S	Eurasian Skylark	Alauda arvensis		EUSK	Larks	Alaudidae	2		
+sp:Eremophila alpestris	75500	S	Horned Lark	Eremophila alpestris		HOLA	Larks	Alaudidae	1		
+sp:Arundinax aedon	75600	S	Thick-billed Warbler	Arundinax aedon		TBWA	Reed Warblers	Acrocephalidae	5		
+sp:Hippolais icterina	75700	S	Icterine Warbler	Hippolais icterina		ICWA	Reed Warblers	Acrocephalidae	5		
+sp:Acrocephalus familiaris	75800	S	Millerbird	Acrocephalus familiaris		MILL	Reed Warblers	Acrocephalidae	3	1	
+sp:Acrocephalus schoenobaenus	75900	S	Sedge Warbler	Acrocephalus schoenobaenus		SEWA	Reed Warblers	Acrocephalidae	5		
+sp:Acrocephalus dumetorum	76000	S	Blyth's Reed Warbler	Acrocephalus dumetorum		BREW	Reed Warblers	Acrocephalidae	5		
+genus:Acrocephalus	76050	G	Acrocephalus sp.	Acrocephalus sp.			Reed Warblers	Acrocephalidae			Unidentified Acrocephalus: Sedge Warbler, Blyth's Reed Warbler
+sp:Helopsaltes certhiola	76100	S	Pallas's Grasshopper Warbler	Helopsaltes certhiola		PGWA	Grassbirds	Locustellidae	5		
+sp:Helopsaltes ochotensis	76200	S	Middendorff's Grasshopper Warbler	Helopsaltes ochotensis		MGRW	Grassbirds	Locustellidae	4		
+genus:Helopsaltes	76250	G	Helopsaltes sp.	Helopsaltes sp.			Grassbirds	Locustellidae			Unidentified Helopsaltes: Pallas's Grasshopper Warbler, Middendorff's Grasshopper Warbler
+sp:Locustella lanceolata	76300	S	Lanceolated Warbler	Locustella lanceolata		LANW	Grassbirds	Locustellidae	4		
+sp:Locustella fluviatilis	76400	S	River Warbler	Locustella fluviatilis		RIWA	Grassbirds	Locustellidae	5		
+genus:Locustella	76450	G	Locustella sp.	Locustella sp.			Grassbirds	Locustellidae			Unidentified Locustella: Lanceolated Warbler, River Warbler
+sp:Riparia riparia	76500	S	Bank Swallow	Riparia riparia		BANS	Swallows	Hirundinidae	1		
+sp:Tachycineta bicolor	76600	S	Tree Swallow	Tachycineta bicolor		TRES	Swallows	Hirundinidae	1		
+sp:Tachycineta cyaneoviridis	76700	S	Bahama Swallow	Tachycineta cyaneoviridis		BAHS	Swallows	Hirundinidae	4		
+sp:Tachycineta thalassina	76800	S	Violet-green Swallow	Tachycineta thalassina		VGSW	Swallows	Hirundinidae	1		
+sp:Tachycineta albilinea	76900	S	Mangrove Swallow	Tachycineta albilinea		MANS	Swallows	Hirundinidae	5		
+genus:Tachycineta	76950	G	Tachycineta sp.	Tachycineta sp.	swallow		Swallows	Hirundinidae			Unidentified Tachycineta: Tree Swallow, Bahama Swallow, Violet-green Swallow, Mangrove Swallow
+sp:Pygochelidon cyanoleuca	77000	S	Blue-and-white Swallow	Pygochelidon cyanoleuca		BAWS	Swallows	Hirundinidae	5		
+sp:Stelgidopteryx serripennis	77100	S	Northern Rough-winged Swallow	Stelgidopteryx serripennis		NRWS	Swallows	Hirundinidae	1		
+sp:Progne tapera	77200	S	Brown-chested Martin	Progne tapera		BCMA	Swallows	Hirundinidae	4		
+sp:Progne subis	77300	S	Purple Martin	Progne subis		PUMA	Swallows	Hirundinidae	1		
+sp:Progne elegans	77400	S	Southern Martin	Progne elegans		SOMA	Swallows	Hirundinidae	5		
+sp:Progne chalybea	77500	S	Gray-breasted Martin	Progne chalybea		GYBM	Swallows	Hirundinidae	5		
+sp:Progne cryptoleuca	77600	S	Cuban Martin	Progne cryptoleuca		CUMA	Swallows	Hirundinidae	5		
+genus:Progne	77650	G	Progne sp.	Progne sp.			Swallows	Hirundinidae			Unidentified Progne: Brown-chested Martin, Purple Martin, Southern Martin, Gray-breasted Martin, Cuban Martin
+sp:Hirundo rustica	77700	S	Barn Swallow	Hirundo rustica		BARS	Swallows	Hirundinidae	1		
+sp:Delichon lagopodum	77800	S	Siberian House-Martin	Delichon lagopodum		SIHM	Swallows	Hirundinidae	4		
+sp:Petrochelidon pyrrhonota	77900	S	Cliff Swallow	Petrochelidon pyrrhonota		CLSW	Swallows	Hirundinidae	1		
+sp:Petrochelidon fulva	78000	S	Cave Swallow	Petrochelidon fulva		CASW	Swallows	Hirundinidae	1		
+genus:Petrochelidon	78050	G	Petrochelidon sp.	Petrochelidon sp.			Swallows	Hirundinidae			Unidentified Petrochelidon: Cliff Swallow, Cave Swallow
+group:swallow	78060	X	swallow sp.	Hirundinidae sp.			Swallows	Hirundinidae			Any swallow or martin
+sp:Psaltriparus minimus	78100	S	Bushtit	Psaltriparus minimus		BUSH	Bushtits	Aegithalidae	1		
+sp:Horornis diphone	78200	S	Japanese Bush Warbler	Horornis diphone		JABW	Bush-Warblers	Cettiidae	2	1	
+sp:Phylloscopus trochilus	78300	S	Willow Warbler	Phylloscopus trochilus		WILW	Leaf Warblers	Phylloscopidae	4		
+sp:Phylloscopus collybita	78400	S	Common Chiffchaff	Phylloscopus collybita		CCHI	Leaf Warblers	Phylloscopidae	4		
+sp:Phylloscopus sibilatrix	78500	S	Wood Warbler	Phylloscopus sibilatrix		WOWA	Leaf Warblers	Phylloscopidae	4		
+sp:Phylloscopus fuscatus	78600	S	Dusky Warbler	Phylloscopus fuscatus		DUWA	Leaf Warblers	Phylloscopidae	4		
+sp:Phylloscopus proregulus	78700	S	Pallas's Leaf Warbler	Phylloscopus proregulus		PLEW	Leaf Warblers	Phylloscopidae	5		
+sp:Phylloscopus inornatus	78800	S	Yellow-browed Warbler	Phylloscopus inornatus		YBWA	Leaf Warblers	Phylloscopidae	4		
+sp:Phylloscopus borealis	78900	S	Arctic Warbler	Phylloscopus borealis		ARWA	Leaf Warblers	Phylloscopidae	2		
+sp:Phylloscopus examinandus	79000	S	Kamchatka Leaf Warbler	Phylloscopus examinandus		KLWA	Leaf Warblers	Phylloscopidae	4		
+genus:Phylloscopus	79050	G	Phylloscopus sp.	Phylloscopus sp.			Leaf Warblers	Phylloscopidae			Unidentified Phylloscopus: Willow Warbler, Common Chiffchaff, Wood Warbler, Dusky Warbler, Pallas's Leaf Warbler, Yellow-browed Warbler, ...
+sp:Pycnonotus cafer	79100	S	Red-vented Bulbul	Pycnonotus cafer		RVBU	Bulbuls	Pycnonotidae	2	1	
+sp:Pycnonotus jocosus	79200	S	Red-whiskered Bulbul	Pycnonotus jocosus		RWBU	Bulbuls	Pycnonotidae	2		
+sp:Curruca curruca	79300	S	Lesser Whitethroat	Curruca curruca		LEWH	Sylviid Warblers	Sylviidae	5		
+sp:Chamaea fasciata	79400	S	Wrentit	Chamaea fasciata		WREN	Sylviid Warblers	Sylviidae	1		
+sp:Zosterops japonicus	79500	S	Warbling White-eye	Zosterops japonicus		WAWE	White-eyes	Zosteropidae	2	1	
+sp:Pterorhinus pectoralis	79600	S	Greater Necklaced Laughingthrush	Pterorhinus pectoralis		GNLA	Laughingthrushes	Leiothrichidae	2	1	
+sp:Garrulax canorus	79700	S	Chinese Hwamei	Garrulax canorus	Hwamei	HWAM	Laughingthrushes	Leiothrichidae	2	1	
+sp:Leiothrix lutea	79800	S	Red-billed Leiothrix	Leiothrix lutea		RBLE	Laughingthrushes	Leiothrichidae	2	1	
+sp:Corthylio calendula	79900	S	Ruby-crowned Kinglet	Corthylio calendula		RCKI	Kinglets	Regulidae	1		
+sp:Regulus satrapa	80000	S	Golden-crowned Kinglet	Regulus satrapa		GCKI	Kinglets	Regulidae	1		
+sp:Bombycilla garrulus	80100	S	Bohemian Waxwing	Bombycilla garrulus		BOWA	Waxwings	Bombycillidae	2		
+sp:Bombycilla cedrorum	80200	S	Cedar Waxwing	Bombycilla cedrorum		CEDW	Waxwings	Bombycillidae	1		
+genus:Bombycilla	80250	G	Bombycilla sp.	Bombycilla sp.			Waxwings	Bombycillidae			Unidentified Bombycilla: Bohemian Waxwing, Cedar Waxwing
+sp:Ptiliogonys cinereus	80300	S	Gray Silky-flycatcher	Ptiliogonys cinereus		GRSF	Silky-flycatchers	Ptiliogonatidae	5		
+sp:Phainopepla nitens	80400	S	Phainopepla	Phainopepla nitens		PHAI	Silky-flycatchers	Ptiliogonatidae	1		
+sp:Moho braccatus	80500	S	Kauai Oo	Moho braccatus		KAOO	Hawaiian Mohos	Mohoidae	6	1	
+sp:Moho apicalis	80600	S	Oahu Oo	Moho apicalis		OAOO	Hawaiian Mohos	Mohoidae	6	1	
+sp:Moho bishopi	80700	S	Bishop's Oo	Moho bishopi		BIOO	Hawaiian Mohos	Mohoidae	6	1	
+sp:Moho nobilis	80800	S	Hawaii Oo	Moho nobilis		HAOO	Hawaiian Mohos	Mohoidae	6	1	
+sp:Chaetoptila angustipluma	80900	S	Kioea	Chaetoptila angustipluma		KIOE	Hawaiian Mohos	Mohoidae	6	1	
+sp:Sitta canadensis	81000	S	Red-breasted Nuthatch	Sitta canadensis		RBNU	Nuthatches	Sittidae	1		
+sp:Sitta carolinensis	81100	S	White-breasted Nuthatch	Sitta carolinensis		WBNU	Nuthatches	Sittidae	1		
+sp:Sitta pygmaea	81200	S	Pygmy Nuthatch	Sitta pygmaea		PYNU	Nuthatches	Sittidae	1		
+sp:Sitta pusilla	81300	S	Brown-headed Nuthatch	Sitta pusilla		BHNU	Nuthatches	Sittidae	1		
+genus:Sitta	81350	G	Sitta sp.	Sitta sp.	nuthatch		Nuthatches	Sittidae			Unidentified Sitta: Red-breasted Nuthatch, White-breasted Nuthatch, Pygmy Nuthatch, Brown-headed Nuthatch
+sp:Certhia americana	81400	S	Brown Creeper	Certhia americana		BRCR	Creepers	Certhiidae	1		
+sp:Polioptila caerulea	81500	S	Blue-gray Gnatcatcher	Polioptila caerulea		BGGN	Gnatcatchers and Gnatwrens	Polioptilidae	1		
+sp:Polioptila melanura	81600	S	Black-tailed Gnatcatcher	Polioptila melanura		BTGN	Gnatcatchers and Gnatwrens	Polioptilidae	1		
+sp:Polioptila californica	81700	S	California Gnatcatcher	Polioptila californica		CAGN	Gnatcatchers and Gnatwrens	Polioptilidae	2		
+sp:Polioptila nigriceps	81800	S	Black-capped Gnatcatcher	Polioptila nigriceps		BCGN	Gnatcatchers and Gnatwrens	Polioptilidae	3		
+genus:Polioptila	81850	G	Polioptila sp.	Polioptila sp.	gnatcatcher		Gnatcatchers and Gnatwrens	Polioptilidae			Unidentified Polioptila: Blue-gray Gnatcatcher, Black-tailed Gnatcatcher, California Gnatcatcher, Black-capped Gnatcatcher
+sp:Salpinctes obsoletus	81900	S	Rock Wren	Salpinctes obsoletus		ROWR	Wrens	Troglodytidae	1		
+sp:Catherpes mexicanus	82000	S	Canyon Wren	Catherpes mexicanus		CANW	Wrens	Troglodytidae	1		
+sp:Thryophilus sinaloa	82100	S	Sinaloa Wren	Thryophilus sinaloa		SIWR	Wrens	Troglodytidae	5		
+sp:Campylorhynchus brunneicapillus	82200	S	Cactus Wren	Campylorhynchus brunneicapillus		CACW	Wrens	Troglodytidae	1		
+sp:Thryomanes bewickii	82300	S	Bewick's Wren	Thryomanes bewickii		BEWR	Wrens	Troglodytidae	1		
+sp:Thryothorus ludovicianus	82400	S	Carolina Wren	Thryothorus ludovicianus		CARW	Wrens	Troglodytidae	1		
+sp:Troglodytes aedon	82500	S	Northern House Wren	Troglodytes aedon		NHWR	Wrens	Troglodytidae	1		
+sp:Troglodytes pacificus	82600	S	Pacific Wren	Troglodytes pacificus		PAWR	Wrens	Troglodytidae	1		
+sp:Troglodytes hiemalis	82700	S	Winter Wren	Troglodytes hiemalis		WIWR	Wrens	Troglodytidae	1		
+genus:Troglodytes	82750	G	Troglodytes sp.	Troglodytes sp.	wren		Wrens	Troglodytidae			Unidentified Troglodytes: Northern House Wren, Pacific Wren, Winter Wren
+sp:Cistothorus stellaris	82800	S	Sedge Wren	Cistothorus stellaris		SEWR	Wrens	Troglodytidae	1		
+sp:Cistothorus palustris	82900	S	Marsh Wren	Cistothorus palustris		MAWR	Wrens	Troglodytidae	1		
+genus:Cistothorus	82950	G	Cistothorus sp.	Cistothorus sp.	wren		Wrens	Troglodytidae			Unidentified Cistothorus: Sedge Wren, Marsh Wren
+group:wren	82960	X	wren sp.	Troglodytidae sp.			Wrens	Troglodytidae			Any wren
+sp:Melanotis caerulescens	83000	S	Blue Mockingbird	Melanotis caerulescens		BLMO	Mockingbirds and Thrashers	Mimidae	5		
+sp:Dumetella carolinensis	83100	S	Gray Catbird	Dumetella carolinensis		GRCA	Mockingbirds and Thrashers	Mimidae	1		
+sp:Toxostoma curvirostre	83200	S	Curve-billed Thrasher	Toxostoma curvirostre		CBTH	Mockingbirds and Thrashers	Mimidae	1		
+sp:Toxostoma rufum	83300	S	Brown Thrasher	Toxostoma rufum		BRTH	Mockingbirds and Thrashers	Mimidae	1		
+sp:Toxostoma longirostre	83400	S	Long-billed Thrasher	Toxostoma longirostre		LBTH	Mockingbirds and Thrashers	Mimidae	2		
+sp:Toxostoma bendirei	83500	S	Bendire's Thrasher	Toxostoma bendirei		BETH	Mockingbirds and Thrashers	Mimidae	2		
+sp:Toxostoma redivivum	83600	S	California Thrasher	Toxostoma redivivum		CATH	Mockingbirds and Thrashers	Mimidae	2		
+sp:Toxostoma lecontei	83700	S	LeConte's Thrasher	Toxostoma lecontei		LCTH	Mockingbirds and Thrashers	Mimidae	2		
+sp:Toxostoma crissale	83800	S	Crissal Thrasher	Toxostoma crissale		CRTH	Mockingbirds and Thrashers	Mimidae	2		
+genus:Toxostoma	83850	G	Toxostoma sp.	Toxostoma sp.	thrasher		Mockingbirds and Thrashers	Mimidae			Unidentified Toxostoma: Curve-billed Thrasher, Brown Thrasher, Long-billed Thrasher, Bendire's Thrasher, California Thrasher, LeConte's Thrasher, ...
+sp:Oreoscoptes montanus	83900	S	Sage Thrasher	Oreoscoptes montanus		SATH	Mockingbirds and Thrashers	Mimidae	1		
+sp:Mimus gundlachii	84000	S	Bahama Mockingbird	Mimus gundlachii		BAMO	Mockingbirds and Thrashers	Mimidae	4		
+sp:Mimus polyglottos	84100	S	Northern Mockingbird	Mimus polyglottos		NOMO	Mockingbirds and Thrashers	Mimidae	1		
+genus:Mimus	84150	G	Mimus sp.	Mimus sp.			Mockingbirds and Thrashers	Mimidae			Unidentified Mimus: Bahama Mockingbird, Northern Mockingbird
+sp:Sturnus vulgaris	84200	S	European Starling	Sturnus vulgaris		EUST	Starlings	Sturnidae	1		
+sp:Acridotheres tristis	84300	S	Common Myna	Acridotheres tristis		COMY	Starlings	Sturnidae	2		
+sp:Acridotheres cristatellus	84400	S	Crested Myna	Acridotheres cristatellus		CRMY	Starlings	Sturnidae	6		Former exotic population 1969-2003
+sp:Cinclus mexicanus	84500	S	American Dipper	Cinclus mexicanus		AMDI	Dippers	Cinclidae	1		
+sp:Sialia sialis	84600	S	Eastern Bluebird	Sialia sialis		EABL	Thrushes	Turdidae	1		
+sp:Sialia mexicana	84700	S	Western Bluebird	Sialia mexicana		WEBL	Thrushes	Turdidae	1		
+sp:Sialia currucoides	84800	S	Mountain Bluebird	Sialia currucoides		MOBL	Thrushes	Turdidae	1		
+genus:Sialia	84850	G	Sialia sp.	Sialia sp.			Thrushes	Turdidae			Unidentified Sialia: Eastern Bluebird, Western Bluebird, Mountain Bluebird
+sp:Myadestes townsendi	84900	S	Townsend's Solitaire	Myadestes townsendi		TOSO	Thrushes	Turdidae	1		
+sp:Myadestes occidentalis	85000	S	Brown-backed Solitaire	Myadestes occidentalis		BBSO	Thrushes	Turdidae	5		
+genus:Myadestes	85050	G	Myadestes sp.	Myadestes sp.			Thrushes	Turdidae			Unidentified Myadestes: Townsend's Solitaire, Brown-backed Solitaire
+sp:Myadestes myadestinus	85100	S	Kamao	Myadestes myadestinus		KAMA	Thrushes	Turdidae	6	1	
+sp:Myadestes woahensis	85200	S	Amaui	Myadestes woahensis		AMAU	Thrushes	Turdidae	6	1	
+sp:Myadestes lanaiensis	85300	S	Olomao	Myadestes lanaiensis		OLOM	Thrushes	Turdidae	6	1	
+sp:Myadestes obscurus	85400	S	Omao	Myadestes obscurus		OMAO	Thrushes	Turdidae	2	1	
+sp:Myadestes palmeri	85500	S	Puaiohi	Myadestes palmeri		PUAI	Thrushes	Turdidae	2	1	
+sp:Catharus aurantiirostris	85600	S	Orange-billed Nightingale-Thrush	Catharus aurantiirostris		OBNT	Thrushes	Turdidae	5		
+sp:Catharus mexicanus	85700	S	Black-headed Nightingale-Thrush	Catharus mexicanus		BHNT	Thrushes	Turdidae	5		
+sp:Catharus fuscescens	85800	S	Veery	Catharus fuscescens		VEER	Thrushes	Turdidae	1		
+sp:Catharus minimus	85900	S	Gray-cheeked Thrush	Catharus minimus		GCTH	Thrushes	Turdidae	1		
+sp:Catharus bicknelli	86000	S	Bicknell's Thrush	Catharus bicknelli		BITH	Thrushes	Turdidae	2		
+sp:Catharus ustulatus	86100	S	Swainson's Thrush	Catharus ustulatus		SWTH	Thrushes	Turdidae	1		
+sp:Catharus guttatus	86200	S	Hermit Thrush	Catharus guttatus		HETH	Thrushes	Turdidae	1		
+genus:Catharus	86250	G	Catharus sp.	Catharus sp.	thrush		Thrushes	Turdidae			Unidentified Catharus: Orange-billed Nightingale-Thrush, Black-headed Nightingale-Thrush, Veery, Gray-cheeked Thrush, Bicknell's Thrush, Swainson's Thrush, ...
+sp:Hylocichla mustelina	86300	S	Wood Thrush	Hylocichla mustelina		WOTH	Thrushes	Turdidae	1		
+sp:Turdus viscivorus	86400	S	Mistle Thrush	Turdus viscivorus		MITH	Thrushes	Turdidae	5		
+sp:Turdus merula	86500	S	Eurasian Blackbird	Turdus merula		EUBB	Thrushes	Turdidae	5		
+sp:Turdus obscurus	86600	S	Eyebrowed Thrush	Turdus obscurus		EYTH	Thrushes	Turdidae	3		
+sp:Turdus eunomus	86700	S	Dusky Thrush	Turdus eunomus		DUTH	Thrushes	Turdidae	4		
+sp:Turdus naumanni	86800	S	Naumann's Thrush	Turdus naumanni		NATH	Thrushes	Turdidae	5		
+sp:Turdus pilaris	86900	S	Fieldfare	Turdus pilaris		FIEL	Thrushes	Turdidae	4		
+sp:Turdus iliacus	87000	S	Redwing	Turdus iliacus		REDW	Thrushes	Turdidae	4		
+sp:Turdus philomelos	87100	S	Song Thrush	Turdus philomelos		SOTH	Thrushes	Turdidae	5		
+sp:Turdus grayi	87200	S	Clay-colored Thrush	Turdus grayi		CCTH	Thrushes	Turdidae	2		
+sp:Turdus assimilis	87300	S	White-throated Thrush	Turdus assimilis		WTTH	Thrushes	Turdidae	4		
+sp:Turdus rufopalliatus	87400	S	Rufous-backed Robin	Turdus rufopalliatus		RBRO	Thrushes	Turdidae	3		
+sp:Turdus migratorius	87500	S	American Robin	Turdus migratorius		AMRO	Thrushes	Turdidae	1		
+sp:Turdus plumbeus	87600	S	Red-legged Thrush	Turdus plumbeus		RLTH	Thrushes	Turdidae	5		
+genus:Turdus	87650	G	Turdus sp.	Turdus sp.			Thrushes	Turdidae			Unidentified Turdus: Mistle Thrush, Eurasian Blackbird, Eyebrowed Thrush, Dusky Thrush, Naumann's Thrush, Fieldfare, ...
+sp:Ixoreus naevius	87700	S	Varied Thrush	Ixoreus naevius		VATH	Thrushes	Turdidae	1		
+sp:Ridgwayia pinicola	87800	S	Aztec Thrush	Ridgwayia pinicola		AZTH	Thrushes	Turdidae	4		
+group:thrush	87860	X	thrush sp.	Turdidae sp.			Thrushes	Turdidae			Any thrush
+sp:Muscicapa griseisticta	87900	S	Gray-streaked Flycatcher	Muscicapa griseisticta		GSFL	Old World Flycatchers	Muscicapidae	4		
+sp:Muscicapa dauurica	88000	S	Asian Brown Flycatcher	Muscicapa dauurica		ABFL	Old World Flycatchers	Muscicapidae	4		
+sp:Muscicapa striata	88100	S	Spotted Flycatcher	Muscicapa striata		SPFL	Old World Flycatchers	Muscicapidae	5		
+sp:Muscicapa sibirica	88200	S	Dark-sided Flycatcher	Muscicapa sibirica		DSFL	Old World Flycatchers	Muscicapidae	4		
+genus:Muscicapa	88250	G	Muscicapa sp.	Muscicapa sp.			Old World Flycatchers	Muscicapidae			Unidentified Muscicapa: Gray-streaked Flycatcher, Asian Brown Flycatcher, Spotted Flycatcher, Dark-sided Flycatcher
+sp:Copsychus malabaricus	88300	S	White-rumped Shama	Copsychus malabaricus		WRSH	Old World Flycatchers	Muscicapidae	2	1	
+sp:Erithacus rubecula	88400	S	European Robin	Erithacus rubecula		EURO	Old World Flycatchers	Muscicapidae	5		
+sp:Larvivora cyane	88500	S	Siberian Blue Robin	Larvivora cyane		SBRO	Old World Flycatchers	Muscicapidae	5		
+sp:Larvivora sibilans	88600	S	Rufous-tailed Robin	Larvivora sibilans		RTRO	Old World Flycatchers	Muscicapidae	4		
+genus:Larvivora	88650	G	Larvivora sp.	Larvivora sp.			Old World Flycatchers	Muscicapidae			Unidentified Larvivora: Siberian Blue Robin, Rufous-tailed Robin
+sp:Luscinia svecica	88700	S	Bluethroat	Luscinia svecica		BLUE	Old World Flycatchers	Muscicapidae	2		
+sp:Calliope calliope	88800	S	Siberian Rubythroat	Calliope calliope		SIRU	Old World Flycatchers	Muscicapidae	3		
+sp:Tarsiger cyanurus	88900	S	Red-flanked Bluetail	Tarsiger cyanurus		RFBL	Old World Flycatchers	Muscicapidae	4		
+sp:Ficedula narcissina	89000	S	Narcissus Flycatcher	Ficedula narcissina		NAFL	Old World Flycatchers	Muscicapidae	5		
+sp:Ficedula mugimaki	89100	S	Mugimaki Flycatcher	Ficedula mugimaki		MUFL	Old World Flycatchers	Muscicapidae	5		
+sp:Ficedula albicilla	89200	S	Taiga Flycatcher	Ficedula albicilla		TAFL	Old World Flycatchers	Muscicapidae	4		
+genus:Ficedula	89250	G	Ficedula sp.	Ficedula sp.			Old World Flycatchers	Muscicapidae			Unidentified Ficedula: Narcissus Flycatcher, Mugimaki Flycatcher, Taiga Flycatcher
+sp:Phoenicurus phoenicurus	89300	S	Common Redstart	Phoenicurus phoenicurus		CRET	Old World Flycatchers	Muscicapidae	5		
+sp:Monticola saxatilis	89400	S	Rufous-tailed Rock-Thrush	Monticola saxatilis		RTRT	Old World Flycatchers	Muscicapidae	5		
+sp:Monticola solitarius	89500	S	Blue Rock-Thrush	Monticola solitarius		BLRT	Old World Flycatchers	Muscicapidae	5		
+genus:Monticola	89550	G	Monticola sp.	Monticola sp.			Old World Flycatchers	Muscicapidae			Unidentified Monticola: Rufous-tailed Rock-Thrush, Blue Rock-Thrush
+sp:Saxicola maurus	89600	S	Siberian Stonechat	Saxicola maurus		SIST	Old World Flycatchers	Muscicapidae	4		
+sp:Oenanthe oenanthe	89700	S	Northern Wheatear	Oenanthe oenanthe		NOWH	Old World Flycatchers	Muscicapidae	2		
+sp:Oenanthe pleschanka	89800	S	Pied Wheatear	Oenanthe pleschanka		PIWH	Old World Flycatchers	Muscicapidae	5		
+genus:Oenanthe	89850	G	Oenanthe sp.	Oenanthe sp.			Old World Flycatchers	Muscicapidae			Unidentified Oenanthe: Northern Wheatear, Pied Wheatear
+sp:Peucedramus taeniatus	89900	S	Olive Warbler	Peucedramus taeniatus		OLWA	Olive Warblers	Peucedramidae	2		
+sp:Euodice cantans	90000	S	African Silverbill	Euodice cantans		AFSI	Waxbills	Estrildidae	2	1	
+sp:Padda oryzivora	90100	S	Java Sparrow	Padda oryzivora		JASP	Waxbills	Estrildidae	2	1	
+sp:Lonchura punctulata	90200	S	Scaly-breasted Munia	Lonchura punctulata		SBMU	Waxbills	Estrildidae	2		
+sp:Lonchura malacca	90300	S	Tricolored Munia	Lonchura malacca		TRMU	Waxbills	Estrildidae	4		
+genus:Lonchura	90350	G	Lonchura sp.	Lonchura sp.			Waxbills	Estrildidae			Unidentified Lonchura: Scaly-breasted Munia, Tricolored Munia
+sp:Lonchura atricapilla	90400	S	Chestnut Munia	Lonchura atricapilla		CHMU	Waxbills	Estrildidae	2	1	
+sp:Amandava amandava	90500	S	Red Avadavat	Amandava amandava		REAV	Waxbills	Estrildidae	2	1	
+sp:Glaucestrilda caerulescens	90600	S	Lavender Waxbill	Glaucestrilda caerulescens		LAVW	Waxbills	Estrildidae	2	1	
+sp:Estrilda astrild	90700	S	Common Waxbill	Estrilda astrild		COMW	Waxbills	Estrildidae	2	1	
+sp:Prunella montanella	90800	S	Siberian Accentor	Prunella montanella		SIAC	Accentors	Prunellidae	4		
+sp:Passer domesticus	90900	S	House Sparrow	Passer domesticus		HOSP	Old World Sparrows	Passeridae	1		
+sp:Passer montanus	91000	S	Eurasian Tree Sparrow	Passer montanus		ETSP	Old World Sparrows	Passeridae	2		
+genus:Passer	91050	G	Passer sp.	Passer sp.			Old World Sparrows	Passeridae			Unidentified Passer: House Sparrow, Eurasian Tree Sparrow
+sp:Motacilla tschutschensis	91100	S	Eastern Yellow Wagtail	Motacilla tschutschensis		EYWA	Wagtails and Pipits	Motacillidae	2		
+sp:Motacilla citreola	91200	S	Citrine Wagtail	Motacilla citreola		CIWA	Wagtails and Pipits	Motacillidae	5		
+sp:Motacilla cinerea	91300	S	Gray Wagtail	Motacilla cinerea		GRAW	Wagtails and Pipits	Motacillidae	4		
+sp:Motacilla alba	91400	S	White Wagtail	Motacilla alba		WHWA	Wagtails and Pipits	Motacillidae	3		
+genus:Motacilla	91450	G	Motacilla sp.	Motacilla sp.			Wagtails and Pipits	Motacillidae			Unidentified Motacilla: Eastern Yellow Wagtail, Citrine Wagtail, Gray Wagtail, White Wagtail
+sp:Anthus trivialis	91500	S	Tree Pipit	Anthus trivialis		TRPI	Wagtails and Pipits	Motacillidae	4		
+sp:Anthus hodgsoni	91600	S	Olive-backed Pipit	Anthus hodgsoni		OBPI	Wagtails and Pipits	Motacillidae	3		
+sp:Anthus gustavi	91700	S	Pechora Pipit	Anthus gustavi		PEPI	Wagtails and Pipits	Motacillidae	4		
+sp:Anthus cervinus	91800	S	Red-throated Pipit	Anthus cervinus		RTPI	Wagtails and Pipits	Motacillidae	3		
+sp:Anthus japonicus	91900	S	Siberian Pipit	Anthus japonicus		SIPI	Wagtails and Pipits	Motacillidae	3		
+sp:Anthus rubescens	92000	S	American Pipit	Anthus rubescens		AMPI	Wagtails and Pipits	Motacillidae	1		
+sp:Anthus spragueii	92100	S	Sprague's Pipit	Anthus spragueii		SPPI	Wagtails and Pipits	Motacillidae	2		
+genus:Anthus	92150	G	Anthus sp.	Anthus sp.	pipit		Wagtails and Pipits	Motacillidae			Unidentified Anthus: Tree Pipit, Olive-backed Pipit, Pechora Pipit, Red-throated Pipit, Siberian Pipit, American Pipit, ...
+sp:Fringilla coelebs	92200	S	Common Chaffinch	Fringilla coelebs		CCHA	Fringilline and Cardueline Finches and Allies	Fringillidae	4		
+sp:Fringilla montifringilla	92300	S	Brambling	Fringilla montifringilla		BRAM	Fringilline and Cardueline Finches and Allies	Fringillidae	3		
+genus:Fringilla	92350	G	Fringilla sp.	Fringilla sp.			Fringilline and Cardueline Finches and Allies	Fringillidae			Unidentified Fringilla: Common Chaffinch, Brambling
+sp:Coccothraustes vespertinus	92400	S	Evening Grosbeak	Coccothraustes vespertinus		EVGR	Fringilline and Cardueline Finches and Allies	Fringillidae	1		
+sp:Coccothraustes coccothraustes	92500	S	Hawfinch	Coccothraustes coccothraustes		HAWF	Fringilline and Cardueline Finches and Allies	Fringillidae	4		
+genus:Coccothraustes	92550	G	Coccothraustes sp.	Coccothraustes sp.			Fringilline and Cardueline Finches and Allies	Fringillidae			Unidentified Coccothraustes: Evening Grosbeak, Hawfinch
+sp:Carpodacus erythrinus	92600	S	Common Rosefinch	Carpodacus erythrinus		CORO	Fringilline and Cardueline Finches and Allies	Fringillidae	4		
+sp:Carpodacus roseus	92700	S	Pallas's Rosefinch	Carpodacus roseus		PARO	Fringilline and Cardueline Finches and Allies	Fringillidae	5		
+genus:Carpodacus	92750	G	Carpodacus sp.	Carpodacus sp.			Fringilline and Cardueline Finches and Allies	Fringillidae			Unidentified Carpodacus: Common Rosefinch, Pallas's Rosefinch
+sp:Melamprosops phaeosoma	92800	S	Poo-uli	Melamprosops phaeosoma		POUL	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Oreomystis bairdi	92900	S	Akikiki	Oreomystis bairdi		AKIK	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Paroreomyza maculata	93000	S	Oahu Alauahio	Paroreomyza maculata		OAAL	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Paroreomyza flammea	93100	S	Kakawahie	Paroreomyza flammea		KAKA	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Paroreomyza montana	93200	S	Maui Alauahio	Paroreomyza montana		MAAL	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Loxioides bailleui	93300	S	Palila	Loxioides bailleui		PALI	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Telespiza cantans	93400	S	Laysan Finch	Telespiza cantans		LAFI	Fringilline and Cardueline Finches and Allies	Fringillidae	3	1	
+sp:Telespiza ultima	93500	S	Nihoa Finch	Telespiza ultima		NIFI	Fringilline and Cardueline Finches and Allies	Fringillidae	3	1	
+sp:Chloridops kona	93600	S	Kona Grosbeak	Chloridops kona		KOGR	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Rhodacanthis flaviceps	93700	S	Lesser Koa-Finch	Rhodacanthis flaviceps		LEKF	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Rhodacanthis palmeri	93800	S	Greater Koa-Finch	Rhodacanthis palmeri		GRKF	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Ciridops anna	93900	S	Ula-ai-hawane	Ciridops anna		UAIH	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Palmeria dolei	94000	S	Akohekohe	Palmeria dolei		AKOH	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Himatione fraithii	94100	S	Laysan Honeycreeper	Himatione fraithii		LAYH	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Himatione sanguinea	94200	S	Apapane	Himatione sanguinea		APAP	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Drepanis coccinea	94300	S	Iiwi	Drepanis coccinea		IIWI	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Drepanis pacifica	94400	S	Hawaii Mamo	Drepanis pacifica		HAMA	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Drepanis funerea	94500	S	Black Mamo	Drepanis funerea		BLMA	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Psittirostra psittacea	94600	S	Ou	Psittirostra psittacea		OU	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Dysmorodrepanis munroi	94700	S	Lanai Hookbill	Dysmorodrepanis munroi		LANH	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Pseudonestor xanthophrys	94800	S	Maui Parrotbill	Pseudonestor xanthophrys		MAPA	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Hemignathus hanapepe	94900	S	Kauai Nukupuu	Hemignathus hanapepe		KANU	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Hemignathus lucidus	95000	S	Oahu Nukupuu	Hemignathus lucidus		OANU	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Hemignathus affinis	95100	S	Maui Nukupuu	Hemignathus affinis		MANU	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Hemignathus wilsoni	95200	S	Akiapolaau	Hemignathus wilsoni		AKIA	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Akialoa obscura	95300	S	Lesser Akialoa	Akialoa obscura		LEAK	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Akialoa stejnegeri	95400	S	Kauai Akialoa	Akialoa stejnegeri		KAAK	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Akialoa ellisiana	95500	S	Oahu Akialoa	Akialoa ellisiana		OAKI	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Akialoa lanaiensis	95600	S	Maui-nui Akialoa	Akialoa lanaiensis		MNAK	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Magumma parva	95700	S	Anianiau	Magumma parva		ANIA	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Chlorodrepanis virens	95800	S	Hawaii Amakihi	Chlorodrepanis virens		HAAM	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Chlorodrepanis flava	95900	S	Oahu Amakihi	Chlorodrepanis flava		OAAM	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Chlorodrepanis stejnegeri	96000	S	Kauai Amakihi	Chlorodrepanis stejnegeri		KAAM	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Viridonia sagittirostris	96100	S	Greater Amakihi	Viridonia sagittirostris		GRAM	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Loxops mana	96200	S	Hawaii Creeper	Loxops mana		HCRE	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Loxops caeruleirostris	96300	S	Akekee	Loxops caeruleirostris		AKEK	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Loxops wolstenholmei	96400	S	Oahu Akepa	Loxops wolstenholmei		OAKE	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Loxops ochraceus	96500	S	Maui Akepa	Loxops ochraceus		MAAK	Fringilline and Cardueline Finches and Allies	Fringillidae	6	1	
+sp:Loxops coccineus	96600	S	Hawaii Akepa	Loxops coccineus		HAAK	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Pinicola enucleator	96700	S	Pine Grosbeak	Pinicola enucleator		PIGR	Fringilline and Cardueline Finches and Allies	Fringillidae	1		
+sp:Pyrrhula pyrrhula	96800	S	Eurasian Bullfinch	Pyrrhula pyrrhula		EUBU	Fringilline and Cardueline Finches and Allies	Fringillidae	4		
+sp:Leucosticte arctoa	96900	S	Asian Rosy-Finch	Leucosticte arctoa		ASRF	Fringilline and Cardueline Finches and Allies	Fringillidae	5		
+sp:Leucosticte tephrocotis	97000	S	Gray-crowned Rosy-Finch	Leucosticte tephrocotis		GCRF	Fringilline and Cardueline Finches and Allies	Fringillidae	1		
+sp:Leucosticte atrata	97100	S	Black Rosy-Finch	Leucosticte atrata		BLRF	Fringilline and Cardueline Finches and Allies	Fringillidae	2		
+sp:Leucosticte australis	97200	S	Brown-capped Rosy-Finch	Leucosticte australis		BCRF	Fringilline and Cardueline Finches and Allies	Fringillidae	2		
+genus:Leucosticte	97250	G	Leucosticte sp.	Leucosticte sp.	rosy-finch		Fringilline and Cardueline Finches and Allies	Fringillidae			Unidentified Leucosticte: Asian Rosy-Finch, Gray-crowned Rosy-Finch, Black Rosy-Finch, Brown-capped Rosy-Finch
+sp:Haemorhous mexicanus	97300	S	House Finch	Haemorhous mexicanus		HOFI	Fringilline and Cardueline Finches and Allies	Fringillidae	1		
+sp:Haemorhous purpureus	97400	S	Purple Finch	Haemorhous purpureus		PUFI	Fringilline and Cardueline Finches and Allies	Fringillidae	1		
+sp:Haemorhous cassinii	97500	S	Cassin's Finch	Haemorhous cassinii		CAFI	Fringilline and Cardueline Finches and Allies	Fringillidae	1		
+genus:Haemorhous	97550	G	Haemorhous sp.	Haemorhous sp.	finch		Fringilline and Cardueline Finches and Allies	Fringillidae			Unidentified Haemorhous: House Finch, Purple Finch, Cassin's Finch
+sp:Chloris sinica	97600	S	Oriental Greenfinch	Chloris sinica		ORGR	Fringilline and Cardueline Finches and Allies	Fringillidae	4		
+sp:Crithagra mozambica	97700	S	Yellow-fronted Canary	Crithagra mozambica		YFCA	Fringilline and Cardueline Finches and Allies	Fringillidae	2	1	
+sp:Acanthis flammea	97800	S	Redpoll	Acanthis flammea		REDP	Fringilline and Cardueline Finches and Allies	Fringillidae	1		
+sp:Loxia curvirostra	97900	S	Red Crossbill	Loxia curvirostra		RECR	Fringilline and Cardueline Finches and Allies	Fringillidae	1		
+sp:Loxia sinesciuris	98000	S	Cassia Crossbill	Loxia sinesciuris		CACR	Fringilline and Cardueline Finches and Allies	Fringillidae	2		
+sp:Loxia leucoptera	98100	S	White-winged Crossbill	Loxia leucoptera		WWCR	Fringilline and Cardueline Finches and Allies	Fringillidae	2		
+genus:Loxia	98150	G	Loxia sp.	Loxia sp.	crossbill		Fringilline and Cardueline Finches and Allies	Fringillidae			Unidentified Loxia: Red Crossbill, Cassia Crossbill, White-winged Crossbill
+sp:Carduelis carduelis	98200	S	European Goldfinch	Carduelis carduelis		EGOL	Fringilline and Cardueline Finches and Allies	Fringillidae	2		
+sp:Spinus spinus	98300	S	Eurasian Siskin	Spinus spinus		EUSI	Fringilline and Cardueline Finches and Allies	Fringillidae	5		
+sp:Spinus pinus	98400	S	Pine Siskin	Spinus pinus		PISI	Fringilline and Cardueline Finches and Allies	Fringillidae	1		
+sp:Spinus psaltria	98500	S	Lesser Goldfinch	Spinus psaltria		LEGO	Fringilline and Cardueline Finches and Allies	Fringillidae	1		
+sp:Spinus lawrencei	98600	S	Lawrence's Goldfinch	Spinus lawrencei		LAGO	Fringilline and Cardueline Finches and Allies	Fringillidae	2		
+sp:Spinus tristis	98700	S	American Goldfinch	Spinus tristis		AGOL	Fringilline and Cardueline Finches and Allies	Fringillidae	1		
+genus:Spinus	98750	G	Spinus sp.	Spinus sp.	goldfinch/siskin		Fringilline and Cardueline Finches and Allies	Fringillidae			Unidentified Spinus: Eurasian Siskin, Pine Siskin, Lesser Goldfinch, Lawrence's Goldfinch, American Goldfinch
+sp:Serinus canaria	98800	S	Island Canary	Serinus canaria		ISCA	Fringilline and Cardueline Finches and Allies	Fringillidae	3	1	
+group:finch	98860	X	finch sp.	Fringillidae sp.			Fringilline and Cardueline Finches and Allies	Fringillidae			Any finch
+sp:Calcarius lapponicus	98900	S	Lapland Longspur	Calcarius lapponicus		LALO	Longspurs and Snow Buntings	Calcariidae	1		
+sp:Calcarius ornatus	99000	S	Chestnut-collared Longspur	Calcarius ornatus		CCLO	Longspurs and Snow Buntings	Calcariidae	1		
+sp:Calcarius pictus	99100	S	Smith's Longspur	Calcarius pictus		SMLO	Longspurs and Snow Buntings	Calcariidae	2		
+genus:Calcarius	99150	G	Calcarius sp.	Calcarius sp.	longspur		Longspurs and Snow Buntings	Calcariidae			Unidentified Calcarius: Lapland Longspur, Chestnut-collared Longspur, Smith's Longspur
+sp:Rhynchophanes mccownii	99200	S	Thick-billed Longspur	Rhynchophanes mccownii	McCown's Longspur	TBLO	Longspurs and Snow Buntings	Calcariidae	2		
+sp:Plectrophenax nivalis	99300	S	Snow Bunting	Plectrophenax nivalis		SNBU	Longspurs and Snow Buntings	Calcariidae	1		
+sp:Plectrophenax hyperboreus	99400	S	McKay's Bunting	Plectrophenax hyperboreus		MKBU	Longspurs and Snow Buntings	Calcariidae	3		
+genus:Plectrophenax	99450	G	Plectrophenax sp.	Plectrophenax sp.			Longspurs and Snow Buntings	Calcariidae			Unidentified Plectrophenax: Snow Bunting, McKay's Bunting
+sp:Emberiza leucocephalos	99500	S	Pine Bunting	Emberiza leucocephalos		PIBU	Emberizids	Emberizidae	5		
+sp:Emberiza chrysophrys	99600	S	Yellow-browed Bunting	Emberiza chrysophrys		YBWB	Emberizids	Emberizidae	5		
+sp:Emberiza pusilla	99700	S	Little Bunting	Emberiza pusilla		LIBU	Emberizids	Emberizidae	4		
+sp:Emberiza rustica	99800	S	Rustic Bunting	Emberiza rustica		RUBU	Emberizids	Emberizidae	3		
+sp:Emberiza elegans	99900	S	Yellow-throated Bunting	Emberiza elegans		YTBU	Emberizids	Emberizidae	5		
+sp:Emberiza aureola	100000	S	Yellow-breasted Bunting	Emberiza aureola		YBSB	Emberizids	Emberizidae	4		
+sp:Emberiza variabilis	100100	S	Gray Bunting	Emberiza variabilis		GRBU	Emberizids	Emberizidae	5		
+sp:Emberiza pallasi	100200	S	Pallas's Bunting	Emberiza pallasi		PALB	Emberizids	Emberizidae	4		
+sp:Emberiza schoeniclus	100300	S	Reed Bunting	Emberiza schoeniclus		REBU	Emberizids	Emberizidae	4		
+genus:Emberiza	100350	G	Emberiza sp.	Emberiza sp.			Emberizids	Emberizidae			Unidentified Emberiza: Pine Bunting, Yellow-browed Bunting, Little Bunting, Rustic Bunting, Yellow-throated Bunting, Yellow-breasted Bunting, ...
+sp:Peucaea carpalis	100400	S	Rufous-winged Sparrow	Peucaea carpalis		RWSP	Towhees and Sparrows	Passerellidae	2		
+sp:Peucaea botterii	100500	S	Botteri's Sparrow	Peucaea botterii		BOSP	Towhees and Sparrows	Passerellidae	2		
+sp:Peucaea cassinii	100600	S	Cassin's Sparrow	Peucaea cassinii		CASP	Towhees and Sparrows	Passerellidae	1		
+sp:Peucaea aestivalis	100700	S	Bachman's Sparrow	Peucaea aestivalis		BACS	Towhees and Sparrows	Passerellidae	1		
+genus:Peucaea	100750	G	Peucaea sp.	Peucaea sp.	sparrow		Towhees and Sparrows	Passerellidae			Unidentified Peucaea: Rufous-winged Sparrow, Botteri's Sparrow, Cassin's Sparrow, Bachman's Sparrow
+sp:Ammodramus savannarum	100800	S	Grasshopper Sparrow	Ammodramus savannarum		GRSP	Towhees and Sparrows	Passerellidae	1		
+sp:Arremonops rufivirgatus	100900	S	Olive Sparrow	Arremonops rufivirgatus		OLSP	Towhees and Sparrows	Passerellidae	2		
+sp:Amphispizopsis quinquestriata	101000	S	Five-striped Sparrow	Amphispizopsis quinquestriata		FSSP	Towhees and Sparrows	Passerellidae	2		
+sp:Amphispiza bilineata	101100	S	Black-throated Sparrow	Amphispiza bilineata		BTSP	Towhees and Sparrows	Passerellidae	1		
+sp:Chondestes grammacus	101200	S	Lark Sparrow	Chondestes grammacus		LASP	Towhees and Sparrows	Passerellidae	1		
+sp:Calamospiza melanocorys	101300	S	Lark Bunting	Calamospiza melanocorys		LARB	Towhees and Sparrows	Passerellidae	1		
+sp:Spizella passerina	101400	S	Chipping Sparrow	Spizella passerina		CHSP	Towhees and Sparrows	Passerellidae	1		
+sp:Spizella pallida	101500	S	Clay-colored Sparrow	Spizella pallida		CCSP	Towhees and Sparrows	Passerellidae	1		
+sp:Spizella atrogularis	101600	S	Black-chinned Sparrow	Spizella atrogularis		BCSP	Towhees and Sparrows	Passerellidae	1		
+sp:Spizella pusilla	101700	S	Field Sparrow	Spizella pusilla		FISP	Towhees and Sparrows	Passerellidae	1		
+sp:Spizella breweri	101800	S	Brewer's Sparrow	Spizella breweri		BRSP	Towhees and Sparrows	Passerellidae	1		
+sp:Spizella wortheni	101900	S	Worthen's Sparrow	Spizella wortheni		WOSP	Towhees and Sparrows	Passerellidae	5		
+genus:Spizella	101950	G	Spizella sp.	Spizella sp.	sparrow		Towhees and Sparrows	Passerellidae			Unidentified Spizella: Chipping Sparrow, Clay-colored Sparrow, Black-chinned Sparrow, Field Sparrow, Brewer's Sparrow, Worthen's Sparrow
+sp:Passerella iliaca	102000	S	Fox Sparrow	Passerella iliaca		FOSP	Towhees and Sparrows	Passerellidae	1		
+sp:Spizelloides arborea	102100	S	American Tree Sparrow	Spizelloides arborea		ATSP	Towhees and Sparrows	Passerellidae	1		
+sp:Junco hyemalis	102200	S	Dark-eyed Junco	Junco hyemalis		DEJU	Towhees and Sparrows	Passerellidae	1		
+sp:Junco phaeonotus	102300	S	Yellow-eyed Junco	Junco phaeonotus		YEJU	Towhees and Sparrows	Passerellidae	2		
+genus:Junco	102350	G	Junco sp.	Junco sp.	junco		Towhees and Sparrows	Passerellidae			Unidentified Junco: Dark-eyed Junco, Yellow-eyed Junco
+sp:Zonotrichia leucophrys	102400	S	White-crowned Sparrow	Zonotrichia leucophrys		WCSP	Towhees and Sparrows	Passerellidae	1		
+sp:Zonotrichia atricapilla	102500	S	Golden-crowned Sparrow	Zonotrichia atricapilla		GCSP	Towhees and Sparrows	Passerellidae	1		
+sp:Zonotrichia querula	102600	S	Harris's Sparrow	Zonotrichia querula		HASP	Towhees and Sparrows	Passerellidae	1		
+sp:Zonotrichia albicollis	102700	S	White-throated Sparrow	Zonotrichia albicollis		WTSP	Towhees and Sparrows	Passerellidae	1		
+genus:Zonotrichia	102750	G	Zonotrichia sp.	Zonotrichia sp.	sparrow		Towhees and Sparrows	Passerellidae			Unidentified Zonotrichia: White-crowned Sparrow, Golden-crowned Sparrow, Harris's Sparrow, White-throated Sparrow
+sp:Artemisiospiza belli	102800	S	Bell's Sparrow	Artemisiospiza belli	Sage Sparrow	BESP	Towhees and Sparrows	Passerellidae	1		
+sp:Artemisiospiza nevadensis	102900	S	Sagebrush Sparrow	Artemisiospiza nevadensis	Sage Sparrow	SABS	Towhees and Sparrows	Passerellidae	1		
+genus:Artemisiospiza	102950	G	Artemisiospiza sp.	Artemisiospiza sp.	sparrow		Towhees and Sparrows	Passerellidae			Unidentified Artemisiospiza: Bell's Sparrow, Sagebrush Sparrow
+sp:Pooecetes gramineus	103000	S	Vesper Sparrow	Pooecetes gramineus		VESP	Towhees and Sparrows	Passerellidae	1		
+sp:Ammospiza leconteii	103100	S	LeConte's Sparrow	Ammospiza leconteii		LCSP	Towhees and Sparrows	Passerellidae	1		
+sp:Ammospiza maritima	103200	S	Seaside Sparrow	Ammospiza maritima		SESP	Towhees and Sparrows	Passerellidae	1		
+sp:Ammospiza nelsoni	103300	S	Nelson's Sparrow	Ammospiza nelsoni	Sharp-tailed Sparrow	NESP	Towhees and Sparrows	Passerellidae	1		
+sp:Ammospiza caudacuta	103400	S	Saltmarsh Sparrow	Ammospiza caudacuta	Sharp-tailed Sparrow	SALS	Towhees and Sparrows	Passerellidae	1		
+genus:Ammospiza	103450	G	Ammospiza sp.	Ammospiza sp.	sparrow		Towhees and Sparrows	Passerellidae			Unidentified Ammospiza: LeConte's Sparrow, Seaside Sparrow, Nelson's Sparrow, Saltmarsh Sparrow
+sp:Centronyx bairdii	103500	S	Baird's Sparrow	Centronyx bairdii		BAIS	Towhees and Sparrows	Passerellidae	2		
+sp:Centronyx henslowii	103600	S	Henslow's Sparrow	Centronyx henslowii		HESP	Towhees and Sparrows	Passerellidae	2		
+genus:Centronyx	103650	G	Centronyx sp.	Centronyx sp.			Towhees and Sparrows	Passerellidae			Unidentified Centronyx: Baird's Sparrow, Henslow's Sparrow
+sp:Passerculus sandwichensis	103700	S	Savannah Sparrow	Passerculus sandwichensis		SAVS	Towhees and Sparrows	Passerellidae	1		
+sp:Melospiza melodia	103800	S	Song Sparrow	Melospiza melodia		SOSP	Towhees and Sparrows	Passerellidae	1		
+sp:Melospiza lincolnii	103900	S	Lincoln's Sparrow	Melospiza lincolnii		LISP	Towhees and Sparrows	Passerellidae	1		
+sp:Melospiza georgiana	104000	S	Swamp Sparrow	Melospiza georgiana		SWSP	Towhees and Sparrows	Passerellidae	1		
+genus:Melospiza	104050	G	Melospiza sp.	Melospiza sp.	sparrow		Towhees and Sparrows	Passerellidae			Unidentified Melospiza: Song Sparrow, Lincoln's Sparrow, Swamp Sparrow
+sp:Melozone fusca	104100	S	Canyon Towhee	Melozone fusca		CANT	Towhees and Sparrows	Passerellidae	1		
+sp:Melozone aberti	104200	S	Abert's Towhee	Melozone aberti		ABTO	Towhees and Sparrows	Passerellidae	1		
+sp:Melozone crissalis	104300	S	California Towhee	Melozone crissalis		CALT	Towhees and Sparrows	Passerellidae	1		
+genus:Melozone	104350	G	Melozone sp.	Melozone sp.	towhee		Towhees and Sparrows	Passerellidae			Unidentified Melozone: Canyon Towhee, Abert's Towhee, California Towhee
+sp:Aimophila ruficeps	104400	S	Rufous-crowned Sparrow	Aimophila ruficeps		RCSP	Towhees and Sparrows	Passerellidae	1		
+sp:Pipilo chlorurus	104500	S	Green-tailed Towhee	Pipilo chlorurus		GTTO	Towhees and Sparrows	Passerellidae	1		
+sp:Pipilo maculatus	104600	S	Spotted Towhee	Pipilo maculatus	Rufous-sided Towhee	SPTO	Towhees and Sparrows	Passerellidae	1		
+sp:Pipilo erythrophthalmus	104700	S	Eastern Towhee	Pipilo erythrophthalmus	Rufous-sided Towhee	EATO	Towhees and Sparrows	Passerellidae	1		
+genus:Pipilo	104750	G	Pipilo sp.	Pipilo sp.	towhee		Towhees and Sparrows	Passerellidae			Unidentified Pipilo: Green-tailed Towhee, Spotted Towhee, Eastern Towhee
+group:sparrow	104760	X	sparrow sp.	Passerellidae sp.			Towhees and Sparrows	Passerellidae			Any New World sparrow
+sp:Spindalis zena	104800	S	Western Spindalis	Spindalis zena		WESP	Spindalises	Spindalidae	3		
+sp:Icteria virens	104900	S	Yellow-breasted Chat	Icteria virens		YBCH	Yellow-breasted Chats	Icteriidae	1		
+sp:Xanthocephalus xanthocephalus	105000	S	Yellow-headed Blackbird	Xanthocephalus xanthocephalus		YHBL	Blackbirds	Icteridae	1		
+sp:Dolichonyx oryzivorus	105100	S	Bobolink	Dolichonyx oryzivorus		BOBO	Blackbirds	Icteridae	1		
+sp:Sturnella lilianae	105200	S	Chihuahuan Meadowlark	Sturnella lilianae		CHME	Blackbirds	Icteridae	1		
+sp:Sturnella magna	105300	S	Eastern Meadowlark	Sturnella magna		EAME	Blackbirds	Icteridae	1		
+sp:Sturnella neglecta	105400	S	Western Meadowlark	Sturnella neglecta		WEME	Blackbirds	Icteridae	1		
+genus:Sturnella	105450	G	Sturnella sp.	Sturnella sp.	meadowlark		Blackbirds	Icteridae			Unidentified Sturnella: Chihuahuan Meadowlark, Eastern Meadowlark, Western Meadowlark
+sp:Icterus wagleri	105500	S	Black-vented Oriole	Icterus wagleri		BVOR	Blackbirds	Icteridae	4		
+sp:Icterus spurius	105600	S	Orchard Oriole	Icterus spurius		OROR	Blackbirds	Icteridae	1		
+sp:Icterus cucullatus	105700	S	Hooded Oriole	Icterus cucullatus		HOOR	Blackbirds	Icteridae	1		
+sp:Icterus pustulatus	105800	S	Streak-backed Oriole	Icterus pustulatus		SBAO	Blackbirds	Icteridae	4		
+sp:Icterus bullockii	105900	S	Bullock's Oriole	Icterus bullockii	Northern Oriole	BUOR	Blackbirds	Icteridae	1		
+sp:Icterus pectoralis	106000	S	Spot-breasted Oriole	Icterus pectoralis		SBOR	Blackbirds	Icteridae	2		
+sp:Icterus gularis	106100	S	Altamira Oriole	Icterus gularis		ALOR	Blackbirds	Icteridae	2		
+sp:Icterus graduacauda	106200	S	Audubon's Oriole	Icterus graduacauda		AUOR	Blackbirds	Icteridae	2		
+sp:Icterus galbula	106300	S	Baltimore Oriole	Icterus galbula	Northern Oriole	BAOR	Blackbirds	Icteridae	1		
+sp:Icterus abeillei	106400	S	Black-backed Oriole	Icterus abeillei		BBOR	Blackbirds	Icteridae	5		
+sp:Icterus parisorum	106500	S	Scott's Oriole	Icterus parisorum		SCOR	Blackbirds	Icteridae	1		
+genus:Icterus	106550	G	Icterus sp.	Icterus sp.	oriole		Blackbirds	Icteridae			Unidentified Icterus: Black-vented Oriole, Orchard Oriole, Hooded Oriole, Streak-backed Oriole, Bullock's Oriole, Spot-breasted Oriole, ...
+sp:Agelaius phoeniceus	106600	S	Red-winged Blackbird	Agelaius phoeniceus		RWBL	Blackbirds	Icteridae	1		
+sp:Agelaius tricolor	106700	S	Tricolored Blackbird	Agelaius tricolor		TRBL	Blackbirds	Icteridae	2		
+sp:Agelaius humeralis	106800	S	Tawny-shouldered Blackbird	Agelaius humeralis		TSBL	Blackbirds	Icteridae	5		
+genus:Agelaius	106850	G	Agelaius sp.	Agelaius sp.	blackbird		Blackbirds	Icteridae			Unidentified Agelaius: Red-winged Blackbird, Tricolored Blackbird, Tawny-shouldered Blackbird
+sp:Molothrus bonariensis	106900	S	Shiny Cowbird	Molothrus bonariensis		SHCO	Blackbirds	Icteridae	3		
+sp:Molothrus aeneus	107000	S	Bronzed Cowbird	Molothrus aeneus		BROC	Blackbirds	Icteridae	1		
+sp:Molothrus ater	107100	S	Brown-headed Cowbird	Molothrus ater		BHCO	Blackbirds	Icteridae	1		
+genus:Molothrus	107150	G	Molothrus sp.	Molothrus sp.	cowbird		Blackbirds	Icteridae			Unidentified Molothrus: Shiny Cowbird, Bronzed Cowbird, Brown-headed Cowbird
+sp:Euphagus carolinus	107200	S	Rusty Blackbird	Euphagus carolinus		RUBL	Blackbirds	Icteridae	1		
+sp:Euphagus cyanocephalus	107300	S	Brewer's Blackbird	Euphagus cyanocephalus		BRBL	Blackbirds	Icteridae	1		
+genus:Euphagus	107350	G	Euphagus sp.	Euphagus sp.	blackbird		Blackbirds	Icteridae			Unidentified Euphagus: Rusty Blackbird, Brewer's Blackbird
+sp:Quiscalus quiscula	107400	S	Common Grackle	Quiscalus quiscula		COGR	Blackbirds	Icteridae	1		
+sp:Quiscalus major	107500	S	Boat-tailed Grackle	Quiscalus major		BTGR	Blackbirds	Icteridae	1		
+sp:Quiscalus mexicanus	107600	S	Great-tailed Grackle	Quiscalus mexicanus		GTGR	Blackbirds	Icteridae	1		
+genus:Quiscalus	107650	G	Quiscalus sp.	Quiscalus sp.	grackle		Blackbirds	Icteridae			Unidentified Quiscalus: Common Grackle, Boat-tailed Grackle, Great-tailed Grackle
+group:blackbird	107660	X	blackbird sp.	Icteridae sp.			Blackbirds	Icteridae			Any blackbird, grackle or cowbird
+sp:Seiurus aurocapilla	107700	S	Ovenbird	Seiurus aurocapilla		OVEN	Wood-Warblers	Parulidae	1		
+sp:Helmitheros vermivorum	107800	S	Worm-eating Warbler	Helmitheros vermivorum		WEWA	Wood-Warblers	Parulidae	1		
+sp:Parkesia motacilla	107900	S	Louisiana Waterthrush	Parkesia motacilla		LOWA	Wood-Warblers	Parulidae	1		
+sp:Parkesia noveboracensis	108000	S	Northern Waterthrush	Parkesia noveboracensis		NOWA	Wood-Warblers	Parulidae	1		
+genus:Parkesia	108050	G	Parkesia sp.	Parkesia sp.			Wood-Warblers	Parulidae			Unidentified Parkesia: Louisiana Waterthrush, Northern Waterthrush
+sp:Vermivora bachmanii	108100	S	Bachman's Warbler	Vermivora bachmanii		BAWA	Wood-Warblers	Parulidae	6		Extinct, 1937
+sp:Vermivora chrysoptera	108200	S	Golden-winged Warbler	Vermivora chrysoptera		GWWA	Wood-Warblers	Parulidae	2		
+sp:Vermivora cyanoptera	108300	S	Blue-winged Warbler	Vermivora cyanoptera		BWWA	Wood-Warblers	Parulidae	1		
+genus:Vermivora	108350	G	Vermivora sp.	Vermivora sp.	warbler		Wood-Warblers	Parulidae			Unidentified Vermivora: Golden-winged Warbler, Blue-winged Warbler
+sp:Mniotilta varia	108400	S	Black-and-white Warbler	Mniotilta varia		BAWW	Wood-Warblers	Parulidae	1		
+sp:Protonotaria citrea	108500	S	Prothonotary Warbler	Protonotaria citrea		PROW	Wood-Warblers	Parulidae	1		
+sp:Limnothlypis swainsonii	108600	S	Swainson's Warbler	Limnothlypis swainsonii		SWWA	Wood-Warblers	Parulidae	2		
+sp:Oreothlypis superciliosa	108700	S	Crescent-chested Warbler	Oreothlypis superciliosa		CCWA	Wood-Warblers	Parulidae	4		
+sp:Leiothlypis peregrina	108800	S	Tennessee Warbler	Leiothlypis peregrina		TEWA	Wood-Warblers	Parulidae	1		
+sp:Leiothlypis celata	108900	S	Orange-crowned Warbler	Leiothlypis celata		OCWA	Wood-Warblers	Parulidae	1		
+sp:Leiothlypis crissalis	109000	S	Colima Warbler	Leiothlypis crissalis		COLW	Wood-Warblers	Parulidae	2		
+sp:Leiothlypis luciae	109100	S	Lucy's Warbler	Leiothlypis luciae		LUWA	Wood-Warblers	Parulidae	1		
+sp:Leiothlypis ruficapilla	109200	S	Nashville Warbler	Leiothlypis ruficapilla		NAWA	Wood-Warblers	Parulidae	1		
+sp:Leiothlypis virginiae	109300	S	Virginia's Warbler	Leiothlypis virginiae		VIWA	Wood-Warblers	Parulidae	1		
+genus:Leiothlypis	109350	G	Leiothlypis sp.	Leiothlypis sp.	warbler		Wood-Warblers	Parulidae			Unidentified Leiothlypis: Tennessee Warbler, Orange-crowned Warbler, Colima Warbler, Lucy's Warbler, Nashville Warbler, Virginia's Warbler
+sp:Oporornis agilis	109400	S	Connecticut Warbler	Oporornis agilis		CONW	Wood-Warblers	Parulidae	2		
+sp:Geothlypis poliocephala	109500	S	Gray-crowned Yellowthroat	Geothlypis poliocephala		GCYE	Wood-Warblers	Parulidae	4		
+sp:Geothlypis tolmiei	109600	S	MacGillivray's Warbler	Geothlypis tolmiei		MGWA	Wood-Warblers	Parulidae	1		
+sp:Geothlypis philadelphia	109700	S	Mourning Warbler	Geothlypis philadelphia		MOWA	Wood-Warblers	Parulidae	1		
+sp:Geothlypis formosa	109800	S	Kentucky Warbler	Geothlypis formosa		KEWA	Wood-Warblers	Parulidae	1		
+sp:Geothlypis trichas	109900	S	Common Yellowthroat	Geothlypis trichas		COYE	Wood-Warblers	Parulidae	1		
+genus:Geothlypis	109950	G	Geothlypis sp.	Geothlypis sp.	yellowthroat		Wood-Warblers	Parulidae			Unidentified Geothlypis: Gray-crowned Yellowthroat, MacGillivray's Warbler, Mourning Warbler, Kentucky Warbler, Common Yellowthroat
+sp:Setophaga citrina	110000	S	Hooded Warbler	Setophaga citrina		HOWA	Wood-Warblers	Parulidae	1		
+sp:Setophaga ruticilla	110100	S	American Redstart	Setophaga ruticilla		AMRE	Wood-Warblers	Parulidae	1		
+sp:Setophaga kirtlandii	110200	S	Kirtland's Warbler	Setophaga kirtlandii		KIWA	Wood-Warblers	Parulidae	2		
+sp:Setophaga tigrina	110300	S	Cape May Warbler	Setophaga tigrina		CMWA	Wood-Warblers	Parulidae	1		
+sp:Setophaga cerulea	110400	S	Cerulean Warbler	Setophaga cerulea		CERW	Wood-Warblers	Parulidae	2		
+sp:Setophaga americana	110500	S	Northern Parula	Setophaga americana		NOPA	Wood-Warblers	Parulidae	1		
+sp:Setophaga pitiayumi	110600	S	Tropical Parula	Setophaga pitiayumi		TRPA	Wood-Warblers	Parulidae	3		
+sp:Setophaga magnolia	110700	S	Magnolia Warbler	Setophaga magnolia		MAWA	Wood-Warblers	Parulidae	1		
+sp:Setophaga castanea	110800	S	Bay-breasted Warbler	Setophaga castanea		BBWA	Wood-Warblers	Parulidae	1		
+sp:Setophaga fusca	110900	S	Blackburnian Warbler	Setophaga fusca		BLBW	Wood-Warblers	Parulidae	1		
+sp:Setophaga aestiva	111000	S	Northern Yellow Warbler	Setophaga aestiva	Yellow Warbler|Setophaga petechia	YEWA	Wood-Warblers	Parulidae	1		
+sp:Setophaga petechia	111100	S	Mangrove Yellow Warbler	Setophaga petechia	Mangrove Warbler|Yellow Warbler	MANW	Wood-Warblers	Parulidae	2		
+sp:Setophaga pensylvanica	111200	S	Chestnut-sided Warbler	Setophaga pensylvanica		CSWA	Wood-Warblers	Parulidae	1		
+sp:Setophaga striata	111300	S	Blackpoll Warbler	Setophaga striata		BLPW	Wood-Warblers	Parulidae	1		
+sp:Setophaga caerulescens	111400	S	Black-throated Blue Warbler	Setophaga caerulescens		BTBW	Wood-Warblers	Parulidae	1		
+sp:Setophaga palmarum	111500	S	Palm Warbler	Setophaga palmarum		PAWA	Wood-Warblers	Parulidae	1		
+sp:Setophaga pinus	111600	S	Pine Warbler	Setophaga pinus		PIWA	Wood-Warblers	Parulidae	1		
+sp:Setophaga coronata	111700	S	Yellow-rumped Warbler	Setophaga coronata		YRWA	Wood-Warblers	Parulidae	1		
+sp:Setophaga dominica	111800	S	Yellow-throated Warbler	Setophaga dominica		YTWA	Wood-Warblers	Parulidae	1		
+sp:Setophaga discolor	111900	S	Prairie Warbler	Setophaga discolor		PRAW	Wood-Warblers	Parulidae	1		
+sp:Setophaga graciae	112000	S	Grace's Warbler	Setophaga graciae		GRWA	Wood-Warblers	Parulidae	1		
+sp:Setophaga nigrescens	112100	S	Black-throated Gray Warbler	Setophaga nigrescens		BTYW	Wood-Warblers	Parulidae	1		
+sp:Setophaga townsendi	112200	S	Townsend's Warbler	Setophaga townsendi		TOWA	Wood-Warblers	Parulidae	1		
+sp:Setophaga occidentalis	112300	S	Hermit Warbler	Setophaga occidentalis		HEWA	Wood-Warblers	Parulidae	1		
+sp:Setophaga chrysoparia	112400	S	Golden-cheeked Warbler	Setophaga chrysoparia		GCWA	Wood-Warblers	Parulidae	2		
+sp:Setophaga virens	112500	S	Black-throated Green Warbler	Setophaga virens		BTNW	Wood-Warblers	Parulidae	1		
+genus:Setophaga	112550	G	Setophaga sp.	Setophaga sp.	warbler		Wood-Warblers	Parulidae			Unidentified Setophaga: Hooded Warbler, American Redstart, Kirtland's Warbler, Cape May Warbler, Cerulean Warbler, Northern Parula, ...
+sp:Basileuterus lachrymosus (Euthlypis lachrymosa)	112600	S	Fan-tailed Warbler	Basileuterus lachrymosus (Euthlypis lachrymosa)		FTWA	Wood-Warblers	Parulidae	4		
+sp:Basileuterus rufifrons	112700	S	Rufous-capped Warbler	Basileuterus rufifrons		RCWA	Wood-Warblers	Parulidae	3		
+sp:Basileuterus culicivorus	112800	S	Golden-crowned Warbler	Basileuterus culicivorus		GCRW	Wood-Warblers	Parulidae	4		
+genus:Basileuterus	112850	G	Basileuterus sp.	Basileuterus sp.			Wood-Warblers	Parulidae			Unidentified Basileuterus: Fan-tailed Warbler, Rufous-capped Warbler, Golden-crowned Warbler
+sp:Cardellina canadensis	112900	S	Canada Warbler	Cardellina canadensis		CAWA	Wood-Warblers	Parulidae	1		
+sp:Cardellina pusilla	113000	S	Wilson's Warbler	Cardellina pusilla		WIWA	Wood-Warblers	Parulidae	1		
+sp:Cardellina rubrifrons	113100	S	Red-faced Warbler	Cardellina rubrifrons		RFWA	Wood-Warblers	Parulidae	2		
+genus:Cardellina	113150	G	Cardellina sp.	Cardellina sp.	warbler		Wood-Warblers	Parulidae			Unidentified Cardellina: Canada Warbler, Wilson's Warbler, Red-faced Warbler
+sp:Myioborus pictus	113200	S	Painted Redstart	Myioborus pictus		PARE	Wood-Warblers	Parulidae	2		
+sp:Myioborus miniatus	113300	S	Slate-throated Redstart	Myioborus miniatus		STRE	Wood-Warblers	Parulidae	4		
+genus:Myioborus	113350	G	Myioborus sp.	Myioborus sp.			Wood-Warblers	Parulidae			Unidentified Myioborus: Painted Redstart, Slate-throated Redstart
+group:warbler	113360	X	warbler sp.	Parulidae sp.			Wood-Warblers	Parulidae			Any wood-warbler
+sp:Piranga flava	113400	S	Hepatic Tanager	Piranga flava		HETA	Cardinals, Piranga Tanagers and Allies	Cardinalidae	2		
+sp:Piranga rubra	113500	S	Summer Tanager	Piranga rubra		SUTA	Cardinals, Piranga Tanagers and Allies	Cardinalidae	1		
+sp:Piranga olivacea	113600	S	Scarlet Tanager	Piranga olivacea		SCTA	Cardinals, Piranga Tanagers and Allies	Cardinalidae	1		
+sp:Piranga ludoviciana	113700	S	Western Tanager	Piranga ludoviciana		WETA	Cardinals, Piranga Tanagers and Allies	Cardinalidae	1		
+sp:Piranga bidentata	113800	S	Flame-colored Tanager	Piranga bidentata		FCTA	Cardinals, Piranga Tanagers and Allies	Cardinalidae	3		
+genus:Piranga	113850	G	Piranga sp.	Piranga sp.	tanager		Cardinals, Piranga Tanagers and Allies	Cardinalidae			Unidentified Piranga: Hepatic Tanager, Summer Tanager, Scarlet Tanager, Western Tanager, Flame-colored Tanager
+sp:Periporphyrus celaeno	113900	S	Crimson-collared Grosbeak	Periporphyrus celaeno		CCGR	Cardinals, Piranga Tanagers and Allies	Cardinalidae	4		
+sp:Cardinalis cardinalis	114000	S	Northern Cardinal	Cardinalis cardinalis		NOCA	Cardinals, Piranga Tanagers and Allies	Cardinalidae	1		
+sp:Cardinalis sinuatus	114100	S	Pyrrhuloxia	Cardinalis sinuatus		PYRR	Cardinals, Piranga Tanagers and Allies	Cardinalidae	1		
+genus:Cardinalis	114150	G	Cardinalis sp.	Cardinalis sp.			Cardinals, Piranga Tanagers and Allies	Cardinalidae			Unidentified Cardinalis: Northern Cardinal, Pyrrhuloxia
+sp:Pheucticus chrysopeplus	114200	S	Yellow Grosbeak	Pheucticus chrysopeplus		YEGR	Cardinals, Piranga Tanagers and Allies	Cardinalidae	4		
+sp:Pheucticus ludovicianus	114300	S	Rose-breasted Grosbeak	Pheucticus ludovicianus		RBGR	Cardinals, Piranga Tanagers and Allies	Cardinalidae	1		
+sp:Pheucticus melanocephalus	114400	S	Black-headed Grosbeak	Pheucticus melanocephalus		BHGR	Cardinals, Piranga Tanagers and Allies	Cardinalidae	1		
+genus:Pheucticus	114450	G	Pheucticus sp.	Pheucticus sp.	grosbeak		Cardinals, Piranga Tanagers and Allies	Cardinalidae			Unidentified Pheucticus: Yellow Grosbeak, Rose-breasted Grosbeak, Black-headed Grosbeak
+sp:Cyanocompsa parellina	114500	S	Blue Bunting	Cyanocompsa parellina		BLBU	Cardinals, Piranga Tanagers and Allies	Cardinalidae	4		
+sp:Passerina caerulea	114600	S	Blue Grosbeak	Passerina caerulea		BLGR	Cardinals, Piranga Tanagers and Allies	Cardinalidae	1		
+sp:Passerina amoena	114700	S	Lazuli Bunting	Passerina amoena		LAZB	Cardinals, Piranga Tanagers and Allies	Cardinalidae	1		
+sp:Passerina cyanea	114800	S	Indigo Bunting	Passerina cyanea		INBU	Cardinals, Piranga Tanagers and Allies	Cardinalidae	1		
+sp:Passerina versicolor	114900	S	Varied Bunting	Passerina versicolor		VABU	Cardinals, Piranga Tanagers and Allies	Cardinalidae	2		
+sp:Passerina ciris	115000	S	Painted Bunting	Passerina ciris		PABU	Cardinals, Piranga Tanagers and Allies	Cardinalidae	1		
+genus:Passerina	115050	G	Passerina sp.	Passerina sp.	bunting		Cardinals, Piranga Tanagers and Allies	Cardinalidae			Unidentified Passerina: Blue Grosbeak, Lazuli Bunting, Indigo Bunting, Varied Bunting, Painted Bunting
+sp:Spiza americana	115100	S	Dickcissel	Spiza americana		DICK	Cardinals, Piranga Tanagers and Allies	Cardinalidae	1		
+sp:Paroaria coronata	115200	S	Red-crested Cardinal	Paroaria coronata		RCCA	Tanagers and Allies	Thraupidae	2	1	
+sp:Paroaria capitata	115300	S	Yellow-billed Cardinal	Paroaria capitata		YBCA	Tanagers and Allies	Thraupidae	2	1	
+sp:Thraupis episcopus	115400	S	Blue-gray Tanager	Thraupis episcopus		BGTA	Tanagers and Allies	Thraupidae	6		Former exotic population 1969-1982
+sp:Sicalis flaveola	115500	S	Saffron Finch	Sicalis flaveola		SAFI	Tanagers and Allies	Thraupidae	2	1	
+sp:Volatinia jacarina	115600	S	Blue-black Grassquit	Volatinia jacarina		BBGR	Tanagers and Allies	Thraupidae	5		
+sp:Cyanerpes cyaneus	115700	S	Red-legged Honeycreeper	Cyanerpes cyaneus		RLHO	Tanagers and Allies	Thraupidae	4		
+sp:Coereba flaveola	115800	S	Bananaquit	Coereba flaveola		BANA	Tanagers and Allies	Thraupidae	4		
+sp:Tiaris olivaceus	115900	S	Yellow-faced Grassquit	Tiaris olivaceus		YFGR	Tanagers and Allies	Thraupidae	3		
+sp:Melanospiza bicolor	116000	S	Black-faced Grassquit	Melanospiza bicolor		BFGR	Tanagers and Allies	Thraupidae	4		
+sp:Sporophila morelleti	116100	S	Morelet's Seedeater	Sporophila morelleti		MOSE	Tanagers and Allies	Thraupidae	3		
+group:passerine	119500	X	passerine sp.	Passeriformes sp.			Unidentified birds				Any songbird
+group:bird	119501	X	bird sp.	Aves sp.			Unidentified birds				Completely unidentified bird
+sp:Aix galericulata	10116200	P	Mandarin Duck	Aix galericulata			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Coturnix japonica	10116300	P	Japanese Quail	Coturnix japonica			Provisional list: exotics & birds of unknown origin			1	ABA provisional list (not yet established / origin uncertain)
+sp:Chrysolophus pictus	10116400	P	Golden Pheasant	Chrysolophus pictus			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Lophura nycthemera	10116500	P	Silver Pheasant	Lophura nycthemera			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Cacatua goffiniana	10116600	P	Tanimbar Corella	Cacatua goffiniana			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Amazona autumnalis	10116700	P	Red-lored Amazon	Amazona autumnalis			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Amazona albifrons	10116800	P	White-fronted Amazon	Amazona albifrons			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Amazona amazonica	10116900	P	Orange-winged Parrot	Amazona amazonica			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Cyanoliseus patagonus	10117000	P	Burrowing Parakeet	Cyanoliseus patagonus			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Ara ararauna	10117100	P	Blue-and-yellow Macaw	Ara ararauna			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Ara severus	10117200	P	Chestnut-fronted Macaw	Ara severus			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Thectocercus acuticaudatus	10117300	P	Blue-crowned Parakeet	Thectocercus acuticaudatus			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Psittacara leucophthalmus	10117400	P	White-eyed Parakeet	Psittacara leucophthalmus			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Parus major	10117500	P	Great Tit	Parus major			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Zosterops simplex	10117600	P	Swinhoe's White-eye	Zosterops simplex			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Euplectes franciscanus	10117700	P	Northern Red Bishop	Euplectes franciscanus			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Estrilda melpoda	10117800	P	Orange-cheeked Waxbill	Estrilda melpoda			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Vidua macroura	10117900	P	Pin-tailed Whydah	Vidua macroura			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Dendrocygna arborea	10118000	P	West Indian Whistling-Duck	Dendrocygna arborea			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Tadorna ferruginea	10118100	P	Ruddy Shelduck	Tadorna ferruginea			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Porphyrio flavirostris	10118200	P	Azure Gallinule	Porphyrio flavirostris			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Anthropoides virgo	10118300	P	Demoiselle Crane	Anthropoides virgo			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Pelecanus onocrotalus	10118400	P	Great White Pelican	Pelecanus onocrotalus			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Geranoaetus polyosoma	10118500	P	Variable Hawk	Geranoaetus polyosoma			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Machetornis rixosa	10118600	P	Cattle Tyrant	Machetornis rixosa			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Corvus splendens	10118700	P	House Crow	Corvus splendens			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Corvus cornix	10118800	P	Hooded Crow	Corvus cornix			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Melanoptila glabrirostris	10118900	P	Black Catbird	Melanoptila glabrirostris			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Toxostoma cinereum	10119000	P	Gray Thrasher	Toxostoma cinereum			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Mimus gilvus	10119100	P	Tropical Mockingbird	Mimus gilvus			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Zonotrichia capensis	10119200	P	Rufous-collared Sparrow	Zonotrichia capensis			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Oriturus superciliosus	10119300	P	Striped Sparrow	Oriturus superciliosus			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)
+sp:Sporophila bouvronides	10119400	P	Lesson's Seedeater	Sporophila bouvronides			Provisional list: exotics & birds of unknown origin				ABA provisional list (not yet established / origin uncertain)

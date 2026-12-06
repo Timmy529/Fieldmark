@@ -1,0 +1,22 @@
+.gradle/
+.kotlin/
+build/
+/local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+*.apk
+
+# Release bundles (one includes converted personal data) and local tooling
+*.zip
+__pycache__/
+*.pyc
+.claude/
+
+# Never commit personal birding data
+*.xlsx
+MyEBirdData*.csv
+Fieldmark import*.json
+Fieldmark import*report*.txt
+Fieldmark backup*.json
