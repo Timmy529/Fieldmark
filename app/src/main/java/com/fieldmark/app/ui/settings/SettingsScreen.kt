@@ -28,6 +28,7 @@ import androidx.compose.material.icons.outlined.FileDownload
 import androidx.compose.material.icons.outlined.FolderOpen
 import androidx.compose.material.icons.outlined.Lock
 import androidx.compose.material.icons.outlined.Restore
+import androidx.compose.material.icons.outlined.SystemUpdate
 import androidx.compose.material.icons.outlined.TableChart
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.CircularProgressIndicator
@@ -62,6 +63,7 @@ import com.fieldmark.app.data.Backup
 import com.fieldmark.app.data.EbirdImport
 import com.fieldmark.app.data.TaxonomySeeder
 import com.fieldmark.app.ui.components.SectionHeader
+import com.fieldmark.app.ui.species.FieldGuides
 import com.fieldmark.app.ui.components.app
 import com.fieldmark.app.util.Format
 import kotlinx.coroutines.Dispatchers
@@ -277,12 +279,21 @@ fun SettingsScreen(onBack: () -> Unit) {
             }
 
             HorizontalDivider(Modifier.padding(vertical = 8.dp))
+            SectionHeader("Updates")
+            ActionRow(
+                Icons.Outlined.SystemUpdate, "Check for updates",
+                "You have Fieldmark ${BuildConfig.VERSION_NAME}. Opens the latest release on GitHub in your browser; " +
+                    "if it's newer, download the APK there and open it to update. Your lists are kept.",
+            ) { FieldGuides.open(context, RELEASES_URL) }
+
+            HorizontalDivider(Modifier.padding(vertical = 8.dp))
             SectionHeader("Privacy")
             Row(Modifier.padding(horizontal = 16.dp, vertical = 8.dp)) {
                 Icon(Icons.Outlined.Lock, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
                 Spacer(Modifier.width(16.dp))
                 Text(
-                    "Fieldmark has no internet permission, so it can't upload or share your lists. They're stored " +
+                    "Fieldmark has no internet permission, so it can't upload or share your lists. (Check for " +
+                        "updates only opens your browser.) They're stored " +
                         "only on this phone. The only copies made elsewhere are files you export yourself and, " +
                         "if you have it turned on, Android's own device backup to your private Google account.\n\n" +
                         "County and state are worked out on the phone from built-in maps, so they fill in with no " +
@@ -387,6 +398,8 @@ fun SettingsScreen(onBack: () -> Unit) {
         )
     }
 }
+
+private const val RELEASES_URL = "https://github.com/Timmy529/Fieldmark/releases/latest"
 
 @Composable
 private fun ActionRow(icon: ImageVector, title: String, subtitle: String, onClick: () -> Unit) {

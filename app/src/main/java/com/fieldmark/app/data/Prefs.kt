@@ -29,6 +29,11 @@ class Prefs(context: Context) {
         get() = sp.getString("taxonomyVersion", null)
         set(value) = sp.edit { putString("taxonomyVersion", value) }
 
+    /** Which taxonomy splits (TaxonomySplits.VERSION) existing records have been sorted into. */
+    var splitsVersion: String?
+        get() = sp.getString("splitsVersion", null)
+        set(value) = sp.edit { putString("splitsVersion", value) }
+
     private val _showHawaii = bool("showHawaii", false)
     val showHawaii: StateFlow<Boolean> = _showHawaii.asStateFlow()
     fun setShowHawaii(value: Boolean) {

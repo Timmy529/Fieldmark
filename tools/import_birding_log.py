@@ -70,6 +70,10 @@ def clean(text):
     return re.sub(r"\s+", " ", (text or "").replace("’", "'")).strip()
 
 
+LUMPED_2026 = {"Willet": "sp:Tringa semipalmata", "Marsh Wren": "sp:Cistothorus palustris",
+               "Great Egret": "sp:Ardea alba"}
+
+
 class Taxonomy:
     def __init__(self):
         lines = (ASSETS / "taxonomy.tsv").read_text(encoding="utf-8").splitlines()
@@ -84,6 +88,10 @@ class Taxonomy:
         for t in self.taxa.values():
             for a in filter(None, t["aliases"].split("|")):
                 self.by_alias.setdefault(normalize(a), t)
+        # Names of species split in 2026 point at the key the old species used, so the app
+        # sorts each record into the right daughter by place and season when you restore.
+        for name, key in LUMPED_2026.items():
+            self.by_alias[normalize(name)] = self.taxa[key]
         self.fuzzy_pool = {}
         for t in self.taxa.values():
             if t["kind"] in ("S", "P"):

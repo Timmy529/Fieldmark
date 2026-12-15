@@ -5,10 +5,12 @@ Lists stay on your phone: the app has no internet permission, no account, and no
 
 ## Install on your phone
 
-1. Copy `Fieldmark-1.1.2.apk` to your phone (USB, Google Drive, email to yourself, etc.).
+1. Download the APK from the [latest release](https://github.com/Timmy529/Fieldmark/releases/latest)
+   (or copy `Fieldmark-1.2.0.apk` from this folder) to your phone.
 2. Open it on the phone. Android will ask you to allow installs from that source (Files, Drive,
    or Chrome); allow it once, then tap **Install**.
-3. Updates: install a newer APK the same way. Your lists are kept (1.0 → 1.1 upgrades in place).
+3. Updates: Settings → **Check for updates** opens the latest release in your browser (the app itself
+   stays offline). Install a newer APK the same way; your lists are kept.
 
 The APK is signed with this PC's Android debug key, so later builds from this same folder on this
 same PC install over it as updates. If you ever rebuild on a different computer, back up first
@@ -16,7 +18,8 @@ same PC install over it as updates. If you ever rebuild on a different computer,
 
 ## What the phone app does
 
-- **Bird Index**: the ABA Checklist (v8.19, Jan 2026; 1,161 species) for North America. Search by
+- **Bird Index**: the ABA Checklist (v8.19, Jan 2026) for North America, updated for the 2026
+  taxonomy changes (1,164 species; see below). Search by
   common name, scientific name, 4-letter banding code (`AMRO`), or older names (`Gray Jay` finds
   Canada Jay). Typos are tolerated (`empidax`). Filters: **Birds of [state]** (species recorded
   there), **Targets** (birds recorded in a state that aren't on your life list, most-reported
@@ -115,13 +118,39 @@ Desktop source is in `desktop/src` (plain HTML/CSS/JS, no dependencies);
 | --- | --- |
 | Species list (new ABA checklist) | `python tools/build_taxonomy.py ABA_Checklist-X.YY.csv national_county2020.txt`, then bump `TaxonomySeeder.VERSION` |
 | eBird codes, state species lists, descriptions | `python tools/build_guide.py ebird_taxonomy.csv <cache folder>` (uses the iNaturalist and Wikipedia APIs; results are cached) |
+| 2026 splits and renames | `python tools/taxonomy_2026.py` after the two above, until an ABA checklist includes them |
 | County/province boundaries (phone + desktop) | `python tools/build_geo.py cb_2020_us_county_500k.kml national_county2020.txt ne_10m_admin_1.geojson` |
 
 Re-run `tools/build_desktop.py` after any of these so the desktop page picks up the changes.
 
+## 2026 taxonomy changes
+
+Applied on top of ABA v8.19 from the AOS 67th Supplement (October 2026) and the 2026 eBird/Clements
+update. Names follow eBird where the two differ; the AOS spelling and the old name still find the
+bird in search.
+
+| Before | Now |
+| --- | --- |
+| Willet | **Prairie Willet** (inland and Pacific; winters on all coasts) and **Saltmarsh Willet** (Atlantic and Gulf coast breeder, gone Nov–Feb) |
+| Marsh Wren | **Western Marsh Wren** and **Eastern Marsh Wren** (AOS: Marsh-Wren) |
+| Great Egret | **American Egret**; Great White Egret is the Old World bird (Aleutian vagrant). eBird hasn't split this one yet, and eBird imports of "Great Egret" become American Egret. |
+| Tufted Flycatcher | Tawny Tufted-Flycatcher |
+| Red-legged Thrush | Western Red-legged Thrush |
+| Painted / Slate-throated Redstart | Painted / Slate-throated Whitestart |
+| Pacific Wren, Winter Wren | genus *Nannus* (names unchanged) |
+| Wren, nuthatch and gnatcatcher order | AOS 2026 sequence |
+
+Records you logged before the update are moved automatically by place and season, the way eBird
+did it: e.g. a winter or inland willet becomes Prairie Willet, and a Marsh Wren west of about
+105°W becomes Western. Where the map can't tell (a summer willet on the Atlantic or Gulf coast, a
+marsh wren on the Great Plains), the record becomes "Prairie/Saltmarsh Willet" or "Eastern/Western
+Marsh Wren", which doesn't count as a species. Open it and tap the one you had under **Which one
+was it?**. Old backups and older eBird exports are sorted the same way when you restore or import
+them. Whimbrel, Yellow Warbler and Fea's Petrel were already split in v8.19.
+
 ## Data sources
 
-- Species: ABA Checklist v8.19, © American Birding Association, bundled for personal
+- Species: ABA Checklist v8.19, © American Birding Association, with the 2026 AOS and eBird changes, bundled for personal
   record-keeping only. Publishing this app would need ABA's permission or a different list.
 - Descriptions and "Did you know?" facts: English Wikipedia, CC BY-SA 4.0.
 - Which birds occur in each state: iNaturalist research-grade observation counts.

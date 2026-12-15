@@ -63,6 +63,7 @@ import androidx.lifecycle.viewModelScope
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.fieldmark.app.FieldmarkApplication
 import com.fieldmark.app.data.Taxon
+import com.fieldmark.app.data.TaxonomySplits
 import com.fieldmark.app.ui.components.ConfirmDialog
 import com.fieldmark.app.ui.components.TaxonBadges
 import com.fieldmark.app.ui.components.app
@@ -82,9 +83,12 @@ class ObservationEditorViewModel(app: FieldmarkApplication, val checklistId: Lon
     var heard by mutableStateOf(false)
     var description by mutableStateOf("")
     var loaded by mutableStateOf(false)
+    /** For a slash entry like "Prairie/Saltmarsh Willet": the species it can be changed to. */
+    var choices by mutableStateOf<List<Taxon>>(emptyList())
 
     init {
         viewModelScope.launch {
+            choices = TaxonomySplits.choicesFor(taxonId).mapNotNull { repo.getTaxon(it) }
             repo.findObservation(checklistId, taxonId)?.let { o ->
                 existingId = o.id
                 countText = o.count?.toString() ?: ""
@@ -105,6 +109,14 @@ class ObservationEditorViewModel(app: FieldmarkApplication, val checklistId: Lon
     fun save(onDone: () -> Unit) = viewModelScope.launch {
         val count = if (uncounted) null else (countText.toIntOrNull() ?: 1).coerceAtLeast(1)
         repo.saveObservation(checklistId, taxonId, count, seen, heard, description)
+        onDone()
+    }
+
+    /** Saves the edits, then moves the record to [to]. */
+    fun changeTo(to: Taxon, onDone: () -> Unit) = viewModelScope.launch {
+        val count = if (uncounted) null else (countText.toIntOrNull() ?: 1).coerceAtLeast(1)
+        repo.saveObservation(checklistId, taxonId, count, seen, heard, description)
+        repo.changeSpecies(checklistId, taxonId, to.id)
         onDone()
     }
 
@@ -169,6 +181,24 @@ fun ObservationEditorScreen(
         ) {
             taxon?.let { t ->
                 SpeciesHeader(t, onGuide = { showGuide = true }, onRecords = onOpenSpecies)
+            }
+
+            if (vm.existingId != null && vm.choices.isNotEmpty()) {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Text("Which one was it?", style = MaterialTheme.typography.titleSmall)
+                    Text(
+                        "This species was split in 2026. If you know which one you had, pick it so it counts on your lists.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                    Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                        vm.choices.forEach { c ->
+                            OutlinedButton(onClick = { vm.changeTo(c, onDone) }, modifier = Modifier.weight(1f)) {
+                                Text(c.commonName, textAlign = TextAlign.Center)
+                            }
+                        }
+                    }
+                }
             }
 
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {

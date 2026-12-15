@@ -68,9 +68,52 @@ class Repository(
     suspend fun checklistsWithCoordinates() = checklistDao.withCoordinates()
     suspend fun recordsNow() = observationDao.records()
 
-    /** Gives lists from before v1.1 the stable ids that backups and the desktop app use. */
+    /**
+     * Gives lists from before v1.1 the stable ids that backups and the desktop app use, and
+     * sorts records of species split since they were logged (see [TaxonomySplits]).
+     */
     suspend fun housekeeping() = withContext(Dispatchers.IO) {
         checklistDao.backfillUuids()
+        if (prefs.splitsVersion != TaxonomySplits.VERSION) {
+            db.withTransaction {
+                val lists = checklistDao.all().associateBy { it.id }
+                val now = System.currentTimeMillis()
+                for (o in observationDao.all()) {
+                    val c = lists[o.checklistId] ?: continue
+                    val to = TaxonomySplits.migrate(o.taxonId, c.place())
+                    if (to != o.taxonId) observationDao.update(o.copy(taxonId = to, updatedAt = now))
+                }
+            }
+            prefs.splitsVersion = TaxonomySplits.VERSION
+        }
+    }
+
+    /**
+     * Changes the species of one record, e.g. a "Prairie/Saltmarsh Willet" you've now placed.
+     * If the list already has the new species, the two records are combined.
+     */
+    suspend fun changeSpecies(checklistId: Long, fromTaxonId: String, toTaxonId: String) {
+        if (fromTaxonId == toTaxonId) return
+        db.withTransaction {
+            val from = observationDao.find(checklistId, fromTaxonId) ?: return@withTransaction
+            val now = System.currentTimeMillis()
+            val into = observationDao.find(checklistId, toTaxonId)
+            if (into == null) {
+                observationDao.update(from.copy(taxonId = toTaxonId, updatedAt = now))
+            } else {
+                observationDao.update(
+                    into.copy(
+                        count = if (into.count == null || from.count == null) null else into.count + from.count,
+                        seen = into.seen || from.seen,
+                        heard = into.heard || from.heard,
+                        description = listOf(into.description, from.description).filter { it.isNotBlank() }.joinToString("\n"),
+                        updatedAt = now,
+                    )
+                )
+                observationDao.delete(from.id)
+            }
+            checklistDao.get(checklistId)?.let { checklistDao.update(it.copy(updatedAt = now)) }
+        }
     }
 
     /**

@@ -366,14 +366,16 @@ sp:Tringa solitaria	29200	S	Solitary Sandpiper	Tringa solitaria		SOSA	Sandpipers
 sp:Tringa brevipes	29300	S	Gray-tailed Tattler	Tringa brevipes		GTTA	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
 sp:Tringa incana	29400	S	Wandering Tattler	Tringa incana		WATA	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
 sp:Tringa flavipes	29500	S	Lesser Yellowlegs	Tringa flavipes		LEYE	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
-sp:Tringa semipalmata	29600	S	Willet	Tringa semipalmata		WILL	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Tringa inornata	29550	S	Prairie Willet	Tringa inornata	Willet|Western Willet	PRWI	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+sp:Tringa semipalmata	29600	S	Saltmarsh Willet	Tringa semipalmata	Willet|Eastern Willet	SAWI	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
+group:willet	29650	X	Prairie/Saltmarsh Willet	Tringa inornata/semipalmata			Sandpipers, Phalaropes, and Allies	Scolopacidae			A willet you couldn't tell to species. Saltmarsh Willets leave North America from November to February, so a winter willet is a Prairie Willet.
 sp:Tringa erythropus	29700	S	Spotted Redshank	Tringa erythropus		SPRE	Sandpipers, Phalaropes, and Allies	Scolopacidae	4		
 sp:Tringa nebularia	29800	S	Common Greenshank	Tringa nebularia		COMG	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
 sp:Tringa melanoleuca	29900	S	Greater Yellowlegs	Tringa melanoleuca		GRYE	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
 sp:Tringa totanus	30000	S	Common Redshank	Tringa totanus		CREH	Sandpipers, Phalaropes, and Allies	Scolopacidae	4		
 sp:Tringa glareola	30100	S	Wood Sandpiper	Tringa glareola		WOSA	Sandpipers, Phalaropes, and Allies	Scolopacidae	3		
 sp:Tringa stagnatilis	30200	S	Marsh Sandpiper	Tringa stagnatilis		MASA	Sandpipers, Phalaropes, and Allies	Scolopacidae	4		
-genus:Tringa	30250	G	Tringa sp.	Tringa sp.	yellowlegs		Sandpipers, Phalaropes, and Allies	Scolopacidae			Unidentified Tringa: Green Sandpiper, Solitary Sandpiper, Gray-tailed Tattler, Wandering Tattler, Lesser Yellowlegs, Willet, ...
+genus:Tringa	30250	G	Tringa sp.	Tringa sp.	yellowlegs		Sandpipers, Phalaropes, and Allies	Scolopacidae			Unidentified Tringa: Green Sandpiper, Solitary Sandpiper, Gray-tailed Tattler, Wandering Tattler, Lesser Yellowlegs, Prairie Willet, ...
 sp:Phalaropus tricolor	30300	S	Wilson's Phalarope	Phalaropus tricolor		WIPH	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
 sp:Phalaropus lobatus	30400	S	Red-necked Phalarope	Phalaropus lobatus		RNPH	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
 sp:Phalaropus fulicarius	30500	S	Red Phalarope	Phalaropus fulicarius		REPH	Sandpipers, Phalaropes, and Allies	Scolopacidae	1		
@@ -637,13 +639,14 @@ sp:Nycticorax nycticorax	51100	S	Black-crowned Night Heron	Nycticorax nycticorax
 sp:Nyctanassa violacea	51200	S	Yellow-crowned Night Heron	Nyctanassa violacea		YCNH	Bitterns, Herons, and Allies	Ardeidae	1		
 sp:Butorides virescens	51300	S	Green Heron	Butorides virescens		GRHE	Bitterns, Herons, and Allies	Ardeidae	1		
 sp:Ardeola bacchus	51400	S	Chinese Pond-Heron	Ardeola bacchus		CHPH	Bitterns, Herons, and Allies	Ardeidae	5		
-sp:Ardea alba	51500	S	Great Egret	Ardea alba		GREG	Bitterns, Herons, and Allies	Ardeidae	1		
+sp:Ardea egretta	51450	S	American Egret	Ardea egretta	Great Egret|American Great Egret	AMEG	Bitterns, Herons, and Allies	Ardeidae	1		
+sp:Ardea alba	51520	S	Great White Egret	Ardea alba	Great Egret	GWEG	Bitterns, Herons, and Allies	Ardeidae			
 sp:Ardea intermedia	51600	S	Medium Egret	Ardea intermedia		MEEG	Bitterns, Herons, and Allies	Ardeidae	5		
 sp:Ardea ibis	51700	S	Western Cattle-Egret	Ardea ibis		WECE	Bitterns, Herons, and Allies	Ardeidae	1		
 sp:Ardea coromanda	51800	S	Eastern Cattle-Egret	Ardea coromanda		EACE	Bitterns, Herons, and Allies	Ardeidae	5		
 sp:Ardea cinerea	51900	S	Gray Heron	Ardea cinerea		GRAH	Bitterns, Herons, and Allies	Ardeidae	4		
 sp:Ardea herodias	52000	S	Great Blue Heron	Ardea herodias		GBHE	Bitterns, Herons, and Allies	Ardeidae	1		
-genus:Ardea	52050	G	Ardea sp.	Ardea sp.	heron		Bitterns, Herons, and Allies	Ardeidae			Unidentified Ardea: Great Egret, Medium Egret, Western Cattle-Egret, Eastern Cattle-Egret, Gray Heron, Great Blue Heron
+genus:Ardea	52050	G	Ardea sp.	Ardea sp.	heron		Bitterns, Herons, and Allies	Ardeidae			Unidentified Ardea: American Egret, Great White Egret, Medium Egret, Western Cattle-Egret, Eastern Cattle-Egret, Gray Heron, Great Blue Heron
 group:heron	52060	X	heron/egret sp.	Ardeidae sp.			Bitterns, Herons, and Allies	Ardeidae			Any heron, egret or bittern
 sp:Gymnogyps californianus	52100	S	California Condor	Gymnogyps californianus		CACO	New World Vultures	Cathartidae	2		
 sp:Coragyps atratus	52200	S	Black Vulture	Coragyps atratus		BLVU	New World Vultures	Cathartidae	1		
@@ -836,7 +839,7 @@ sp:Tyrannus caudifasciatus	67100	S	Loggerhead Kingbird	Tyrannus caudifasciatus		
 sp:Tyrannus forficatus	67200	S	Scissor-tailed Flycatcher	Tyrannus forficatus		STFL	Tyrant Flycatchers	Tyrannidae	1		
 sp:Tyrannus savana	67300	S	Fork-tailed Flycatcher	Tyrannus savana		FTFL	Tyrant Flycatchers	Tyrannidae	3		
 genus:Tyrannus	67350	G	Tyrannus sp.	Tyrannus sp.	kingbird		Tyrant Flycatchers	Tyrannidae			Unidentified Tyrannus: Tropical Kingbird, Couch's Kingbird, Cassin's Kingbird, Thick-billed Kingbird, Western Kingbird, Eastern Kingbird, ...
-sp:Mitrephanes phaeocercus	67400	S	Tufted Flycatcher	Mitrephanes phaeocercus		TUFL	Tyrant Flycatchers	Tyrannidae	4		
+sp:Mitrephanes phaeocercus	67400	S	Tawny Tufted-Flycatcher	Mitrephanes phaeocercus	Tufted Flycatcher	TTFL	Tyrant Flycatchers	Tyrannidae	4		
 sp:Contopus cooperi	67500	S	Olive-sided Flycatcher	Contopus cooperi		OSFL	Tyrant Flycatchers	Tyrannidae	1		
 sp:Contopus pertinax	67600	S	Greater Pewee	Contopus pertinax		GRPE	Tyrant Flycatchers	Tyrannidae	2		
 sp:Contopus sordidulus	67700	S	Western Wood-Pewee	Contopus sordidulus		WEWP	Tyrant Flycatchers	Tyrannidae	1		
@@ -994,16 +997,16 @@ sp:Moho apicalis	80600	S	Oahu Oo	Moho apicalis		OAOO	Hawaiian Mohos	Mohoidae	6	1
 sp:Moho bishopi	80700	S	Bishop's Oo	Moho bishopi		BIOO	Hawaiian Mohos	Mohoidae	6	1	
 sp:Moho nobilis	80800	S	Hawaii Oo	Moho nobilis		HAOO	Hawaiian Mohos	Mohoidae	6	1	
 sp:Chaetoptila angustipluma	80900	S	Kioea	Chaetoptila angustipluma		KIOE	Hawaiian Mohos	Mohoidae	6	1	
-sp:Sitta canadensis	81000	S	Red-breasted Nuthatch	Sitta canadensis		RBNU	Nuthatches	Sittidae	1		
-sp:Sitta carolinensis	81100	S	White-breasted Nuthatch	Sitta carolinensis		WBNU	Nuthatches	Sittidae	1		
-sp:Sitta pygmaea	81200	S	Pygmy Nuthatch	Sitta pygmaea		PYNU	Nuthatches	Sittidae	1		
-sp:Sitta pusilla	81300	S	Brown-headed Nuthatch	Sitta pusilla		BHNU	Nuthatches	Sittidae	1		
+sp:Sitta carolinensis	81000	S	White-breasted Nuthatch	Sitta carolinensis		WBNU	Nuthatches	Sittidae	1		
+sp:Sitta pygmaea	81100	S	Pygmy Nuthatch	Sitta pygmaea		PYNU	Nuthatches	Sittidae	1		
+sp:Sitta pusilla	81200	S	Brown-headed Nuthatch	Sitta pusilla		BHNU	Nuthatches	Sittidae	1		
+sp:Sitta canadensis	81300	S	Red-breasted Nuthatch	Sitta canadensis		RBNU	Nuthatches	Sittidae	1		
 genus:Sitta	81350	G	Sitta sp.	Sitta sp.	nuthatch		Nuthatches	Sittidae			Unidentified Sitta: Red-breasted Nuthatch, White-breasted Nuthatch, Pygmy Nuthatch, Brown-headed Nuthatch
 sp:Certhia americana	81400	S	Brown Creeper	Certhia americana		BRCR	Creepers	Certhiidae	1		
 sp:Polioptila caerulea	81500	S	Blue-gray Gnatcatcher	Polioptila caerulea		BGGN	Gnatcatchers and Gnatwrens	Polioptilidae	1		
-sp:Polioptila melanura	81600	S	Black-tailed Gnatcatcher	Polioptila melanura		BTGN	Gnatcatchers and Gnatwrens	Polioptilidae	1		
-sp:Polioptila californica	81700	S	California Gnatcatcher	Polioptila californica		CAGN	Gnatcatchers and Gnatwrens	Polioptilidae	2		
-sp:Polioptila nigriceps	81800	S	Black-capped Gnatcatcher	Polioptila nigriceps		BCGN	Gnatcatchers and Gnatwrens	Polioptilidae	3		
+sp:Polioptila nigriceps	81600	S	Black-capped Gnatcatcher	Polioptila nigriceps		BCGN	Gnatcatchers and Gnatwrens	Polioptilidae	3		
+sp:Polioptila melanura	81700	S	Black-tailed Gnatcatcher	Polioptila melanura		BTGN	Gnatcatchers and Gnatwrens	Polioptilidae	1		
+sp:Polioptila californica	81800	S	California Gnatcatcher	Polioptila californica		CAGN	Gnatcatchers and Gnatwrens	Polioptilidae	2		
 genus:Polioptila	81850	G	Polioptila sp.	Polioptila sp.	gnatcatcher		Gnatcatchers and Gnatwrens	Polioptilidae			Unidentified Polioptila: Blue-gray Gnatcatcher, Black-tailed Gnatcatcher, California Gnatcatcher, Black-capped Gnatcatcher
 sp:Salpinctes obsoletus	81900	S	Rock Wren	Salpinctes obsoletus		ROWR	Wrens	Troglodytidae	1		
 sp:Catherpes mexicanus	82000	S	Canyon Wren	Catherpes mexicanus		CANW	Wrens	Troglodytidae	1		
@@ -1011,13 +1014,16 @@ sp:Thryophilus sinaloa	82100	S	Sinaloa Wren	Thryophilus sinaloa		SIWR	Wrens	Trog
 sp:Campylorhynchus brunneicapillus	82200	S	Cactus Wren	Campylorhynchus brunneicapillus		CACW	Wrens	Troglodytidae	1		
 sp:Thryomanes bewickii	82300	S	Bewick's Wren	Thryomanes bewickii		BEWR	Wrens	Troglodytidae	1		
 sp:Thryothorus ludovicianus	82400	S	Carolina Wren	Thryothorus ludovicianus		CARW	Wrens	Troglodytidae	1		
-sp:Troglodytes aedon	82500	S	Northern House Wren	Troglodytes aedon		NHWR	Wrens	Troglodytidae	1		
-sp:Troglodytes pacificus	82600	S	Pacific Wren	Troglodytes pacificus		PAWR	Wrens	Troglodytidae	1		
-sp:Troglodytes hiemalis	82700	S	Winter Wren	Troglodytes hiemalis		WIWR	Wrens	Troglodytidae	1		
-genus:Troglodytes	82750	G	Troglodytes sp.	Troglodytes sp.	wren		Wrens	Troglodytidae			Unidentified Troglodytes: Northern House Wren, Pacific Wren, Winter Wren
+sp:Troglodytes pacificus	82450	S	Pacific Wren	Nannus pacificus	Troglodytes pacificus	PAWR	Wrens	Troglodytidae	1		
+sp:Troglodytes hiemalis	82500	S	Winter Wren	Nannus hiemalis	Troglodytes hiemalis	WIWR	Wrens	Troglodytidae	1		
+genus:Nannus	82550	G	Nannus sp.	Nannus sp.	wren		Wrens	Troglodytidae			Unidentified Nannus: Pacific Wren, Winter Wren
+sp:Cistothorus paludicola	82600	S	Western Marsh Wren	Cistothorus paludicola	Marsh Wren|Western Marsh-Wren	WMWR	Wrens	Troglodytidae	1		
+sp:Cistothorus palustris	82700	S	Eastern Marsh Wren	Cistothorus palustris	Marsh Wren|Eastern Marsh-Wren	EMWR	Wrens	Troglodytidae	1		
 sp:Cistothorus stellaris	82800	S	Sedge Wren	Cistothorus stellaris		SEWR	Wrens	Troglodytidae	1		
-sp:Cistothorus palustris	82900	S	Marsh Wren	Cistothorus palustris		MAWR	Wrens	Troglodytidae	1		
-genus:Cistothorus	82950	G	Cistothorus sp.	Cistothorus sp.	wren		Wrens	Troglodytidae			Unidentified Cistothorus: Sedge Wren, Marsh Wren
+group:marsh-wren	82850	X	Eastern/Western Marsh Wren	Cistothorus palustris/paludicola			Wrens	Troglodytidae			A marsh wren you didn't hear sing. Western's song is a harsh, rattled trill; Eastern's is more musical and bubbling. Both occur from Wyoming and Nebraska south through central Texas.
+genus:Cistothorus	82860	G	Cistothorus sp.	Cistothorus sp.	wren		Wrens	Troglodytidae			Unidentified Cistothorus: Western Marsh Wren, Eastern Marsh Wren, Sedge Wren
+sp:Troglodytes aedon	82900	S	Northern House Wren	Troglodytes aedon		NHWR	Wrens	Troglodytidae	1		
+genus:Troglodytes	82950	G	Troglodytes sp.	Troglodytes sp.	wren		Wrens	Troglodytidae			Unidentified Troglodytes or Nannus: Northern House Wren, Pacific Wren, Winter Wren
 group:wren	82960	X	wren sp.	Troglodytidae sp.			Wrens	Troglodytidae			Any wren
 sp:Melanotis caerulescens	83000	S	Blue Mockingbird	Melanotis caerulescens		BLMO	Mockingbirds and Thrashers	Mimidae	5		
 sp:Dumetella carolinensis	83100	S	Gray Catbird	Dumetella carolinensis		GRCA	Mockingbirds and Thrashers	Mimidae	1		
@@ -1070,7 +1076,7 @@ sp:Turdus grayi	87200	S	Clay-colored Thrush	Turdus grayi		CCTH	Thrushes	Turdidae
 sp:Turdus assimilis	87300	S	White-throated Thrush	Turdus assimilis		WTTH	Thrushes	Turdidae	4		
 sp:Turdus rufopalliatus	87400	S	Rufous-backed Robin	Turdus rufopalliatus		RBRO	Thrushes	Turdidae	3		
 sp:Turdus migratorius	87500	S	American Robin	Turdus migratorius		AMRO	Thrushes	Turdidae	1		
-sp:Turdus plumbeus	87600	S	Red-legged Thrush	Turdus plumbeus		RLTH	Thrushes	Turdidae	5		
+sp:Turdus plumbeus	87600	S	Western Red-legged Thrush	Turdus plumbeus	Red-legged Thrush	WRLT	Thrushes	Turdidae	5		
 genus:Turdus	87650	G	Turdus sp.	Turdus sp.			Thrushes	Turdidae			Unidentified Turdus: Mistle Thrush, Eurasian Blackbird, Eyebrowed Thrush, Dusky Thrush, Naumann's Thrush, Fieldfare, ...
 sp:Ixoreus naevius	87700	S	Varied Thrush	Ixoreus naevius		VATH	Thrushes	Turdidae	1		
 sp:Ridgwayia pinicola	87800	S	Aztec Thrush	Ridgwayia pinicola		AZTH	Thrushes	Turdidae	4		
@@ -1373,9 +1379,9 @@ sp:Cardellina canadensis	112900	S	Canada Warbler	Cardellina canadensis		CAWA	Woo
 sp:Cardellina pusilla	113000	S	Wilson's Warbler	Cardellina pusilla		WIWA	Wood-Warblers	Parulidae	1		
 sp:Cardellina rubrifrons	113100	S	Red-faced Warbler	Cardellina rubrifrons		RFWA	Wood-Warblers	Parulidae	2		
 genus:Cardellina	113150	G	Cardellina sp.	Cardellina sp.	warbler		Wood-Warblers	Parulidae			Unidentified Cardellina: Canada Warbler, Wilson's Warbler, Red-faced Warbler
-sp:Myioborus pictus	113200	S	Painted Redstart	Myioborus pictus		PARE	Wood-Warblers	Parulidae	2		
-sp:Myioborus miniatus	113300	S	Slate-throated Redstart	Myioborus miniatus		STRE	Wood-Warblers	Parulidae	4		
-genus:Myioborus	113350	G	Myioborus sp.	Myioborus sp.			Wood-Warblers	Parulidae			Unidentified Myioborus: Painted Redstart, Slate-throated Redstart
+sp:Myioborus pictus	113200	S	Painted Whitestart	Myioborus pictus	Painted Redstart	PAWH	Wood-Warblers	Parulidae	2		
+sp:Myioborus miniatus	113300	S	Slate-throated Whitestart	Myioborus miniatus	Slate-throated Redstart	STWH	Wood-Warblers	Parulidae	4		
+genus:Myioborus	113350	G	Myioborus sp.	Myioborus sp.	whitestart|redstart		Wood-Warblers	Parulidae			Unidentified Myioborus: Painted Whitestart, Slate-throated Whitestart
 group:warbler	113360	X	warbler sp.	Parulidae sp.			Wood-Warblers	Parulidae			Any wood-warbler
 sp:Piranga flava	113400	S	Hepatic Tanager	Piranga flava		HETA	Cardinals, Piranga Tanagers and Allies	Cardinalidae	2		
 sp:Piranga rubra	113500	S	Summer Tanager	Piranga rubra		SUTA	Cardinals, Piranga Tanagers and Allies	Cardinalidae	1		

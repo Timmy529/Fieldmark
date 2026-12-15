@@ -10,8 +10,8 @@ import android.content.Context
  */
 object TaxonomySeeder {
     /** Bump whenever taxonomy.tsv or guide/extra.tsv is regenerated. */
-    const val VERSION = "aba-8.19-r2"
-    const val SOURCE = "ABA Checklist v8.19 (January 2026)"
+    const val VERSION = "aba-8.19+2026"
+    const val SOURCE = "ABA Checklist v8.19 (January 2026), updated for the 2026 AOS and eBird changes"
 
     suspend fun seedIfNeeded(context: Context, dao: TaxonDao, prefs: Prefs) {
         if (prefs.taxonomyVersion == VERSION) return

@@ -85,7 +85,8 @@ class TaxonSearchTest {
     }
 
     @Test fun indexCoversAbaList() {
-        assertEquals(1161, index.taxa.count { it.kind == TaxonKind.SPECIES })
+        // ABA v8.19 (1,161) plus the 2026 splits: Prairie Willet, American Egret, Western Marsh Wren.
+        assertEquals(1164, index.taxa.count { it.kind == TaxonKind.SPECIES })
         assertEquals(index.taxa.size, index.taxa.map { it.id }.toSet().size)
     }
 }

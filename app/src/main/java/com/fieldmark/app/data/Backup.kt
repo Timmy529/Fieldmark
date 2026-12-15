@@ -32,6 +32,7 @@ object Backup {
             .put("format", FORMAT)
             .put("version", VERSION)
             .put("exportedAt", System.currentTimeMillis())
+            .put("taxonomy", TaxonomySplits.VERSION)
             .put("settings", JSONObject().put("heardOnlyCounts", repo.prefs.lifeListRule.value.heardOnlyCounts))
             .put("customTaxa", JSONArray().apply { repo.customTaxa().forEach { put(taxonJson(it)) } })
             .put("taxa", JSONArray().apply {
@@ -112,6 +113,8 @@ object Backup {
             )
         }
         val customIds = custom.map { it.id }.toSet()
+        // Backups from before the 2026 splits hold e.g. "Willet" under the key Saltmarsh Willet now uses.
+        val preSplit = root.optString("taxonomy") < TaxonomySplits.VERSION
         val lists = root.optJSONArray("checklists").objects().map { o ->
             val checklist = Checklist(
                 uuid = o.optString("uuid"),
@@ -132,12 +135,15 @@ object Backup {
                 createdAt = o.optLong("createdAt", System.currentTimeMillis()),
                 updatedAt = o.optLong("updatedAt", System.currentTimeMillis()),
             )
+            val place = checklist.place()
             val observations = o.optJSONArray("observations").objects().mapNotNull { ob ->
                 var taxonId = ob.getString("taxonId")
                 if (taxonId !in byId && taxonId !in customIds) {
                     // The species list changed since the backup; match by scientific name.
                     taxonId = bySci[ob.optString("scientificName").lowercase()]?.id ?: return@mapNotNull null
                 }
+                taxonId = if (preSplit) TaxonomySplits.migrate(taxonId, place)
+                else TaxonomySplits.migrateNamed(taxonId, ob.optString("commonName"), place)
                 Observation(
                     checklistId = 0,
                     taxonId = taxonId,

@@ -365,7 +365,9 @@ sp:Tringa solitaria	solsan	3875	Solitary sandpiper
 sp:Tringa brevipes	gyttat1	144489	Grey-tailed tattler
 sp:Tringa incana	wantat1	144490	Wandering tattler
 sp:Tringa flavipes	lesyel	3893	Lesser yellowlegs
+sp:Tringa inornata	willet1	144491	Willet
 sp:Tringa semipalmata	willet1	144491	Willet
+group:willet			
 sp:Tringa erythropus	spored	3882	Spotted redshank
 sp:Tringa nebularia	comgre	3878	Common greenshank
 sp:Tringa melanoleuca	greyel	3892	Greater yellowlegs
@@ -636,6 +638,7 @@ sp:Nycticorax nycticorax	bcnher	4981	Black-crowned night heron
 sp:Nyctanassa violacea	ycnher	4999	Yellow-crowned night heron
 sp:Butorides virescens	grnher	5020	Green heron
 sp:Ardeola bacchus	chpher1	4990	Chinese pond heron
+sp:Ardea egretta	greegr	144455	Great egret
 sp:Ardea alba	greegr	144455	Great egret
 sp:Ardea intermedia	integr1	558445	Medium egret
 sp:Ardea ibis	categr1	411086	Western cattle egret
@@ -993,16 +996,16 @@ sp:Moho apicalis	oahoo		Oʻahu ʻōʻō
 sp:Moho bishopi	bisoo		Bishop's ʻōʻō
 sp:Moho nobilis	hawoo		Hawaiʻi ʻōʻō
 sp:Chaetoptila angustipluma	kioea		Kioea
-sp:Sitta canadensis	rebnut	14823	Red-breasted nuthatch
 sp:Sitta carolinensis	whbnut	14801	White-breasted nuthatch
 sp:Sitta pygmaea	pygnut	14816	Pygmy nuthatch
 sp:Sitta pusilla	bnhnut	14825	Brown-headed nuthatch
+sp:Sitta canadensis	rebnut	14823	Red-breasted nuthatch
 genus:Sitta	nuthat1		
 sp:Certhia americana	brncre	7458	Brown creeper
 sp:Polioptila caerulea	buggna	7493	Blue-gray gnatcatcher
+sp:Polioptila nigriceps	bkcgna	7491	Black-capped gnatcatcher
 sp:Polioptila melanura	bktgna	7498	Black-tailed gnatcatcher
 sp:Polioptila californica	calgna	7497	California gnatcatcher
-sp:Polioptila nigriceps	bkcgna	7491	Black-capped gnatcatcher
 genus:Polioptila	gnatca1		Polioptila
 sp:Salpinctes obsoletus	rocwre	7486	Rock wren
 sp:Catherpes mexicanus	canwre	7464	Canyon wren
@@ -1010,13 +1013,16 @@ sp:Thryophilus sinaloa	sinwre1	144868	Sinaloa wren
 sp:Campylorhynchus brunneicapillus	cacwre	7470	Cactus wren
 sp:Thryomanes bewickii	bewwre	7576	Bewick's wren
 sp:Thryothorus ludovicianus	carwre	7513	Carolina wren
-sp:Troglodytes aedon	houwre	7562	Northern house wren
 sp:Troglodytes pacificus	pacwre1	144882	Pacific wren
 sp:Troglodytes hiemalis	winwre3	144883	Winter wren
-genus:Troglodytes			
-sp:Cistothorus stellaris	sedwre1	1286843	Sedge wren
+genus:Nannus			
+sp:Cistothorus paludicola	marwre	7601	Marsh wren
 sp:Cistothorus palustris	marwre	7601	Marsh wren
+sp:Cistothorus stellaris	sedwre1	1286843	Sedge wren
+group:marsh-wren			
 genus:Cistothorus			Cistothorus
+sp:Troglodytes aedon	houwre	7562	Northern house wren
+genus:Troglodytes			
 group:wren	wren1		
 sp:Melanotis caerulescens	blumoc	15035	Blue mockingbird
 sp:Dumetella carolinensis	grycat	14995	Gray catbird

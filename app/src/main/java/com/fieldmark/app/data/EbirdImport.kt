@@ -150,8 +150,11 @@ object EbirdImport {
             ).joinToString(", ")
             val notes = listOf(first.at(cComments), "Imported from eBird ($sub" + (if (effort.isNotBlank()) " · $effort" else "") + ")")
                 .filter { it.isNotBlank() }.joinToString("\n")
+            // Older exports (and eBird's single Great Egret) use names since split; sort them by place.
+            val place = TaxonomySplits.Place(Regions.normalize(state), first.at(cLat).toDoubleOrNull(), first.at(cLon).toDoubleOrNull(), day)
             val observations = rs.map { r ->
-                val (taxonId, extra) = resolve(r.at(cCommon), r.at(cSci))
+                val (resolved, extra) = resolve(r.at(cCommon), r.at(cSci))
+                val taxonId = TaxonomySplits.migrateNamed(resolved, r.at(cCommon), place)
                 val description = listOf(
                     r.at(cDetails),
                     extra,
