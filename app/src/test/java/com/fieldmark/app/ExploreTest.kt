@@ -80,6 +80,18 @@ class ExploreTest {
     }
 
     @Test
+    fun bundledPhotosBelongToKnownTaxa() {
+        val photos = File("src/main/assets/guide/photos.tsv").readLines().filter { it.isNotBlank() }
+        val ids = taxa.map { it.id }.toSet()
+        photos.forEach { line ->
+            val (id, photo) = BirdPhoto.parse(line) ?: error("Bad line: $line")
+            assertTrue(id, id in ids)
+            assertTrue(line, photo.artist.isNotBlank() && photo.license.isNotBlank())
+        }
+        assertTrue("only ${photos.size} photos", photos.size > 900)
+    }
+
+    @Test
     fun mapProjectionRoundTripsAndZoomKeepsThePointUnderYourFinger() {
         assertEquals(30.27, Mercator.lat(Mercator.y(30.27)), 1e-6)
         assertEquals(-97.74, Mercator.lon(Mercator.x(-97.74)), 1e-6)
