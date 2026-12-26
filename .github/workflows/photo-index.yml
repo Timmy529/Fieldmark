@@ -1,0 +1,29 @@
+name: Photo index
+
+# Rebuilds app/src/main/assets/guide/photos.tsv from Wikipedia and commits it to the same branch.
+on:
+  workflow_dispatch:
+  push:
+    branches-ignore: [main]
+    paths: [tools/build_photos.py, .github/workflows/photo-index.yml]
+
+permissions:
+  contents: write
+
+concurrency: photo-index-${{ github.ref }}
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 -u tools/build_photos.py "$RUNNER_TEMP/wiki"
+      - name: Commit the index if it changed
+        run: |
+          git add app/src/main/assets/guide/photos.tsv
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Rebuild the Wikipedia photo index"
+          git push

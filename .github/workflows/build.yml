@@ -4,6 +4,8 @@ on:
   push:
     branches: ["**"]
   pull_request:
+  release:
+    types: [published]
   workflow_dispatch:
 
 permissions:
@@ -33,10 +35,11 @@ jobs:
           path: app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
 
-  # Publishes a release whenever main has a versionName that hasn't been released yet.
+  # Publishes a release whenever main has a versionName that hasn't been released yet, and attaches
+  # the APK to releases made by hand.
   release:
     needs: build
-    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    if: github.event_name == 'release' || (github.ref == 'refs/heads/main' && github.event_name != 'pull_request')
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
@@ -46,20 +49,33 @@ jobs:
       GH_REPO: ${{ github.repository }}
     steps:
       - uses: actions/checkout@v7
-      - name: Look for an existing release
+      - name: Decide what to release
         id: version
+        env:
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: |
           version=$(sed -nE 's/^ *versionName = "([^"]+)".*/\1/p' app/build.gradle.kts)
           test -n "$version" || { echo "::error::No versionName in app/build.gradle.kts"; exit 1; }
-          echo "version=$version" >> "$GITHUB_OUTPUT"
-          if gh api "repos/$GH_REPO/releases/tags/v$version" --silent 2>err.txt; then
-            echo "Fieldmark $version is already released." >> "$GITHUB_STEP_SUMMARY"
-            echo "needed=false" >> "$GITHUB_OUTPUT"
-          elif grep -q "HTTP 404" err.txt; then
-            echo "needed=true" >> "$GITHUB_OUTPUT"
+          needed=true
+          if [ -n "$RELEASE_TAG" ]; then
+            # A release made by hand: attach the APK to it. The app compares the tag with its own
+            # version, so they have to match or phones would be offered the same update forever.
+            if [ "${RELEASE_TAG#v}" != "$version" ]; then
+              echo "::error::Release $RELEASE_TAG was made from code whose versionName is $version. Raise versionName first, or fix the tag."
+              exit 1
+            fi
           else
-            cat err.txt; exit 1
+            for tag in "v$version" "$version"; do
+              if gh api "repos/$GH_REPO/releases/tags/$tag" --silent 2>err.txt; then
+                echo "Release $tag already exists." >> "$GITHUB_STEP_SUMMARY"
+                needed=false
+              elif ! grep -q "HTTP 404" err.txt; then
+                cat err.txt; exit 1
+              fi
+            done
           fi
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          echo "needed=$needed" >> "$GITHUB_OUTPUT"
       - name: Restore the signing key
         if: steps.version.outputs.needed == 'true'
         env:
@@ -88,7 +104,12 @@ jobs:
         if: steps.version.outputs.needed == 'true'
         env:
           VERSION: ${{ steps.version.outputs.version }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: |
           cp app/build/outputs/apk/release/app-release.apk "Fieldmark-$VERSION.apk"
-          gh release create "v$VERSION" "Fieldmark-$VERSION.apk" "Fieldmark Desktop.html" \
-            --target "$GITHUB_SHA" --title "Fieldmark $VERSION" --generate-notes
+          if [ -n "$RELEASE_TAG" ]; then
+            gh release upload "$RELEASE_TAG" "Fieldmark-$VERSION.apk" "Fieldmark Desktop.html" --clobber
+          else
+            gh release create "v$VERSION" "Fieldmark-$VERSION.apk" "Fieldmark Desktop.html" \
+              --target "$GITHUB_SHA" --title "Fieldmark $VERSION" --generate-notes
+          fi

@@ -131,6 +131,8 @@ over your copy.
 To publish a release, raise `versionCode` and `versionName` in `app/build.gradle.kts` and get that onto
 `main`. If there's no release for that version yet, the workflow signs the APK and publishes it with
 `Fieldmark Desktop.html`, and phones find it under Check for updates.
+If you make the release yourself on GitHub instead, the workflow attaches the APK to it a few minutes
+later; the tag has to match `versionName` (`1.3.1` or `v1.3.1`).
 
 **One-time setup:** GitHub needs the signing key. On the PC that built your installed copy, run this in
 PowerShell to copy the key as text:
@@ -150,7 +152,7 @@ phone would refuse. Keep a private copy of `debug.keystore`, and never commit it
 | Species list (new ABA checklist) | `python tools/build_taxonomy.py ABA_Checklist-X.YY.csv national_county2020.txt`, then bump `TaxonomySeeder.VERSION` |
 | eBird codes, state species lists, descriptions | `python tools/build_guide.py ebird_taxonomy.csv <cache folder>` (uses the iNaturalist and Wikipedia APIs; results are cached) |
 | 2026 splits and renames | `python tools/taxonomy_2026.py` after the two above, until an ABA checklist includes them |
-| Wikipedia photo index and credits | `python tools/build_photos.py <cache folder>` last (takes about an hour: Wikipedia limits how fast it can be read) |
+| Wikipedia photo index and credits | `python tools/build_photos.py <cache folder>` last, or run the **Photo index** workflow on GitHub, which commits the result (slow: Wikipedia limits how fast it can be read) |
 | County/province boundaries (phone, Explore map + desktop) | `python tools/build_geo.py cb_2020_us_county_500k.kml national_county2020.txt ne_10m_admin_1.geojson` |
 
 Re-run `tools/build_desktop.py` after any of these so the desktop page picks up the changes.
