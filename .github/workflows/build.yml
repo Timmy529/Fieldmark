@@ -1,0 +1,94 @@
+name: Build
+
+on:
+  push:
+    branches: ["**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: gradle/actions/setup-gradle@v6
+      - name: Test and build
+        run: ./gradlew :app:testDebugUnitTest :app:assembleRelease --stacktrace
+      # Signed with this runner's throwaway key: for trying out, not for updating an installed copy.
+      - uses: actions/upload-artifact@v7
+        with:
+          name: fieldmark-test-apk
+          path: app/build/outputs/apk/release/app-release.apk
+          if-no-files-found: error
+
+  # Publishes a release whenever main has a versionName that hasn't been released yet.
+  release:
+    needs: build
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Look for an existing release
+        id: version
+        run: |
+          version=$(sed -nE 's/^ *versionName = "([^"]+)".*/\1/p' app/build.gradle.kts)
+          test -n "$version" || { echo "::error::No versionName in app/build.gradle.kts"; exit 1; }
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+          if gh api "repos/$GH_REPO/releases/tags/v$version" --silent 2>err.txt; then
+            echo "Fieldmark $version is already released." >> "$GITHUB_STEP_SUMMARY"
+            echo "needed=false" >> "$GITHUB_OUTPUT"
+          elif grep -q "HTTP 404" err.txt; then
+            echo "needed=true" >> "$GITHUB_OUTPUT"
+          else
+            cat err.txt; exit 1
+          fi
+      - name: Restore the signing key
+        if: steps.version.outputs.needed == 'true'
+        env:
+          KEYSTORE: ${{ secrets.DEBUG_KEYSTORE_BASE64 }}
+        run: |
+          if [ -z "$KEYSTORE" ]; then
+            echo "::error::Add the DEBUG_KEYSTORE_BASE64 secret first (see Releases in README.md). Without it the APK couldn't update an installed copy."
+            exit 1
+          fi
+          mkdir -p ~/.android
+          printf '%s' "$KEYSTORE" | base64 --decode --ignore-garbage > ~/.android/debug.keystore
+          keytool -list -keystore ~/.android/debug.keystore -storepass android -alias androiddebugkey
+      - uses: actions/setup-java@v6
+        if: steps.version.outputs.needed == 'true'
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: gradle/actions/setup-gradle@v6
+        if: steps.version.outputs.needed == 'true'
+      - name: Build
+        if: steps.version.outputs.needed == 'true'
+        run: |
+          ./gradlew :app:assembleRelease --stacktrace
+          python3 tools/build_desktop.py
+      - name: Publish
+        if: steps.version.outputs.needed == 'true'
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          cp app/build/outputs/apk/release/app-release.apk "Fieldmark-$VERSION.apk"
+          gh release create "v$VERSION" "Fieldmark-$VERSION.apk" "Fieldmark Desktop.html" \
+            --target "$GITHUB_SHA" --title "Fieldmark $VERSION" --generate-notes

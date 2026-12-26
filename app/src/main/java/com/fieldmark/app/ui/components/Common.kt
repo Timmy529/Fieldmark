@@ -226,14 +226,13 @@ fun FlagBadge(flag: Flag) {
     else Badge(flag.text, cs.errorContainer, cs.onErrorContainer)
 }
 
-/** A species row: common name, scientific name, badges, and an optional trailing slot. */
+/** A species row: photo (when they're on), common and scientific name, badges, and an optional trailing slot. */
 @Composable
 fun TaxonRow(
     taxon: Taxon,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     supporting: String? = null,
-    leading: (@Composable () -> Unit)? = null,
     trailing: (@Composable () -> Unit)? = null,
     /** Extra badge after the name, e.g. "Lifer" or "Unusual in TX". */
     flag: Flag? = null,
@@ -246,8 +245,8 @@ fun TaxonRow(
             .padding(horizontal = 16.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        if (leading != null) {
-            leading()
+        if (LocalPhotosOn.current) {
+            BirdThumb(taxon.id)
             Spacer(Modifier.width(12.dp))
         }
         Column(Modifier.weight(1f)) {
@@ -360,13 +359,34 @@ fun BarRow(
     valueText: String,
     onClick: () -> Unit,
     sublabel: String? = null,
+    /** Shows this bird's photo beside the bar. */
+    taxonId: String? = null,
 ) {
-    Column(
+    Row(
         Modifier
             .fillMaxWidth()
             .clickable(onClick = onClick)
             .padding(horizontal = 16.dp, vertical = 6.dp),
+        verticalAlignment = Alignment.CenterVertically,
     ) {
+        if (taxonId != null && LocalPhotosOn.current) {
+            BirdThumb(taxonId, size = 40.dp)
+            Spacer(Modifier.width(12.dp))
+        }
+        BarContent(label, value, max, valueText, sublabel, Modifier.weight(1f))
+    }
+}
+
+@Composable
+private fun BarContent(
+    label: String,
+    value: Float,
+    max: Float,
+    valueText: String,
+    sublabel: String?,
+    modifier: Modifier,
+) {
+    Column(modifier) {
         Row(verticalAlignment = Alignment.Bottom) {
             Text(
                 label, style = MaterialTheme.typography.bodyMedium, maxLines = 1,

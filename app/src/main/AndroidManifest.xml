@@ -2,10 +2,16 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
     <!-- Location fills in county/state for a new list (looked up offline from bundled maps).
-         Fieldmark has no internet permission: your lists can't leave the phone unless you
-         export them yourself. -->
+         Your lists never leave the phone unless you export them yourself. -->
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <!-- Downloads only: Wikipedia photos, Explore's nearby sightings (both switched off together in
+         Settings) and app updates when you ask for them. Everything else works without it, so it's
+         fine to block network access for Fieldmark on phones that allow that (see data/Online.kt). -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Lets Settings > Check for updates open a downloaded update; Android still asks you first. -->
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES" />
 
     <queries>
         <!-- Lets the field-guide links detect and open the Sibley and Merlin apps. -->
@@ -39,6 +45,17 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <!-- Hands a downloaded update to Android's installer. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
     </application>
 
 </manifest>

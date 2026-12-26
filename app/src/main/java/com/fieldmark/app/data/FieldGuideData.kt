@@ -4,6 +4,7 @@ import android.content.Context
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.FileInputStream
+import java.net.URLEncoder
 import java.nio.ByteBuffer
 import java.util.zip.InflaterInputStream
 
@@ -15,6 +16,41 @@ data class WikiEntry(
     val sections: List<Pair<String, String>>,
     val facts: List<String>,
 )
+
+/** The lead photo of a species' Wikipedia article. Only this description is bundled, not the picture. */
+data class BirdPhoto(
+    /** Path under upload.wikimedia.org/wikipedia/, with "{w}" where the thumbnail width goes. */
+    private val path: String,
+    private val width: Int,
+    val artist: String,
+    val license: String,
+    private val fileName: String,
+) {
+    /** The picture at roughly [target] pixels wide: the largest standard size up to that. */
+    fun url(target: Int): String {
+        val w = SIZES.lastOrNull { it <= target && it < width } ?: SIZES.first()
+        return "https://upload.wikimedia.org/wikipedia/" + path.replace("{w}", w.toString())
+    }
+
+    /** The photo's own page, with its full credit and license. */
+    val pageUrl: String
+        get() = "https://commons.wikimedia.org/wiki/File:" +
+            URLEncoder.encode(fileName.replace(' ', '_'), "UTF-8")
+
+    companion object {
+        /** Wikimedia only serves thumbnails in set widths; others are refused. */
+        private val SIZES = listOf(250, 330, 500, 960, 1280)
+        const val THUMB = 250
+        const val LARGE = 960
+
+        /** Parses a line of guide/photos.tsv into a taxon id and its photo. */
+        fun parse(line: String): Pair<String, BirdPhoto>? {
+            val c = line.split('\t')
+            if (c.size < 6) return null
+            return c[0] to BirdPhoto(c[1], c[2].toIntOrNull() ?: 0, c[3], c[4], c[5])
+        }
+    }
+}
 
 /**
  * Read-only data bundled with the app by tools/build_guide.py: Wikipedia text and the species
@@ -48,6 +84,20 @@ class FieldGuideData(private val context: Context) {
     fun regionSpecies(state: String): Map<String, Int>? = regions[state]
 
     val regionCodes: Set<String> get() = regions.keys
+
+    /** Taxon id -> its Wikipedia photo (tools/build_photos.py). */
+    private val photos: Map<String, BirdPhoto> by lazy {
+        context.assets.open("guide/photos.tsv").bufferedReader().useLines { lines ->
+            lines.mapNotNull(BirdPhoto::parse).toMap()
+        }
+    }
+
+    fun photo(taxonId: String): BirdPhoto? = photos[taxonId]
+
+    /** Loads the photo index ahead of time, so the first list that shows photos doesn't wait for it. */
+    fun warmUp() {
+        photos
+    }
 
     /** wiki.fmw layout: entries are stored in zlib-compressed blocks of [blockSize] rows. */
     private class WikiIndex(val blockSize: Int, val offsets: IntArray, val lengths: IntArray)

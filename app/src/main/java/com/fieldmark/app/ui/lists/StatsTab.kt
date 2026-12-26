@@ -184,6 +184,7 @@ fun StatsTab(
             }
             items(heardOnly, key = { "ho-" + it.taxonId }) { t ->
                 BarRow(
+                    taxonId = t.taxonId,
                     label = t.commonName,
                     value = t.heardRecords.toFloat(),
                     max = heardOnly.maxOf { it.heardRecords }.toFloat(),
@@ -218,6 +219,7 @@ private fun LazyListScope.rankedSection(
     }
     items(rows, key = { "$title-${it.taxonId}" }) { t ->
         BarRow(
+            taxonId = t.taxonId,
             label = t.commonName,
             value = value(t).toFloat(),
             max = max,

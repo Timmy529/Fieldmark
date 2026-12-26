@@ -94,6 +94,10 @@ class BirdIndexViewModel(app: FieldmarkApplication) : ViewModel() {
     fun regionSpecies(): Map<String, Int>? = guideData.regionSpecies(region)
 
     fun setShowHawaii(value: Boolean) = repo.prefs.setShowHawaii(value)
+
+    val onlinePermitted = app.online.permitted
+    val onlineFeatures = repo.prefs.onlineFeatures
+    fun setOnlineFeatures(value: Boolean) = repo.prefs.setOnlineFeatures(value)
 }
 
 @Composable
@@ -103,6 +107,8 @@ fun BirdIndexScreen(onOpenSpecies: (String) -> Unit, onNewCustom: (String) -> Un
     val index by vm.index.collectAsState()
     val showHawaii by vm.showHawaii.collectAsState()
     val tallies by vm.tallies.collectAsState()
+    val onlinePermitted by vm.onlinePermitted.collectAsState()
+    val onlineFeatures by vm.onlineFeatures.collectAsState()
     var menuOpen by remember { mutableStateOf(false) }
     var regionMenuOpen by remember { mutableStateOf(false) }
     val regionSpecies = remember(vm.region) { vm.regionSpecies() }
@@ -124,6 +130,12 @@ fun BirdIndexScreen(onOpenSpecies: (String) -> Unit, onNewCustom: (String) -> Un
                             text = { Text("Include Hawaii-only birds") },
                             leadingIcon = { Checkbox(checked = showHawaii, onCheckedChange = null) },
                             onClick = { vm.setShowHawaii(!showHawaii) },
+                        )
+                        DropdownMenuItem(
+                            text = { Text("Wikipedia photos") },
+                            leadingIcon = { Checkbox(checked = onlineFeatures && onlinePermitted, onCheckedChange = null, enabled = onlinePermitted) },
+                            enabled = onlinePermitted,
+                            onClick = { vm.setOnlineFeatures(!onlineFeatures) },
                         )
                     }
                 },
@@ -305,7 +317,7 @@ fun BirdIndexScreen(onOpenSpecies: (String) -> Unit, onNewCustom: (String) -> Un
 }
 
 @Composable
-private fun RecordedMark(tally: SpeciesTally) {
+internal fun RecordedMark(tally: SpeciesTally) {
     val counted = tally.onLifeList || !tally.countsAsSpecies
     Row(verticalAlignment = Alignment.CenterVertically) {
         Text(

@@ -13,4 +13,10 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         setContent { FieldmarkTheme { FieldmarkNav() } }
     }
+
+    override fun onStart() {
+        super.onStart()
+        // Network access may have been allowed or blocked in Android's settings meanwhile.
+        (application as FieldmarkApplication).online.refresh()
+    }
 }

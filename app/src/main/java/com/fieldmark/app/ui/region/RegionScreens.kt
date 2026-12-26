@@ -51,6 +51,8 @@ import com.fieldmark.app.domain.LifeListRule
 import com.fieldmark.app.domain.SpeciesTally
 import com.fieldmark.app.domain.tallyCounties
 import com.fieldmark.app.domain.tallySpecies
+import com.fieldmark.app.ui.components.BirdThumb
+import com.fieldmark.app.ui.components.LocalPhotosOn
 import com.fieldmark.app.ui.components.SectionHeader
 import com.fieldmark.app.ui.components.StatTile
 import com.fieldmark.app.ui.components.app
@@ -206,6 +208,10 @@ private fun TallyRow(t: SpeciesTally, onClick: () -> Unit) {
             .padding(horizontal = 16.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
+        if (LocalPhotosOn.current) {
+            BirdThumb(t.taxonId)
+            Spacer(Modifier.width(12.dp))
+        }
         Column(Modifier.weight(1f)) {
             Text(t.commonName, style = MaterialTheme.typography.bodyLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
             Text(

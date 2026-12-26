@@ -57,14 +57,15 @@ import androidx.compose.ui.unit.dp
 import com.fieldmark.app.data.Taxon
 import com.fieldmark.app.data.TaxonKind
 import com.fieldmark.app.data.WikiEntry
+import com.fieldmark.app.ui.components.BirdHero
 import com.fieldmark.app.ui.components.SectionHeader
 import com.fieldmark.app.ui.components.app
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
 /**
- * Outbound field-guide links. Photos and sounds stay in Merlin, the Macaulay Library and the
- * other guides; Fieldmark just opens the right page so the app stays small and offline.
+ * Outbound field-guide links. Sounds and more photos stay in Merlin, the Macaulay Library and the
+ * other guides; Fieldmark just opens the right page so the app stays small.
  */
 object FieldGuides {
     const val SIBLEY_PACKAGE = "com.mydigitalearth.sibleybirds"
@@ -328,6 +329,7 @@ fun FieldGuideSheet(t: Taxon, onDismiss: () -> Unit) {
                 )
             }
             Spacer(Modifier.height(12.dp))
+            BirdHero(t, Modifier.padding(start = 16.dp, end = 16.dp, bottom = 8.dp), height = 200.dp)
             SibleyButtons(t)
             wiki?.let {
                 Spacer(Modifier.height(8.dp))
