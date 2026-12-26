@@ -18,7 +18,7 @@ enum class ListSort(val label: String) {
     DURATION("Longest outing"),
 }
 
-/** When the app may download field-guide photos and sounds. */
+/** The app's settings, stored on the phone. */
 class Prefs(context: Context) {
     private val sp = context.getSharedPreferences("fieldmark", Context.MODE_PRIVATE)
 
@@ -39,6 +39,17 @@ class Prefs(context: Context) {
     fun setShowHawaii(value: Boolean) {
         sp.edit { putBoolean("showHawaii", value) }
         _showHawaii.value = value
+    }
+
+    /**
+     * Wikipedia photos and Explore's nearby sightings. Off means Fieldmark works entirely offline.
+     * Check [Online.enabled] rather than this, since Android can also block network access.
+     */
+    private val _onlineFeatures = bool("onlineFeatures", true)
+    val onlineFeatures: StateFlow<Boolean> = _onlineFeatures.asStateFlow()
+    fun setOnlineFeatures(value: Boolean) {
+        sp.edit { putBoolean("onlineFeatures", value) }
+        _onlineFeatures.value = value
     }
 
     private val _listSort = MutableStateFlow(

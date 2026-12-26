@@ -12,8 +12,8 @@ android {
         applicationId = "com.fieldmark.app"
         minSdk = 26
         targetSdk = 36
-        versionCode = 5
-        versionName = "1.2.0"
+        versionCode = 6
+        versionName = "1.3.0"
     }
 
     buildTypes {
@@ -65,6 +65,11 @@ dependencies {
     ksp(libs.androidx.room.compiler)
 
     implementation(libs.androidx.documentfile)
+
+    // Wikipedia photos, and the app's other (optional) web requests
+    implementation(libs.coil.compose)
+    implementation(libs.coil.network.okhttp)
+    implementation(libs.okhttp)
 
     testImplementation(libs.junit)
 }

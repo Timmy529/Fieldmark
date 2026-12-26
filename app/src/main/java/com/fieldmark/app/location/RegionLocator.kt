@@ -1,7 +1,6 @@
 package com.fieldmark.app.location
 
 import android.content.Context
-import java.io.DataInputStream
 import kotlin.math.cos
 import kotlin.math.sqrt
 
@@ -25,70 +24,10 @@ data class RegionMatch(
  * Google's geocoder.
  */
 class RegionLocator(private val context: Context) {
-    private class Region(
-        val isCounty: Boolean,
-        val state: String,
-        val name: String,
-        val minLat: Int,
-        val minLon: Int,
-        val maxLat: Int,
-        val maxLon: Int,
-        /** Each ring as interleaved lat, lon in scale units. */
-        val rings: List<IntArray>,
-    )
+    private val data: Boundaries by lazy { Boundaries.load(context, "geo/regions.bin") }
 
-    private class Data(val scale: Int, val regions: List<Region>)
-
-    private val data: Data by lazy { load() }
-
-    private fun load(): Data {
-        DataInputStream(context.assets.open("geo/regions.bin").buffered()).use { input ->
-            val magic = ByteArray(4).also { input.readFully(it) }
-            require(String(magic) == "FMG2") { "Unexpected boundary file" }
-            val scale = input.readInt()
-            val count = input.readUnsignedShort()
-            val regions = ArrayList<Region>(count)
-            repeat(count) {
-                val kind = input.readUnsignedByte()
-                val code = ByteArray(2).also { input.readFully(it) }
-                val name = ByteArray(input.readUnsignedByte()).also { input.readFully(it) }
-                val minLat = input.readInt()
-                val minLon = input.readInt()
-                val maxLat = input.readInt()
-                val maxLon = input.readInt()
-                val ringCount = input.readUnsignedShort()
-                val rings = ArrayList<IntArray>(ringCount)
-                repeat(ringCount) {
-                    val n = readVarint(input)
-                    val ring = IntArray(n * 2)
-                    var lat = 0
-                    var lon = 0
-                    for (i in 0 until n) {
-                        lat += unzigzag(readVarint(input))
-                        lon += unzigzag(readVarint(input))
-                        ring[2 * i] = lat
-                        ring[2 * i + 1] = lon
-                    }
-                    rings += ring
-                }
-                regions += Region(kind == 0, String(code), String(name, Charsets.UTF_8), minLat, minLon, maxLat, maxLon, rings)
-            }
-            return Data(scale, regions)
-        }
-    }
-
-    private fun readVarint(input: DataInputStream): Int {
-        var result = 0
-        var shift = 0
-        while (true) {
-            val b = input.readUnsignedByte()
-            result = result or ((b and 0x7F) shl shift)
-            if (b and 0x80 == 0) return result
-            shift += 7
-        }
-    }
-
-    private fun unzigzag(n: Int): Int = (n ushr 1) xor -(n and 1)
+    /** County boundaries, for the Explore map to draw when zoomed in. */
+    val boundaries: Boundaries get() = data
 
     /** Loads the boundary data ahead of time (it takes a moment on first use). */
     fun warmUp() {
@@ -103,7 +42,7 @@ class RegionLocator(private val context: Context) {
         val kLat = 111_320.0 / d.scale
         val kLon = kLat * cos(Math.toRadians(latitude))
 
-        fun contains(r: Region): Boolean {
+        fun contains(r: Boundary): Boolean {
             if (lat < r.minLat || lat > r.maxLat || lon < r.minLon || lon > r.maxLon) return false
             var inside = false
             for (ring in r.rings) {
@@ -121,7 +60,7 @@ class RegionLocator(private val context: Context) {
             return inside
         }
 
-        fun edgeDistance(r: Region): Double {
+        fun edgeDistance(r: Boundary): Double {
             var best = Double.MAX_VALUE
             for (ring in r.rings) {
                 val n = ring.size / 2
@@ -179,7 +118,4 @@ class RegionLocator(private val context: Context) {
             null
         }
     }
-
-    /** Raw boundary bytes, served to the desktop companion's map. */
-    fun rawBytes(): ByteArray = context.assets.open("geo/regions.bin").use { it.readBytes() }
 }

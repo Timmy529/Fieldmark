@@ -1,20 +1,22 @@
 # Fieldmark
 
 A private bird-listing app for Android, plus a desktop page for reviewing your lists at home.
-Lists stay on your phone: the app has no internet permission, no account, and nothing is public.
+Lists stay on your phone: there's no account, nothing is uploaded, and nothing is public. The app
+works fully offline; Wikipedia photos and nearby sightings are optional extras you can switch off.
 
 ## Install on your phone
 
 1. Download the APK from the [latest release](https://github.com/Timmy529/Fieldmark/releases/latest)
-   (or copy `Fieldmark-1.2.0.apk` from this folder) to your phone.
+   to your phone.
 2. Open it on the phone. Android will ask you to allow installs from that source (Files, Drive,
    or Chrome); allow it once, then tap **Install**.
-3. Updates: Settings → **Check for updates** opens the latest release in your browser (the app itself
-   stays offline). Install a newer APK the same way; your lists are kept.
+3. Updates: Settings → **Check for updates** finds, downloads and installs the latest release. The
+   first time, Android asks you to allow installs from Fieldmark. Your lists are kept.
 
-The APK is signed with this PC's Android debug key, so later builds from this same folder on this
-same PC install over it as updates. If you ever rebuild on a different computer, back up first
-(Settings → Save a backup), uninstall, install, then restore.
+Releases are signed with one Android debug key (the one on the PC this project started on), because
+Android only installs an update signed with the same key as the app it replaces. See
+[Releases](#releases) for giving GitHub that key. If you ever have to install a build signed with a
+different key, back up first (Settings → Save a backup), uninstall, install, then restore.
 
 ## What the phone app does
 
@@ -26,6 +28,14 @@ same PC install over it as updates. If you ever rebuild on a different computer,
   first), your life list, and "sp." entries.
 - **Unidentified birds**: genus entries (`Empidonax sp.`, `Spizella sp.`), group entries
   (`peep sp.`), and your own custom entries; logged but not counted as species.
+- **Explore**: tap a map (or **Near me**) to see which birds have been recorded within 25, 50 or 100 km,
+  at any time or in a season or month, most-reported first, with the ones you've logged marked. The map
+  is built into the app; the sightings come from iNaturalist. Offline, it shows the birds recorded
+  anywhere in that state instead.
+- **Wikipedia photos** in the Bird Index, your lists, Explore, stats and species pages, each credited on
+  its species page. Photos you've seen are kept on the phone. Settings → **Wikipedia photos & nearby
+  sightings** (also in the Bird Index ⋮ menu) turns everything online off, for fully offline use. If
+  your phone denies Fieldmark network access, these features and the update check switch themselves off.
 - **New List**: date, start time, location name, county, state; all optional. **Use my location**
   shows your coordinates and GPS accuracy and fills in county and state from boundaries built into
   the app, so it works with no signal. It warns when you're near a county line and suggests spots
@@ -112,6 +122,27 @@ python tools/build_desktop.py    # -> "Fieldmark Desktop.html"
 Desktop source is in `desktop/src` (plain HTML/CSS/JS, no dependencies);
 `desktop/test/sample-backup.json` is made-up data for trying it out.
 
+## Releases
+
+`.github/workflows/build.yml` runs the tests and builds the app for every push and pull request; the
+APK is attached to each run. Those test APKs are signed with a throwaway key, so they won't install
+over your copy.
+
+To publish a release, raise `versionCode` and `versionName` in `app/build.gradle.kts` and get that onto
+`main`. If there's no release for that version yet, the workflow signs the APK and publishes it with
+`Fieldmark Desktop.html`, and phones find it under Check for updates.
+
+**One-time setup:** GitHub needs the signing key. On the PC that built your installed copy, run this in
+PowerShell to copy the key as text:
+
+```powershell
+[Convert]::ToBase64String([IO.File]::ReadAllBytes("$env:USERPROFILE\.android\debug.keystore")) | Set-Clipboard
+```
+
+Then paste it into a new repository secret named `DEBUG_KEYSTORE_BASE64` (GitHub → Settings → Secrets
+and variables → Actions). Until it's there, the release step stops rather than publish an APK your
+phone would refuse. Keep a private copy of `debug.keystore`, and never commit it.
+
 ## Updating the bundled data
 
 | Data | Command |
@@ -119,7 +150,8 @@ Desktop source is in `desktop/src` (plain HTML/CSS/JS, no dependencies);
 | Species list (new ABA checklist) | `python tools/build_taxonomy.py ABA_Checklist-X.YY.csv national_county2020.txt`, then bump `TaxonomySeeder.VERSION` |
 | eBird codes, state species lists, descriptions | `python tools/build_guide.py ebird_taxonomy.csv <cache folder>` (uses the iNaturalist and Wikipedia APIs; results are cached) |
 | 2026 splits and renames | `python tools/taxonomy_2026.py` after the two above, until an ABA checklist includes them |
-| County/province boundaries (phone + desktop) | `python tools/build_geo.py cb_2020_us_county_500k.kml national_county2020.txt ne_10m_admin_1.geojson` |
+| Wikipedia photo index and credits | `python tools/build_photos.py <cache folder>` last (takes about an hour: Wikipedia limits how fast it can be read) |
+| County/province boundaries (phone, Explore map + desktop) | `python tools/build_geo.py cb_2020_us_county_500k.kml national_county2020.txt ne_10m_admin_1.geojson` |
 
 Re-run `tools/build_desktop.py` after any of these so the desktop page picks up the changes.
 
@@ -153,7 +185,8 @@ them. Whimbrel, Yellow Warbler and Fea's Petrel were already split in v8.19.
 - Species: ABA Checklist v8.19, © American Birding Association, with the 2026 AOS and eBird changes, bundled for personal
   record-keeping only. Publishing this app would need ABA's permission or a different list.
 - Descriptions and "Did you know?" facts: English Wikipedia, CC BY-SA 4.0.
-- Which birds occur in each state: iNaturalist research-grade observation counts.
+- Photos: Wikipedia and Wikimedia Commons, each under the license shown with it in the app.
+- Which birds occur in each state, and nearby sightings in Explore: iNaturalist research-grade observation counts.
 - eBird/Macaulay species codes: eBird/Clements taxonomy, Cornell Lab of Ornithology.
 - Counties and county boundaries: U.S. Census Bureau (2020 cartographic boundaries; public domain).
 - Province and state outlines: Natural Earth (public domain).

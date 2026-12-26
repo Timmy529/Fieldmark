@@ -27,6 +27,7 @@ import androidx.compose.material.icons.outlined.Computer
 import androidx.compose.material.icons.outlined.FileDownload
 import androidx.compose.material.icons.outlined.FolderOpen
 import androidx.compose.material.icons.outlined.Lock
+import androidx.compose.material.icons.outlined.Public
 import androidx.compose.material.icons.outlined.Restore
 import androidx.compose.material.icons.outlined.SystemUpdate
 import androidx.compose.material.icons.outlined.TableChart
@@ -53,6 +54,7 @@ import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
@@ -62,6 +64,7 @@ import com.fieldmark.app.data.AutoBackup
 import com.fieldmark.app.data.Backup
 import com.fieldmark.app.data.EbirdImport
 import com.fieldmark.app.data.TaxonomySeeder
+import com.fieldmark.app.data.Updater
 import com.fieldmark.app.ui.components.SectionHeader
 import com.fieldmark.app.ui.species.FieldGuides
 import com.fieldmark.app.ui.components.app
@@ -79,6 +82,9 @@ fun SettingsScreen(onBack: () -> Unit) {
     val scope = rememberCoroutineScope()
     val snackbar = remember { SnackbarHostState() }
     val showHawaii by repo.prefs.showHawaii.collectAsState()
+    val onlineFeatures by repo.prefs.onlineFeatures.collectAsState()
+    val onlinePermitted by app.online.permitted.collectAsState()
+    val update by app.updater.state.collectAsState()
     val lifeListRule by repo.prefs.lifeListRule.collectAsState()
     val autoBackupUri by repo.prefs.autoBackupUri.collectAsState()
     val lastBackupAt by repo.prefs.lastBackupAt.collectAsState()
@@ -162,6 +168,37 @@ fun SettingsScreen(onBack: () -> Unit) {
                 .padding(padding)
                 .verticalScroll(rememberScrollState())
         ) {
+            SectionHeader("Online features")
+            Row(
+                Modifier
+                    .fillMaxWidth()
+                    .clickable(enabled = onlinePermitted) { repo.prefs.setOnlineFeatures(!onlineFeatures) }
+                    .padding(horizontal = 16.dp, vertical = 12.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Column(Modifier.weight(1f)) {
+                    Text("Wikipedia photos & nearby sightings", style = MaterialTheme.typography.bodyLarge)
+                    Text(
+                        when {
+                            !onlinePermitted -> "Unavailable: this phone is blocking network access for Fieldmark. To use them, allow it in " +
+                                "Android's settings for the app. Everything else works without it."
+                            onlineFeatures -> "On: photos of birds throughout the app, and Explore looks up what's been seen near a spot. " +
+                                "Photos you've already seen still show with no signal."
+                            else -> "Off: Fieldmark works entirely offline, without photos. Explore uses its built-in state lists."
+                        },
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                Spacer(Modifier.width(12.dp))
+                Switch(
+                    checked = onlineFeatures && onlinePermitted,
+                    enabled = onlinePermitted,
+                    onCheckedChange = { repo.prefs.setOnlineFeatures(it) },
+                )
+            }
+
+            HorizontalDivider(Modifier.padding(vertical = 8.dp))
             SectionHeader("Bird Index")
             Row(
                 Modifier
@@ -280,10 +317,10 @@ fun SettingsScreen(onBack: () -> Unit) {
 
             HorizontalDivider(Modifier.padding(vertical = 8.dp))
             SectionHeader("Updates")
+            UpdateRow(update, onlinePermitted, app.updater)
             ActionRow(
-                Icons.Outlined.SystemUpdate, "Check for updates",
-                "You have Fieldmark ${BuildConfig.VERSION_NAME}. Opens the latest release on GitHub in your browser; " +
-                    "if it's newer, download the APK there and open it to update. Your lists are kept.",
+                Icons.Outlined.Public, "Releases on GitHub",
+                "Opens in your browser, to see what's new or download the app yourself",
             ) { FieldGuides.open(context, RELEASES_URL) }
 
             HorizontalDivider(Modifier.padding(vertical = 8.dp))
@@ -292,10 +329,12 @@ fun SettingsScreen(onBack: () -> Unit) {
                 Icon(Icons.Outlined.Lock, contentDescription = null, tint = MaterialTheme.colorScheme.primary)
                 Spacer(Modifier.width(16.dp))
                 Text(
-                    "Fieldmark has no internet permission, so it can't upload or share your lists. (Check for " +
-                        "updates only opens your browser.) They're stored " +
-                        "only on this phone. The only copies made elsewhere are files you export yourself and, " +
+                    "Your lists are stored only on this phone, and Fieldmark never uploads them. The only copies made elsewhere are files you export yourself and, " +
                         "if you have it turned on, Android's own device backup to your private Google account.\n\n" +
+                        "Fieldmark goes online only to download: photos from Wikipedia, sightings around a spot you pick in " +
+                        "Explore (iNaturalist is sent that spot, rounded to about a kilometre), and updates from GitHub when " +
+                        "you check for them. Turn online features off above and it makes no connections except when you " +
+                        "check for updates.\n\n" +
                         "County and state are worked out on the phone from built-in maps, so they fill in with no " +
                         "signal. If a data connection is available, Android's location service may also suggest a " +
                         "nearby town name.",
@@ -310,7 +349,8 @@ fun SettingsScreen(onBack: () -> Unit) {
                     "record-keeping. Names follow the ABA list; older names (such as those in the Sibley Guide, 2nd ed.) " +
                     "still find the current species when you search.\n\n" +
                     "Species descriptions and “Did you know?” facts: Wikipedia, CC BY-SA 4.0.\n\n" +
-                    "Which birds occur in each state: iNaturalist research-grade observations.\n\n" +
+                    "Photos: Wikipedia and Wikimedia Commons, under the license shown with each photo on its species page.\n\n" +
+                    "Which birds occur in each state, and nearby sightings: iNaturalist research-grade observations.\n\n" +
                     "eBird and Macaulay Library species codes: Cornell Lab of Ornithology.\n\n" +
                     "County names and boundaries: U.S. Census Bureau. Province boundaries: Natural Earth.\n\n" +
                     "Fieldmark ${BuildConfig.VERSION_NAME}",
@@ -401,12 +441,46 @@ fun SettingsScreen(onBack: () -> Unit) {
 
 private const val RELEASES_URL = "https://github.com/Timmy529/Fieldmark/releases/latest"
 
+/** One row that walks through an update: check, download, install. */
 @Composable
-private fun ActionRow(icon: ImageVector, title: String, subtitle: String, onClick: () -> Unit) {
+private fun UpdateRow(state: Updater.State, permitted: Boolean, updater: Updater) {
+    val current = "You have Fieldmark ${BuildConfig.VERSION_NAME}."
+    val row: @Composable (String, String, (() -> Unit)?) -> Unit = { title, subtitle, onClick ->
+        ActionRow(Icons.Outlined.SystemUpdate, title, subtitle, enabled = onClick != null, onClick = onClick ?: {})
+    }
+    if (!permitted) {
+        row("Check for updates", "$current Unavailable because this phone is blocking network access for Fieldmark.", null)
+        return
+    }
+    when (state) {
+        Updater.State.Idle -> row("Check for updates", current, updater::check)
+        Updater.State.Checking -> row("Checking for updates…", current, null)
+        Updater.State.UpToDate -> row("Fieldmark is up to date", "$current Tap to check again.", updater::check)
+        is Updater.State.Available -> row(
+            "Update to Fieldmark ${state.release.version}",
+            "$current Tap to download" + (if (state.release.size > 0) " (${(state.release.size + 524_288) / 1_048_576} MB)" else "") +
+                ". Your lists are kept.",
+        ) { updater.download(state.release) }
+        is Updater.State.Downloading -> row(
+            "Downloading Fieldmark ${state.release.version}…", state.percent?.let { "$it%" } ?: "Starting", null,
+        )
+        is Updater.State.Ready -> row(
+            "Install Fieldmark ${state.release.version}",
+            "Downloaded. Tap to install; the first time, Android asks you to allow installs from Fieldmark.",
+        ) { updater.install(state) }
+        is Updater.State.Failed -> row("Couldn't update", "${state.message} Tap to try again.") {
+            state.release?.let(updater::download) ?: updater.check()
+        }
+    }
+}
+
+@Composable
+private fun ActionRow(icon: ImageVector, title: String, subtitle: String, enabled: Boolean = true, onClick: () -> Unit) {
     Row(
         Modifier
             .fillMaxWidth()
-            .clickable(onClick = onClick)
+            .clickable(enabled = enabled, onClick = onClick)
+            .alpha(if (enabled) 1f else 0.6f)
             .padding(horizontal = 16.dp, vertical = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {

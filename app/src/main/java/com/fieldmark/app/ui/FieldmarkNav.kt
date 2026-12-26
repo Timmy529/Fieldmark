@@ -11,12 +11,15 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.outlined.ListAlt
 import androidx.compose.material.icons.automirrored.outlined.MenuBook
 import androidx.compose.material.icons.outlined.AddCircleOutline
+import androidx.compose.material.icons.outlined.Map
 import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -31,6 +34,9 @@ import androidx.navigation.navArgument
 import com.fieldmark.app.ui.checklist.AddBirdsScreen
 import com.fieldmark.app.ui.checklist.ChecklistDetailScreen
 import com.fieldmark.app.ui.checklist.ChecklistFormScreen
+import com.fieldmark.app.ui.components.LocalPhotosOn
+import com.fieldmark.app.ui.components.app
+import com.fieldmark.app.ui.explore.ExploreScreen
 import com.fieldmark.app.ui.lists.YourListsScreen
 import com.fieldmark.app.ui.observation.ObservationEditorScreen
 import com.fieldmark.app.ui.region.CountyDetailScreen
@@ -44,6 +50,7 @@ object Routes {
     const val NEW = "new"
     const val LISTS = "lists"
     const val INDEX = "index"
+    const val EXPLORE = "explore"
     const val SETTINGS = "settings"
 
     fun checklist(id: Long) = "checklist/$id"
@@ -68,6 +75,7 @@ private data class TopLevel(val route: String, val label: String, val icon: Imag
 private val topLevels = listOf(
     TopLevel(Routes.NEW, "New List", Icons.Outlined.AddCircleOutline),
     TopLevel(Routes.LISTS, "Your Lists", Icons.AutoMirrored.Outlined.ListAlt),
+    TopLevel(Routes.EXPLORE, "Explore", Icons.Outlined.Map),
     TopLevel(Routes.INDEX, "Bird Index", Icons.AutoMirrored.Outlined.MenuBook),
 )
 
@@ -81,6 +89,12 @@ fun NavHostController.navigateTopLevel(route: String) {
 
 @Composable
 fun FieldmarkNav() {
+    val photosOn by app().online.enabled.collectAsState()
+    CompositionLocalProvider(LocalPhotosOn provides photosOn) { NavContent() }
+}
+
+@Composable
+private fun NavContent() {
     val nav = rememberNavController()
     val backStack by nav.currentBackStackEntryAsState()
     val currentRoute = backStack?.destination?.route
@@ -132,6 +146,12 @@ fun FieldmarkNav() {
                     onResumeChecklist = { nav.navigate(Routes.addBirds(it)) },
                     onNewList = { nav.navigateTopLevel(Routes.NEW) },
                     onOpenState = { nav.navigate(Routes.state(it)) },
+                    onOpenSpecies = { nav.navigate(Routes.species(it)) },
+                    onOpenSettings = { nav.navigate(Routes.SETTINGS) },
+                )
+            }
+            composable(Routes.EXPLORE) {
+                ExploreScreen(
                     onOpenSpecies = { nav.navigate(Routes.species(it)) },
                     onOpenSettings = { nav.navigate(Routes.SETTINGS) },
                 )

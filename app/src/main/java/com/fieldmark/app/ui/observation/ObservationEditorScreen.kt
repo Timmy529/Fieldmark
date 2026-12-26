@@ -64,7 +64,9 @@ import androidx.lifecycle.viewmodel.compose.viewModel
 import com.fieldmark.app.FieldmarkApplication
 import com.fieldmark.app.data.Taxon
 import com.fieldmark.app.data.TaxonomySplits
+import com.fieldmark.app.ui.components.BirdThumb
 import com.fieldmark.app.ui.components.ConfirmDialog
+import com.fieldmark.app.ui.components.LocalPhotosOn
 import com.fieldmark.app.ui.components.TaxonBadges
 import com.fieldmark.app.ui.components.app
 import com.fieldmark.app.ui.species.FieldGuideSheet
@@ -293,14 +295,22 @@ fun ObservationEditorScreen(
 @Composable
 private fun SpeciesHeader(t: Taxon, onGuide: () -> Unit, onRecords: () -> Unit) {
     Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-        Text(t.commonName, style = MaterialTheme.typography.headlineSmall)
-        if (t.scientificName.isNotBlank() && t.scientificName != t.commonName) {
-            Text(
-                t.scientificName,
-                style = MaterialTheme.typography.bodyLarge,
-                fontStyle = FontStyle.Italic,
-                color = MaterialTheme.colorScheme.onSurfaceVariant,
-            )
+        Row(verticalAlignment = Alignment.CenterVertically) {
+            if (LocalPhotosOn.current) {
+                BirdThumb(t.id, size = 72.dp)
+                Spacer(Modifier.width(16.dp))
+            }
+            Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Text(t.commonName, style = MaterialTheme.typography.headlineSmall)
+                if (t.scientificName.isNotBlank() && t.scientificName != t.commonName) {
+                    Text(
+                        t.scientificName,
+                        style = MaterialTheme.typography.bodyLarge,
+                        fontStyle = FontStyle.Italic,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+            }
         }
         Row(verticalAlignment = Alignment.CenterVertically) {
             if (t.familyCommon.isNotBlank()) {

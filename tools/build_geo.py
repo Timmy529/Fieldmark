@@ -11,6 +11,7 @@ Inputs (all public domain):
 
 Outputs:
   * app/src/main/assets/geo/regions.bin - county lookup for the phone (RegionLocator.kt)
+  * app/src/main/assets/geo/outlines.bin - US state and province outlines, for the phone's Explore map
   * desktop/geo.bin - a coarser copy plus US state outlines, for the Fieldmark Desktop map
 
 Format (big-endian): "FMG2", u32 coordinate scale (units per degree), u16 region count, then per region:
@@ -29,11 +30,12 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "app" / "src" / "main" / "assets" / "geo" / "regions.bin"
+OUTLINES_OUT = OUT.with_name("outlines.bin")
 DESKTOP_OUT = ROOT / "desktop" / "geo.bin"
 
 COUNTY_TOLERANCE_M = 100.0
 PROVINCE_TOLERANCE_M = 600.0
-# The desktop map only draws boundaries, so it can be much coarser than the phone's lookup data.
+# The maps only draw boundaries, so they can be much coarser than the phone's lookup data.
 DESKTOP_COUNTY_TOLERANCE_M = 350.0
 DESKTOP_PROVINCE_TOLERANCE_M = 1500.0
 DESKTOP_STATE_TOLERANCE_M = 800.0
@@ -208,6 +210,8 @@ def main():
     names, _ = county_names(sys.argv[2])
     county_rings = list(counties(sys.argv[1], names))
     build(OUT, county_rings, sys.argv[3], COUNTY_TOLERANCE_M, PROVINCE_TOLERANCE_M)
+    build(OUTLINES_OUT, [], sys.argv[3], DESKTOP_COUNTY_TOLERANCE_M, DESKTOP_PROVINCE_TOLERANCE_M,
+          DESKTOP_STATE_TOLERANCE_M)
     build(DESKTOP_OUT, county_rings, sys.argv[3], DESKTOP_COUNTY_TOLERANCE_M, DESKTOP_PROVINCE_TOLERANCE_M,
           DESKTOP_STATE_TOLERANCE_M)
 

@@ -45,6 +45,7 @@ import com.fieldmark.app.data.Regions
 import com.fieldmark.app.data.Taxon
 import com.fieldmark.app.data.TaxonKind
 import com.fieldmark.app.domain.tallySpecies
+import com.fieldmark.app.ui.components.BirdHero
 import com.fieldmark.app.ui.components.EmptyState
 import com.fieldmark.app.ui.components.SectionHeader
 import com.fieldmark.app.ui.components.SeenHeardIcons
@@ -126,6 +127,7 @@ private fun SpeciesContent(
     val tally = remember(recs, rule) { tallySpecies(recs, rule).firstOrNull() }
 
     LazyColumn(Modifier.fillMaxSize().padding(padding)) {
+        item { BirdHero(t, Modifier.padding(start = 16.dp, end = 16.dp, top = 8.dp)) }
         item { Header(t, homeState, app.guideData.regionSpecies(homeState)) }
         item { SibleyButtons(t, Modifier.padding(bottom = 4.dp)) }
         if (activeList != null) {
