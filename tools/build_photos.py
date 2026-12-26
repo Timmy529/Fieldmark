@@ -27,10 +27,11 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 GUIDE = ROOT / "app" / "src" / "main" / "assets" / "guide"
 API = "https://en.wikipedia.org/w/api.php?format=json&formatversion=2&action=query&"
-UPLOAD = "https://upload.wikimedia.org/wikipedia/"
 UA = "bird-guide-build/1.0 (offline field-guide photo index)"
 INTERVAL = 7.0  # seconds between requests, to stay inside the anonymous rate limit
 BATCH = 50
+THUMB = 250
+MIN_ROWS = 900  # fewer than this means something went wrong, so keep the old index
 # Lead pictures that aren't of the bird.
 NOT_A_PHOTO = re.compile(r"\.(svg|gif|ogv|webm|ogg|pdf|djvu)$|\b(map|range|distribution|mapa|verbreitung)\b", re.I)
 
@@ -94,11 +95,30 @@ def plain(markup):
     return text if len(text) <= 80 else text[:79].rstrip() + "…"
 
 
+def photo_path(info):
+    """Path under upload.wikimedia.org/wikipedia/ for a picture, with "{w}" for the thumbnail width unless it's too small to need one.
+
+    Built from the original's address: the API's own thumbnail link isn't always on the same host.
+    Its last part is still used, since some formats and long names get a different one.
+    """
+    at = re.match(r"(?:https?:)?//[^/]+/wikipedia/([^?]+)", info["url"])
+    if not at:
+        return None
+    path = at[1]
+    if info["width"] <= THUMB:
+        return path
+    project, rest = path.split("/", 1)
+    last = (info.get("thumburl") or "").split("?")[0].rsplit("/", 1)[-1]
+    m = re.fullmatch(r"((?:[a-z0-9]+-)*)\d+px-(.+)", last)
+    name = f"{m[1]}{{w}}px-{m[2]}" if m else "{w}px-" + path.rsplit("/", 1)[-1]
+    return f"{project}/thumb/{rest}/{name}"
+
+
 def file_info(fx, files):
     """File name -> (thumbnail path template, original width, artist, license)."""
     out = {}
     for n, batch in enumerate(batches(files), 1):
-        q = fx.json(API + "prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=250"
+        q = fx.json(API + "prop=imageinfo&iiprop=url|size|extmetadata&iiurlwidth=" + str(THUMB) +
                     "&iiextmetadatafilter=Artist|LicenseShortName&titles="
                     + urllib.parse.quote("|".join("File:" + f for f in batch)))["query"]
         moved = {m["to"]: m["from"] for m in q.get("normalized", [])}
@@ -106,13 +126,14 @@ def file_info(fx, files):
             info = (p.get("imageinfo") or [None])[0]
             if not info:
                 continue
-            url = (info.get("thumburl") or info["url"]).split("?")[0]
-            if not url.startswith(UPLOAD):
+            path = photo_path(info)
+            if path is None:
+                print(f"  unexpected address, skipped: {info['url']}")
                 continue
             meta = info.get("extmetadata") or {}
             name = moved.get(p["title"], p["title"]).split(":", 1)[1]
             out[name] = (
-                re.sub(r"/((?:[a-z0-9]+-)*)\d+px-", r"/\1{w}px-", url[len(UPLOAD):]),
+                path,
                 info["width"],
                 plain((meta.get("Artist") or {}).get("value")) or "Unknown author",
                 plain((meta.get("LicenseShortName") or {}).get("value")) or "see file page",
@@ -138,6 +159,8 @@ def main():
         if name in info:
             path, width, artist, license_name = info[name]
             rows.append("\t".join([key, path, str(width), artist, license_name, name]))
+    if len(rows) < MIN_ROWS:
+        raise SystemExit(f"Only {len(rows)} photos found ({len(images)} articles have one); not writing the index.")
     (GUIDE / "photos.tsv").write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
     print(f"Done: photos for {len(rows)} of {len(article)} taxa with an article")
 
