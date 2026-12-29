@@ -44,9 +44,11 @@ import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
@@ -55,20 +57,26 @@ import com.fieldmark.app.FieldmarkApplication
 import com.fieldmark.app.data.Region
 import com.fieldmark.app.data.Regions
 import com.fieldmark.app.data.Taxon
-import com.fieldmark.app.data.TaxonKind
+import com.fieldmark.app.domain.Area
+import com.fieldmark.app.domain.BirdFilter
+import com.fieldmark.app.domain.BirdSection
+import com.fieldmark.app.domain.BirdSort
+import com.fieldmark.app.domain.Logged
+import com.fieldmark.app.domain.LoggedBirds
 import com.fieldmark.app.domain.SpeciesTally
+import com.fieldmark.app.domain.keeps
+import com.fieldmark.app.domain.sortBirds
 import com.fieldmark.app.domain.tallySpecies
-import com.fieldmark.app.ui.checklist.browseSections
+import com.fieldmark.app.domain.yearSpecies
+import com.fieldmark.app.ui.components.BirdSortButton
 import com.fieldmark.app.ui.components.SearchField
 import com.fieldmark.app.ui.components.SectionHeader
 import com.fieldmark.app.ui.components.TaxonRow
 import com.fieldmark.app.ui.components.app
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.combine
-import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
-
-enum class IndexFilter { ALL, REGION, TARGETS, MINE, UNIDENTIFIED }
+import java.time.LocalDate
 
 class BirdIndexViewModel(app: FieldmarkApplication) : ViewModel() {
     private val repo = app.repository
@@ -78,10 +86,16 @@ class BirdIndexViewModel(app: FieldmarkApplication) : ViewModel() {
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyMap())
 
     var query by mutableStateOf("")
-    var filter by mutableStateOf(IndexFilter.ALL)
+    var filter by mutableStateOf(BirdFilter())
+    val sort = repo.prefs.birdSort
+    fun setSort(value: BirdSort) = repo.prefs.setBirdSort(value)
+
+    val year: Int = LocalDate.now().year
+    val thisYear = combine(repo.records, repo.prefs.lifeListRule) { recs, rule -> yearSpecies(recs, rule, year) }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptySet())
 
     private val guideData = app.guideData
-    /** State for the "Birds of" and "Targets" filters; defaults to where you last birded. */
+    /** The state or province that counts as "my area"; defaults to where you last birded. */
     var region by mutableStateOf(repo.prefs.indexRegion.value.ifBlank { repo.prefs.lastState })
         private set
     val regionChoices: List<Region> = Regions.all.filter { it.code in guideData.regionCodes }
@@ -92,6 +106,7 @@ class BirdIndexViewModel(app: FieldmarkApplication) : ViewModel() {
     }
 
     fun regionSpecies(): Map<String, Int>? = guideData.regionSpecies(region)
+    fun allRecords(): Map<String, Int> = guideData.allRecords
 
     fun setShowHawaii(value: Boolean) = repo.prefs.setShowHawaii(value)
 
@@ -107,6 +122,8 @@ fun BirdIndexScreen(onOpenSpecies: (String) -> Unit, onNewCustom: (String) -> Un
     val index by vm.index.collectAsState()
     val showHawaii by vm.showHawaii.collectAsState()
     val tallies by vm.tallies.collectAsState()
+    val thisYear by vm.thisYear.collectAsState()
+    val sort by vm.sort.collectAsState()
     val onlinePermitted by vm.onlinePermitted.collectAsState()
     val onlineFeatures by vm.onlineFeatures.collectAsState()
     var menuOpen by remember { mutableStateOf(false) }
@@ -154,36 +171,37 @@ fun BirdIndexScreen(onOpenSpecies: (String) -> Unit, onNewCustom: (String) -> Un
                 placeholder = "Search common or scientific name",
                 modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
             )
+            val filter = vm.filter
+            val setArea: (Area) -> Unit = { area ->
+                val turningOn = filter.area != area
+                vm.filter = filter.copy(area = if (turningOn) area else Area.ANY, unidentified = false)
+                if (turningOn && regionSpecies == null) regionMenuOpen = true
+            }
+            val setLogged: (Logged) -> Unit = { logged ->
+                vm.filter = filter.copy(logged = if (filter.logged == logged) Logged.ANY else logged, unidentified = false)
+            }
             Row(
                 Modifier
                     .horizontalScroll(rememberScrollState())
                     .padding(horizontal = 16.dp),
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
             ) {
-                IndexFilter.entries.forEach { f ->
-                    val label = when (f) {
-                        IndexFilter.ALL -> "All birds"
-                        IndexFilter.REGION -> "Birds of ${vm.region.ifBlank { "\u2026" }}"
-                        IndexFilter.TARGETS -> "Targets"
-                        IndexFilter.MINE -> "My life list"
-                        IndexFilter.UNIDENTIFIED -> "sp. & custom"
-                    }
-                    FilterChip(
-                        selected = vm.filter == f,
-                        onClick = {
-                            vm.filter = f
-                            if ((f == IndexFilter.REGION || f == IndexFilter.TARGETS) && regionSpecies == null) regionMenuOpen = true
-                        },
-                        label = { Text(label) },
-                    )
-                }
+                FilterChip(filter.logged == Logged.NEW_TO_ME, { setLogged(Logged.NEW_TO_ME) }, { Text("New to me") })
+                FilterChip(filter.area == Area.IN, { setArea(Area.IN) }, { Text("In my area") })
+                FilterChip(filter.area == Area.OUT, { setArea(Area.OUT) }, { Text("Not in my area") })
+                FilterChip(filter.logged == Logged.NEW_THIS_YEAR, { setLogged(Logged.NEW_THIS_YEAR) }, { Text("New this year") })
+                FilterChip(filter.logged == Logged.MINE, { setLogged(Logged.MINE) }, { Text("My life list") })
+                FilterChip(filter.unidentified, { vm.filter = BirdFilter(unidentified = !filter.unidentified) }, { Text("sp. & custom") })
             }
-            if (vm.filter == IndexFilter.REGION || vm.filter == IndexFilter.TARGETS) {
-                Box(Modifier.padding(horizontal = 16.dp)) {
+            Row(Modifier.fillMaxWidth().padding(horizontal = 4.dp), horizontalArrangement = Arrangement.SpaceBetween) {
+                Box(Modifier.weight(1f, fill = false)) {
                     TextButton(onClick = { regionMenuOpen = true }) {
-                        Icon(Icons.Outlined.Place, contentDescription = null, modifier = Modifier.size(18.dp))
+                        Icon(Icons.Outlined.Place, contentDescription = "My area", modifier = Modifier.size(18.dp))
                         Spacer(Modifier.width(6.dp))
-                        Text(if (regionSpecies == null) "Choose a state or province" else "$regionName \u25be")
+                        Text(
+                            if (regionSpecies == null) "Choose my area" else regionName,
+                            maxLines = 1, overflow = TextOverflow.Ellipsis,
+                        )
                     }
                     DropdownMenu(expanded = regionMenuOpen, onDismissRequest = { regionMenuOpen = false }) {
                         vm.regionChoices.forEach { r ->
@@ -194,6 +212,7 @@ fun BirdIndexScreen(onOpenSpecies: (String) -> Unit, onNewCustom: (String) -> Un
                         }
                     }
                 }
+                BirdSortButton(sort, vm::setSort)
             }
             val idx = index
             if (idx == null) {
@@ -203,87 +222,48 @@ fun BirdIndexScreen(onOpenSpecies: (String) -> Unit, onNewCustom: (String) -> Un
                 return@Column
             }
 
-            val keep: (Taxon) -> Boolean = { t ->
-                when (vm.filter) {
-                    IndexFilter.ALL -> true
-                    IndexFilter.REGION -> regionSpecies?.containsKey(t.id) == true
-                    IndexFilter.TARGETS -> regionSpecies?.containsKey(t.id) == true && tallies[t.id]?.onLifeList != true
-                    IndexFilter.MINE -> tallies[t.id]?.let { it.onLifeList || !it.countsAsSpecies } == true
-                    IndexFilter.UNIDENTIFIED -> t.isUnidentified || t.kind == TaxonKind.CUSTOM
-                }
-            }
+            val birds = remember(tallies, thisYear) { LoggedBirds(tallies, thisYear) }
+            val keep: (Taxon) -> Boolean = { filter.keeps(it, birds, regionSpecies) }
             val trailing: (Taxon) -> (@Composable () -> Unit)? = { t ->
                 tallies[t.id]?.let { tally -> { RecordedMark(tally) } }
             }
 
-            if (vm.query.isBlank() && vm.filter == IndexFilter.TARGETS) {
-                // Birds recorded in the state that you haven't logged yet, most-recorded first.
-                val targets = remember(idx, regionSpecies, tallies) {
-                    val counts = regionSpecies.orEmpty()
-                    val ranked = counts.entries.sortedByDescending { it.value }.map { it.key }
-                    val rank = ranked.withIndex().associate { it.value to it.index + 1 }
-                    idx.taxa.filter { keep(it) && it.countsAsSpecies }
-                        .sortedBy { rank[it.id] ?: Int.MAX_VALUE }
-                        .map { it to (rank[it.id] ?: 0) }
-                }
-                LazyColumn(Modifier.fillMaxSize()) {
-                    item {
-                        Text(
-                            if (regionSpecies == null) "Pick a state to see birds you haven't logged there yet."
-                            else "${targets.size} species recorded in $regionName that aren't on your life list, " +
-                                "most frequently reported first (iNaturalist records).",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
-                        )
+            if (vm.query.isBlank()) {
+                // Within your area, "common" means common there; otherwise across the US and Canada.
+                val areaRecords = regionSpecies?.takeIf { filter.area == Area.IN && !filter.unidentified }
+                val records = areaRecords ?: remember { vm.allRecords() }
+                val sections = remember(idx, showHawaii, filter, birds, regionSpecies, sort) {
+                    val shown = idx.taxa.filter { t ->
+                        keep(t) && (!t.hawaiiOnly || showHawaii || filter.area == Area.IN || filter.logged == Logged.MINE)
                     }
-                    items(targets, key = { it.first.id }) { (t, rank) ->
-                        TaxonRow(
-                            taxon = t,
-                            onClick = { onOpenSpecies(t.id) },
-                            supporting = "#$rank most reported in $regionName \u00b7 ${"%,d".format(regionSpecies?.get(t.id) ?: 0)} records" +
-                                if (tallies.containsKey(t.id)) " \u00b7 heard, not yet seen" else "",
-                        )
-                    }
+                    sortBirds(shown, sort, records)
                 }
-            } else if (vm.query.isBlank()) {
-                val sections = remember(idx, showHawaii, vm.filter, tallies, regionSpecies) {
-                    browseSections(
-                        idx, showHawaii, includeExtinct = true,
-                        only = if (vm.filter == IndexFilter.REGION) regionSpecies?.keys.orEmpty() else null,
-                    )
-                        .map { (h, ts) -> h to ts.filter(keep) }
-                        .filter { it.second.isNotEmpty() }
+                val listState = rememberLazyListState()
+                // Start at the top of a new order or filter, but keep your place when coming back from a bird.
+                var shownFor by rememberSaveable { mutableStateOf("") }
+                val order = "$filter $sort ${vm.region}"
+                LaunchedEffect(order) {
+                    if (shownFor.isNotEmpty() && shownFor != order) listState.scrollToItem(0)
+                    shownFor = order
                 }
-                val total = sections.sumOf { s -> s.second.count { it.countsAsSpecies } }
-                LazyColumn(Modifier.fillMaxSize()) {
-                    item {
-                        Text(
-                            when (vm.filter) {
-                                IndexFilter.ALL -> "$total species, ABA Checklist order"
-                                IndexFilter.REGION -> if (regionSpecies == null) "Pick a state to see the birds recorded there."
-                                else "$total species recorded in $regionName (iNaturalist), ABA Checklist order"
-                                IndexFilter.TARGETS -> ""
-                                IndexFilter.MINE -> "You've recorded $total species" +
-                                    sections.sumOf { s -> s.second.count { !it.countsAsSpecies } }
-                                        .takeIf { it > 0 }?.let { " (+$it other entries)" }.orEmpty()
-                                IndexFilter.UNIDENTIFIED -> "For birds you could only narrow to a group"
-                            },
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant,
-                            modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp),
-                        )
-                    }
-                    if (vm.filter == IndexFilter.UNIDENTIFIED) {
+                LazyColumn(Modifier.fillMaxSize(), state = listState) {
+                    item { Hint(summary(filter, sections, regionName, regionSpecies != null, vm.year)) }
+                    if (filter.unidentified) {
                         item { NewCustomButton { onNewCustom("") } }
                     }
-                    sections.forEach { (family, taxa) ->
-                        stickyHeader(key = "h-$family") { SectionHeader(family) }
+                    sections.forEach { (header, taxa) ->
+                        if (header != null) stickyHeader(key = "h-$header") { SectionHeader(header, trailing = "${taxa.size}") }
                         items(taxa, key = { it.id }) { t ->
                             TaxonRow(
                                 taxon = t,
                                 onClick = { onOpenSpecies(t.id) },
-                                supporting = if (t.isUnidentified) t.note else null,
+                                supporting = when {
+                                    t.isUnidentified -> t.note
+                                    // Say how often it's reported when that decides the order.
+                                    sort == BirdSort.REPORTED || sort == BirdSort.RAREST || sort == BirdSort.COMMONEST ->
+                                        recordsText(records[t.id] ?: 0, if (areaRecords != null) regionName else "the US and Canada")
+                                    else -> null
+                                },
                                 trailing = trailing(t),
                             )
                         }
@@ -314,6 +294,35 @@ fun BirdIndexScreen(onOpenSpecies: (String) -> Unit, onNewCustom: (String) -> Un
             }
         }
     }
+}
+
+private fun recordsText(records: Int, where: String) = when (records) {
+    0 -> "No records in $where"
+    1 -> "1 record in $where"
+    else -> "${"%,d".format(records)} records in $where"
+}
+
+/** One line saying what the list shows, e.g. "212 species not on your life list, recorded in Texas". */
+private fun summary(filter: BirdFilter, sections: List<BirdSection>, regionName: String, hasRegion: Boolean, year: Int): String {
+    if (filter.unidentified) return "For birds you could only narrow to a group"
+    if (filter.area != Area.ANY && !hasRegion) return "Choose your state or province to see which birds are found there."
+    val taxa = sections.flatMap { it.taxa }
+    val species = taxa.count { it.countsAsSpecies }
+    val others = (taxa.size - species).takeIf { it > 0 && filter.logged == Logged.MINE }?.let { " (+$it other entries)" }.orEmpty()
+    val parts = listOfNotNull(
+        when (filter.logged) {
+            Logged.ANY -> null
+            Logged.NEW_TO_ME -> "not on your life list"
+            Logged.NEW_THIS_YEAR -> "not on your $year list yet"
+            Logged.MINE -> "on your life list"
+        },
+        when (filter.area) {
+            Area.ANY -> null
+            Area.IN -> "recorded in $regionName (iNaturalist)"
+            Area.OUT -> "with no records in $regionName (iNaturalist)"
+        },
+    )
+    return "$species species$others" + if (parts.isEmpty()) " on the ABA Checklist" else " " + parts.joinToString(", ")
 }
 
 @Composable

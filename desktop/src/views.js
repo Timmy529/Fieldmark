@@ -186,7 +186,7 @@ const Views = {
     const tbody = h("tbody");
     const search = h("input", { type: "search", placeholder: "Find a species…", value: st.q, "aria-label": "Search species" });
     const sortSel = h("select", { "aria-label": "Sort" },
-      [["order", "Taxonomic order"], ["first", "Newest first"], ["oldest", "Oldest first"], ["lists", "Most lists"], ["count", "Most counted"], ["az", "A–Z"]]
+      [["order", "Bird family"], ["first", "Newest first"], ["oldest", "Oldest first"], ["lists", "Most lists"], ["count", "Most counted"], ["family", "Family A–Z"], ["rare", "Rarest first"], ["az", "A–Z"]]
         .map(([v, t]) => h("option", { value: v }, t)));
     sortSel.value = st.sort;
     const draw = () => {
@@ -198,15 +198,18 @@ const Views = {
         oldest: (a, b) => byListTime(a.first.list, b.first.list),
         lists: (a, b) => b.lists - a.lists,
         count: (a, b) => b.total - a.total,
+        family: (a, b) => a.taxon.family.localeCompare(b.taxon.family) || a.taxon.order - b.taxon.order,
+        rare: (a, b) => rarityRank(b.taxon) - rarityRank(a.taxon) || a.taxon.order - b.taxon.order,
         az: (a, b) => a.taxon.common.localeCompare(b.taxon.common),
       }[st.sort];
+      const headerOf = { order: (t) => t.family || "Other", family: (t) => t.family || "Other", rare: rarityHeading }[st.sort];
       rows = [...rows].sort(cmp);
-      let fam = null;
+      let header = null;
       const out = [];
       rows.forEach((t, i) => {
-        if (st.sort === "order" && t.taxon.family !== fam) {
-          fam = t.taxon.family;
-          out.push(h("tr", null, h("td", { colspan: 8, class: "small", style: { color: "var(--primary)", fontWeight: 600, paddingTop: "14px" } }, fam || "Other")));
+        if (headerOf && headerOf(t.taxon) !== header) {
+          header = headerOf(t.taxon);
+          out.push(h("tr", null, h("td", { colspan: 8, class: "small", style: { color: "var(--primary)", fontWeight: 600, paddingTop: "14px" } }, header)));
         }
         const m = (Media.byTaxon.get(t.taxon.id) || []).length;
         out.push(h("tr", { class: "link", onclick: () => { location.hash = "#/bird/" + encodeURIComponent(t.taxon.id); } },
@@ -619,6 +622,16 @@ const Views = {
 };
 
 /* ---------- shared pieces ---------- */
+
+/** ABA code for sorting by rarity; extinct birds (6) and ones without a code go last. */
+function rarityRank(t) { return !t.aba ? -1 : t.aba === 6 ? 0 : t.aba; }
+
+function rarityHeading(t) {
+  return {
+    1: "Common and widespread (ABA code 1)", 2: "Local or harder to find (ABA code 2)", 3: "Rare, but found every year (ABA code 3)",
+    4: "Casual, a handful of records (ABA code 4)", 5: "Accidental, very few records (ABA code 5)", 6: "Extinct or no longer found (ABA code 6)",
+  }[t.aba] || "Exotics & birds without a rarity code";
+}
 
 function heardOnlyNote(filter = App.filter) {
   if (Data.heardOnlyCounts) return null;

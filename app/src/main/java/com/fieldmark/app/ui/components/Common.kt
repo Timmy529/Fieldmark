@@ -17,6 +17,8 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.outlined.Sort
+import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Close
 import androidx.compose.material.icons.outlined.Hearing
 import androidx.compose.material.icons.outlined.Search
@@ -55,6 +57,7 @@ import androidx.compose.ui.window.PopupProperties
 import com.fieldmark.app.FieldmarkApplication
 import com.fieldmark.app.data.Taxon
 import com.fieldmark.app.data.TaxonKind
+import com.fieldmark.app.domain.BirdSort
 import kotlinx.coroutines.delay
 
 @Composable
@@ -224,6 +227,28 @@ fun FlagBadge(flag: Flag) {
     val cs = MaterialTheme.colorScheme
     if (flag.celebrate) Badge(flag.text, cs.primary, cs.onPrimary)
     else Badge(flag.text, cs.errorContainer, cs.onErrorContainer)
+}
+
+/** Shows the current order of a list of birds and opens a menu to change it. */
+@Composable
+fun BirdSortButton(sort: BirdSort, onSort: (BirdSort) -> Unit, modifier: Modifier = Modifier) {
+    var open by remember { mutableStateOf(false) }
+    Box(modifier) {
+        TextButton(onClick = { open = true }) {
+            Icon(Icons.AutoMirrored.Outlined.Sort, contentDescription = "Sort by", modifier = Modifier.size(18.dp))
+            Spacer(Modifier.width(6.dp))
+            Text(sort.label, maxLines = 1, overflow = TextOverflow.Ellipsis)
+        }
+        DropdownMenu(expanded = open, onDismissRequest = { open = false }) {
+            BirdSort.entries.forEach { s ->
+                DropdownMenuItem(
+                    text = { Text(s.label) },
+                    leadingIcon = { if (s == sort) Icon(Icons.Filled.Check, contentDescription = "Current order") },
+                    onClick = { onSort(s); open = false },
+                )
+            }
+        }
+    }
 }
 
 /** A species row: photo (when they're on), common and scientific name, badges, and an optional trailing slot. */

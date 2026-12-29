@@ -2,6 +2,7 @@ package com.fieldmark.app.data
 
 import android.content.Context
 import androidx.core.content.edit
+import com.fieldmark.app.domain.BirdSort
 import com.fieldmark.app.domain.LifeListRule
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -69,8 +70,18 @@ class Prefs(context: Context) {
         _sortReversed.value = value
     }
 
+    /** Order of the Bird Index. */
+    private val _birdSort = MutableStateFlow(
+        runCatching { BirdSort.valueOf(sp.getString("birdSort", null) ?: "") }.getOrDefault(BirdSort.FAMILY)
+    )
+    val birdSort: StateFlow<BirdSort> = _birdSort.asStateFlow()
+    fun setBirdSort(value: BirdSort) {
+        sp.edit { putString("birdSort", value.name) }
+        _birdSort.value = value
+    }
+
     var lastState: String
-        get() = sp.getString("lastState", "") ?: ""
+        get() = Regions.normalize(sp.getString("lastState", "") ?: "") // early versions saved "Texas", not "TX"
         set(value) = sp.edit { putString("lastState", value) }
 
     /** Whether birds you only heard count toward life, year, state and county lists. */
@@ -96,7 +107,7 @@ class Prefs(context: Context) {
         _lastBackupAt.value = value
     }
 
-    /** State the Bird Index's "Birds of…" and "Targets" filters use. */
+    /** State or province the Bird Index treats as "my area". */
     private val _indexRegion = string("indexRegion", "")
     val indexRegion: StateFlow<String> = _indexRegion.asStateFlow()
     fun setIndexRegion(value: String) {

@@ -58,6 +58,7 @@ import com.fieldmark.app.data.Taxon
 import com.fieldmark.app.data.TaxonKind
 import com.fieldmark.app.domain.FirstsIndex
 import com.fieldmark.app.domain.TaxonIndex
+import com.fieldmark.app.domain.familyHeader
 import com.fieldmark.app.ui.components.CountPill
 import com.fieldmark.app.ui.components.Flag
 import com.fieldmark.app.ui.components.SearchField
@@ -114,19 +115,14 @@ private fun Taxon.isRegional() = kind == TaxonKind.SPECIES || kind == TaxonKind.
 fun browseSections(
     index: TaxonIndex,
     showHawaii: Boolean,
-    includeExtinct: Boolean,
     only: Set<String>? = null,
 ): List<Pair<String, List<Taxon>>> {
     val sections = mutableListOf<Pair<String, MutableList<Taxon>>>()
     for (t in index.taxa) {
         if (t.hawaiiOnly && !showHawaii && only == null) continue
-        if (t.isExtinct && !includeExtinct) continue
+        if (t.isExtinct) continue
         if (only != null && t.kind != TaxonKind.CUSTOM && t.id !in only) continue
-        val header = when (t.kind) {
-            TaxonKind.CUSTOM -> "Your custom entries"
-            TaxonKind.PROVISIONAL -> "Exotics & birds of unknown origin"
-            else -> t.familyCommon.ifBlank { "Other" }
-        }
+        val header = familyHeader(t)
         if (sections.lastOrNull()?.first != header) sections += header to mutableListOf()
         sections.last().second += t
     }
@@ -242,7 +238,7 @@ fun AddBirdsScreen(
                     species.keys + idx.taxa.filter { !it.isRegional() }.map { it.id } + byTaxon.keys
                 }
                 val sections = remember(idx, showHawaii, regionFilter) {
-                    browseSections(idx, showHawaii, includeExtinct = false, only = regionFilter)
+                    browseSections(idx, showHawaii, only = regionFilter)
                 }
                 LazyColumn(state = browseState, modifier = Modifier.fillMaxSize()) {
                     if (stateSpecies != null) {

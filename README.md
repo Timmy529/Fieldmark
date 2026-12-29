@@ -23,13 +23,18 @@ different key, back up first (Settings → Save a backup), uninstall, install, t
 - **Bird Index**: the ABA Checklist (v8.19, Jan 2026) for North America, updated for the 2026
   taxonomy changes (1,164 species; see below). Search by
   common name, scientific name, 4-letter banding code (`AMRO`), or older names (`Gray Jay` finds
-  Canada Jay). Typos are tolerated (`empidax`). Filters: **Birds of [state]** (species recorded
-  there), **Targets** (birds recorded in a state that aren't on your life list, most-reported
-  first), your life list, and "sp." entries.
+  Canada Jay). Typos are tolerated (`empidax`).
+  - **Filters** you can combine: **New to me** (not on your life list), **New this year**, **My life
+    list**, and **In my area** or **Not in my area** (whether a bird has been recorded in the state or
+    province you pick). *New to me* + *In my area* gives your target birds.
+  - **Sort** by bird family (checklist order or A–Z), rarest first, most common first, most reported,
+    or name. Rarity goes by ABA code, then by number of iNaturalist records: in your area when *In my
+    area* is on, otherwise across the US and Canada.
 - **Unidentified birds**: genus entries (`Empidonax sp.`, `Spizella sp.`), group entries
   (`peep sp.`), and your own custom entries; logged but not counted as species.
 - **Explore**: tap a map (or **Near me**) to see which birds have been recorded within 25, 50 or 100 km,
-  at any time or in a season or month, most-reported first, with the ones you've logged marked. The map
+  at any time or in a season or month, with the ones you've logged marked. Narrow it to birds that are
+  **New to me** or **New this year**, and sort by most reported, family, rarity or name. The map
   is built into the app; the sightings come from iNaturalist. Offline, it shows the birds recorded
   anywhere in that state instead.
 - **Wikipedia photos** in the Bird Index, your lists, Explore, stats and species pages, each credited on
@@ -52,7 +57,7 @@ different key, back up first (Settings → Save a backup), uninstall, install, t
 - **Life list rule** (Settings → Life list → *Count birds only heard*): on by default, so any bird
   you identified counts, as in ABA and eBird listing. Turn it off and a bird you've only heard stays
   in your lists but doesn't add the species to your life, year, state or county totals (or earn a
-  Lifer badge) until you see it; it shows as a Target in the Bird Index. Entries marked neither
+  Lifer badge) until you see it; it shows under New to me in the Bird Index. Entries marked neither
   seen nor heard, such as eBird imports, still count.
 - **Backup & import/export** (Your Lists → ⚙):
   - Save a backup (one small `.json` file), or turn on **automatic backups** to a folder (daily

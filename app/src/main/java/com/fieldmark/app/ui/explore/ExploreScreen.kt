@@ -34,6 +34,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -47,11 +48,18 @@ import com.fieldmark.app.data.Online
 import com.fieldmark.app.data.Regions
 import com.fieldmark.app.data.Sightings
 import com.fieldmark.app.data.TaxonomySplits
+import com.fieldmark.app.domain.BirdSort
+import com.fieldmark.app.domain.Logged
+import com.fieldmark.app.domain.LoggedBirds
 import com.fieldmark.app.domain.NearbyBird
 import com.fieldmark.app.domain.Season
 import com.fieldmark.app.domain.matchNearby
+import com.fieldmark.app.domain.sortBirds
 import com.fieldmark.app.domain.tallySpecies
+import com.fieldmark.app.domain.yearSpecies
 import com.fieldmark.app.location.LocationHelper
+import com.fieldmark.app.ui.components.BirdSortButton
+import com.fieldmark.app.ui.components.SectionHeader
 import com.fieldmark.app.ui.components.TaxonRow
 import com.fieldmark.app.ui.components.app
 import com.fieldmark.app.ui.species.RecordedMark
@@ -89,6 +97,12 @@ class ExploreViewModel(private val app: FieldmarkApplication) : ViewModel() {
     val online = app.online.enabled
     val tallies = combine(repo.records, repo.prefs.lifeListRule) { recs, rule -> tallySpecies(recs, rule).associateBy { it.taxonId } }
         .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptyMap())
+
+    val year: Int = LocalDate.now().year
+    val thisYear = combine(repo.records, repo.prefs.lifeListRule) { recs, rule -> yearSpecies(recs, rule, year) }
+        .stateIn(viewModelScope, SharingStarted.WhileSubscribed(5_000), emptySet())
+    var logged by mutableStateOf(Logged.ANY)
+    var sort by mutableStateOf(BirdSort.REPORTED)
 
     var camera by mutableStateOf<MapCamera?>(null)
     private var mapSize = 0 to 0
@@ -215,6 +229,12 @@ fun ExploreScreen(onOpenSpecies: (String) -> Unit, onOpenSettings: () -> Unit) {
     val context = LocalContext.current
     val online by vm.online.collectAsState()
     val tallies by vm.tallies.collectAsState()
+    val thisYear by vm.thisYear.collectAsState()
+    val records = remember(vm.result) { vm.result?.birds.orEmpty().associate { it.taxon.id to it.records } }
+    val sections = remember(vm.result, vm.logged, vm.sort, tallies, thisYear) {
+        val birds = LoggedBirds(tallies, thisYear)
+        sortBirds(vm.result?.birds.orEmpty().map { it.taxon }.filter { birds.matches(it, vm.logged) }, vm.sort, records)
+    }
     val permissionLauncher = rememberLauncherForActivityResult(
         ActivityResultContracts.RequestMultiplePermissions()
     ) { granted ->
@@ -285,19 +305,43 @@ fun ExploreScreen(onOpenSpecies: (String) -> Unit, onOpenSettings: () -> Unit) {
                                 }
                             }
                         }
+                        if (result.birds.isNotEmpty()) {
+                            item(key = "filter") {
+                                ChipRow {
+                                    listOf(Logged.NEW_TO_ME to "New to me", Logged.NEW_THIS_YEAR to "New this year").forEach { (logged, label) ->
+                                        FilterChip(
+                                            selected = vm.logged == logged,
+                                            onClick = { vm.logged = if (vm.logged == logged) Logged.ANY else logged },
+                                            label = { Text(label) },
+                                        )
+                                    }
+                                    BirdSortButton(vm.sort, { vm.sort = it })
+                                }
+                            }
+                        }
                         item(key = "summary") {
+                            val shown = sections.sumOf { it.taxa.size }
+                            val which = when (vm.logged) {
+                                Logged.NEW_TO_ME -> ", $shown not on your life list"
+                                Logged.NEW_THIS_YEAR -> ", $shown not on your ${vm.year} list yet"
+                                else -> ""
+                            }
                             Note(
                                 if (result.birds.isEmpty()) "No birds recorded ${result.where}. Try a wider radius or Any time."
-                                else "${result.birds.size} birds recorded ${result.where}, most reported first (iNaturalist)."
+                                else "${result.birds.size} birds recorded ${result.where} (iNaturalist)$which."
                             )
                         }
-                        items(result.birds, key = { it.taxon.id }) { bird ->
-                            TaxonRow(
-                                taxon = bird.taxon,
-                                onClick = { onOpenSpecies(bird.taxon.id) },
-                                supporting = if (bird.records == 1) "1 record" else "${"%,d".format(bird.records)} records",
-                                trailing = tallies[bird.taxon.id]?.let { tally -> { RecordedMark(tally) } },
-                            )
+                        sections.forEach { (header, taxa) ->
+                            if (header != null) stickyHeader(key = "h-$header") { SectionHeader(header, trailing = "${taxa.size}") }
+                            items(taxa, key = { it.id }) { t ->
+                                val n = records[t.id] ?: 0
+                                TaxonRow(
+                                    taxon = t,
+                                    onClick = { onOpenSpecies(t.id) },
+                                    supporting = if (n == 1) "1 record" else "${"%,d".format(n)} records",
+                                    trailing = tallies[t.id]?.let { tally -> { RecordedMark(tally) } },
+                                )
+                            }
                         }
                     }
                 }

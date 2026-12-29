@@ -329,7 +329,7 @@ fun FieldGuideSheet(t: Taxon, onDismiss: () -> Unit) {
                 )
             }
             Spacer(Modifier.height(12.dp))
-            BirdHero(t, Modifier.padding(start = 16.dp, end = 16.dp, bottom = 8.dp), height = 200.dp)
+            BirdHero(t, Modifier.padding(start = 16.dp, end = 16.dp, bottom = 8.dp), maxHeight = 300.dp)
             SibleyButtons(t)
             wiki?.let {
                 Spacer(Modifier.height(8.dp))

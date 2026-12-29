@@ -85,6 +85,13 @@ class FieldGuideData(private val context: Context) {
 
     val regionCodes: Set<String> get() = regions.keys
 
+    /** Taxon id -> records across every state and province: how common a bird is overall. */
+    val allRecords: Map<String, Int> by lazy {
+        val totals = HashMap<String, Int>()
+        regions.values.forEach { r -> r.forEach { (id, n) -> totals[id] = (totals[id] ?: 0) + n } }
+        totals
+    }
+
     /** Taxon id -> its Wikipedia photo (tools/build_photos.py). */
     private val photos: Map<String, BirdPhoto> by lazy {
         context.assets.open("guide/photos.tsv").bufferedReader().useLines { lines ->
